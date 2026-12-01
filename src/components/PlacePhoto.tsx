@@ -1,0 +1,67 @@
+import { getCategory } from '../data/categories'
+import type { CategoryId, Photo } from '../data/schema'
+import styles from './PlacePhoto.module.css'
+
+interface Props {
+  photo: Photo | undefined
+  alt: string
+  category: CategoryId
+  /** Show author and licence under the image. */
+  withCredit?: boolean
+  /** Load immediately (main photo above the fold). */
+  eager?: boolean
+  sizes?: string
+}
+
+/** Fixed-ratio photo with a tidy placeholder when there is no picture. */
+export default function PlacePhoto({ photo, alt, category, withCredit, eager, sizes }: Props) {
+  const color = getCategory(category).color
+  return (
+    <figure className={styles.figure}>
+      <div className={styles.frame} style={{ '--cat': color } as React.CSSProperties}>
+        {photo?.thumbUrl ? (
+          <img
+            src={photo.thumbUrl}
+            alt={alt}
+            width={photo.width}
+            height={photo.height}
+            loading={eager ? 'eager' : 'lazy'}
+            decoding="async"
+            sizes={sizes}
+            className={styles.img}
+          />
+        ) : (
+          <div className={styles.placeholder} role="img" aria-label={`${alt} (brak zdjęcia)`}>
+            <svg viewBox="0 0 24 24" aria-hidden="true" className={styles.icon}>
+              <path
+                fill="currentColor"
+                d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"
+              />
+            </svg>
+          </div>
+        )}
+      </div>
+      {withCredit && photo && <PhotoCredit photo={photo} />}
+    </figure>
+  )
+}
+
+export function PhotoCredit({ photo }: { photo: Photo }) {
+  return (
+    <figcaption className={styles.credit}>
+      Fot.{' '}
+      <a href={photo.pageUrl} target="_blank" rel="noreferrer">
+        {photo.author}
+      </a>
+      ,{' '}
+      {photo.licenseUrl ? (
+        <a href={photo.licenseUrl} target="_blank" rel="noreferrer license">
+          {photo.license}
+        </a>
+      ) : (
+        photo.license
+      )}
+      , Wikimedia Commons
+    </figcaption>
+  )
+}

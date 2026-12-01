@@ -20,11 +20,38 @@ describe('App routing', () => {
 
   it('shows the place page at /miejsce/:id', () => {
     renderAt('/miejsce/zamosc-rynek-wielki')
-    expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent('zamosc-rynek-wielki')
+    expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent('Rynek Wielki w Zamościu')
+    expect(screen.getByRole('heading', { name: 'Ciekawostki' })).toBeInTheDocument()
+  })
+
+  it('shows the 404 page for an unknown place id', () => {
+    renderAt('/miejsce/nie-ma-takiego')
+    expect(screen.getByRole('heading', { name: 'Nie ma takiej strony' })).toBeInTheDocument()
   })
 
   it('shows the 404 page for unknown addresses', () => {
     renderAt('/cos-dziwnego')
     expect(screen.getByRole('heading', { name: 'Nie ma takiej strony' })).toBeInTheDocument()
+  })
+})
+
+describe('Home page search', () => {
+  it('filters the list when typing without Polish characters', async () => {
+    const user = (await import('@testing-library/user-event')).default.setup()
+    renderAt('/')
+    await user.type(screen.getByRole('searchbox'), 'zamosc')
+    const list = screen.getByRole('list', { name: 'Lista miejsc' })
+    expect(list).toHaveTextContent('Rynek Wielki w Zamościu')
+    expect(list).not.toHaveTextContent('Zamek Lubelski')
+  })
+
+  it('reads filters from the address', () => {
+    renderAt('/?kat=cmentarze')
+    const items = screen.getAllByRole('listitem')
+    expect(items.length).toBeGreaterThanOrEqual(6)
+    expect(screen.getByRole('button', { name: 'Cmentarze' })).toHaveAttribute(
+      'aria-pressed',
+      'true',
+    )
   })
 })

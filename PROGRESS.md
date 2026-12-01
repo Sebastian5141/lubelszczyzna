@@ -69,3 +69,20 @@
   tam, gdzie informacja pochodzi ze źródła (np. pałac w Kocku jest domem pomocy społecznej).
 - Pole `verified` jest `true` we wszystkich miejscach, bo każda ciekawostka ma przeczytane źródło.
   Większość źródeł to Wikipedia – nauczycielka może poprosić o drugie źródło dla wybranych faktów.
+
+## Etap 3: Lista i karta miejsca ✅
+
+**Zrobione**
+
+- Strona główna: wyszukiwarka (nazwa, miejscowość, powiat, opis; działa bez polskich znaków, np.
+  „zamosc”, „leczna”), filtry kategorii (przyciski, można wybrać kilka), filtr powiatu, licznik wyników
+  z poprawną odmianą („1 miejsce”, „22 miejsca”, „76 miejsc”), przycisk „Wyczyść filtry”.
+- Filtry są zapisywane w adresie (`/?q=zamek&kat=cmentarze&powiat=…`), więc „wstecz” i wysłany link
+  zachowują wyszukiwanie.
+- Karta miejsca `/miejsce/:id`: nazwa, kategoria, miejscowość i powiat, opis, ponumerowane
+  ciekawostki z linkiem do źródła, „Warto wiedzieć”, informacja o przybliżonej pinezce, miejsce na
+  mapę i zdjęcie. Nieznane id → strona 404.
+- Zdjęcie ma stałą proporcję 4:3 i estetyczny zastępnik w kolorze kategorii, gdy zdjęcia brak.
+- Układ działa od 360 px (karta na telefonie: miniatura 88 px + tekst; na komputerze dwie kolumny).
+- Testy: filtrowanie (bez polskich znaków, wiele słów, kategorie, powiat), odmiana liczebnika,
+  wyszukiwanie na żywo na stronie głównej, filtr z adresu, karta miejsca i 404.
