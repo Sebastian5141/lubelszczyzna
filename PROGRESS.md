@@ -146,3 +146,29 @@
 - Bez klucza Google nie dało się wyznaczyć prawdziwej trasy. Po wpisaniu klucza trzeba sprawdzić
   m.in. trasę komunikacją z Lublina do Zamościa i rowerem do miejsca na wsi.
 - Klucz musi mieć włączone **Maps JavaScript API** i **Routes API** (opisane w README).
+
+## Etap 6: Zdjęcia ✅
+
+**Zrobione**
+
+- `npm run fetch-photos` (`scripts/fetch-photos.ts`): dla każdego miejsca pobiera z API Wikimedia Commons
+  (`imageinfo` + `extmetadata`) miniaturę 960 px, wymiary, autora, licencję, link do licencji i strony
+  pliku. Zdjęcie główne: obraz z Wikidanych / artykułu (lista w `scripts/photo-sources.json`), galeria:
+  do 6 zdjęć z artykułu w Wikipedii.
+- Pomijane są pliki bez wolnej licencji, loga, herby, mapy, ikony, medale. Autor jest czyszczony z
+  technicznych napisów Commons („No machine-readable author…”, „Original uploader was…”).
+- **Miejsca pamięci** (Majdanek, Bełżec, Sobibór, Rotunda, Wola Gułowska, Horodło): tylko współczesne
+  zdjęcia (wykonane w 1990 r. lub później) – bez zdjęć sprawców i wojennych zdjęć ofiar. Dodatkowe
+  ręczne wykluczenia są w `scripts/photo-sources.json` (`exclude`).
+- Wynik: **76/76 miejsc ma zdjęcie główne**, 63 miejsca mają galerię z co najmniej 3 zdjęciami.
+  Licencje: CC BY / CC BY-SA (różne wersje), CC0, domena publiczna, GPL.
+- Lista: miniatura 330 px (lazy loading, stała proporcja 4:3, brak skakania układu). Karta miejsca:
+  zdjęcie z `srcset` (330/500/960 px) i podpisem „Fot. autor, licencja, Wikimedia Commons” z linkami.
+- Po wyznaczeniu trasy pod panelem pojawia się galeria 3–6 zdjęć z autorem i licencją przy każdym.
+  Bez klucza Google (trasy nie da się wyznaczyć) galeria jest widoczna od razu.
+
+**Do sprawdzenia**
+
+- Kilka miejsc ma tylko 2 zdjęcia albo samo zdjęcie główne (np. Jezioro Białe, Rezerwat Szum,
+  Zespół Synagogalny we Włodawie) – w Wikipedii nie ma więcej wolnych zdjęć.
+- Zdjęcia panoramiczne (Rynek Wielki, Rotunda) są przycinane do proporcji 4:3.

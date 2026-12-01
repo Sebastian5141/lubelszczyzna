@@ -8,7 +8,13 @@ export default function PlaceCard({ place }: { place: Place }) {
   return (
     <article className={styles.card}>
       <div className={styles.thumb}>
-        <PlacePhoto photo={place.photo} alt={place.name} category={place.category} sizes="120px" />
+        <PlacePhoto
+          photo={place.photo}
+          alt=""
+          category={place.category}
+          sizes="120px"
+          maxWidth={330}
+        />
       </div>
       <div className={styles.body}>
         <CategoryBadge category={place.category} />

@@ -1,5 +1,6 @@
 import { getCategory } from '../data/categories'
 import type { CategoryId, Photo } from '../data/schema'
+import { sizedThumb, thumbSrcSet } from '../lib/photos'
 import styles from './PlacePhoto.module.css'
 
 interface Props {
@@ -11,21 +12,33 @@ interface Props {
   /** Load immediately (main photo above the fold). */
   eager?: boolean
   sizes?: string
+  /** Largest thumbnail width to load (330 for small cards). */
+  maxWidth?: 330 | 500 | 960
 }
 
 /** Fixed-ratio photo with a tidy placeholder when there is no picture. */
-export default function PlacePhoto({ photo, alt, category, withCredit, eager, sizes }: Props) {
+export default function PlacePhoto({
+  photo,
+  alt,
+  category,
+  withCredit,
+  eager,
+  sizes,
+  maxWidth = 960,
+}: Props) {
   const color = getCategory(category).color
   return (
     <figure className={styles.figure}>
       <div className={styles.frame} style={{ '--cat': color } as React.CSSProperties}>
         {photo?.thumbUrl ? (
           <img
-            src={photo.thumbUrl}
+            src={sizedThumb(photo.thumbUrl, maxWidth)}
+            srcSet={thumbSrcSet(photo.thumbUrl, maxWidth)}
             alt={alt}
             width={photo.width}
             height={photo.height}
             loading={eager ? 'eager' : 'lazy'}
+            fetchPriority={eager ? 'high' : undefined}
             decoding="async"
             sizes={sizes}
             className={styles.img}

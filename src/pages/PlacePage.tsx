@@ -1,6 +1,7 @@
 import { useCallback, useState } from 'react'
 import { Link, useParams } from 'react-router'
 import CategoryBadge from '../components/CategoryBadge'
+import PhotoGallery from '../components/PhotoGallery'
 import PlacePhoto from '../components/PlacePhoto'
 import { getPlace } from '../data/places'
 import type { Place } from '../data/schema'
@@ -111,6 +112,9 @@ function PlaceDetails({ place }: { place: Place }) {
             </PlaceMap>
           </div>
           <RoutePanel place={place} planner={planner} mapsAvailable={HAS_MAPS_KEY} />
+          {(routes || !HAS_MAPS_KEY) && place.gallery && (
+            <PhotoGallery photos={place.gallery} placeName={place.name} />
+          )}
         </aside>
       </div>
     </article>

@@ -253,15 +253,26 @@
   },
   "lublin-majdanek": {
     "article": "Państwowe Muzeum na Majdanku",
-    "main": "Obóz na Majdanku 05 kjk.jpg"
+    "main": "Państwowe Muzeum na Majdanku 2023.jpg"
   },
   "belzec-miejsce-pamieci": {
     "article": "Obóz zagłady w Bełżcu",
-    "main": "Belzec lubelskie oboz zaglady brama wejsciowa.JPG"
+    "main": "Belzec lubelskie oboz zaglady brama wejsciowa.JPG",
+    "exclude": [
+      "Belzec - SS staff (1942).jpg",
+      "Belzec aerial photo (1944).jpg",
+      "Jan Karski - Instytut w Rudzie Śląskiej.jpg"
+    ]
   },
   "sobibor-miejsce-pamieci": {
     "article": "Obóz zagłady w Sobiborze",
-    "main": "Foto genomen vanuit een wachttoren van Sobibor, met gevangenen en bewakers.jpg"
+    "main": "FOR THE UNKNOWN stone 02.jpg",
+    "exclude": [
+      "Foto genomen vanuit een wachttoren van Sobibor, met gevangenen en bewakers.jpg",
+      "Bundesarchiv Bild 146-2007-0188, Odilo Globocnik.jpg",
+      "Een hoge omheining van gevlochten takken onttrekt de gaskamers aan het zicht.jpg",
+      "Aerial photo of Sobibór in 1944.jpg"
+    ]
   },
   "zamosc-rotunda": {
     "article": "Rotunda Zamojska",
@@ -269,11 +280,13 @@
   },
   "wola-gulowska": {
     "article": "Wola Gułowska",
-    "main": "Wola Gułowska kościół Nawiedzenia NMP.jpg"
+    "main": "Wola Gułowska kościół Nawiedzenia NMP.jpg",
+    "exclude": ["Bitwa kock 1939 2.png"]
   },
   "horodlo-kopiec-unii": {
     "article": "Horodło",
-    "main": "Lions Horodlo park.JPG"
+    "main": "Lions Horodlo park.JPG",
+    "exclude": ["Horodło - pieczęć miejska.jpg"]
   },
   "lublin-kosciol-nawrocenia-sw-pawla": {
     "article": "Kościół Nawrócenia św. Pawła w Lublinie",

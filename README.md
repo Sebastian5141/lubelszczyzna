@@ -47,10 +47,11 @@ wartości wpisuje się w ustawieniach strony jako zmienne środowiskowe.
 
 ## Jak dodać miejsce
 
-Miejsca są w pliku `src/data/places.json` (pojawi się w etapie 2). Każde miejsce ma m.in. nazwę,
+Miejsca są w pliku `src/data/places.json`. Każde miejsce ma m.in. nazwę,
 kategorię, współrzędne, krótki opis i 3–5 ciekawostek. **Każda ciekawostka musi mieć link do
 źródła.** Po dodaniu miejsca uruchom `npm run validate-data`, żeby sprawdzić, czy wszystko się
-zgadza.
+zgadza. Zdjęcie dodasz, wpisując nazwę pliku z Wikimedia Commons w `scripts/photo-sources.json`
+i uruchamiając `npm run fetch-photos`.
 
 ## Publikacja
 
