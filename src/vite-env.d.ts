@@ -18,3 +18,8 @@ declare module 'virtual:places-details' {
   const details: Record<string, import('./data/schema').PlaceDetails>
   export default details
 }
+
+declare module 'virtual:daily-facts' {
+  const facts: import('./lib/dailyFact').DailyFact[]
+  export default facts
+}

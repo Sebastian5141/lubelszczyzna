@@ -9,10 +9,11 @@ interface Props {
   origin: RouteOrigin | null
 }
 
-const MAIN_COLOR = '#1a73e8'
-const ALT_COLOR = '#8a9bb0'
+const MAIN_COLOR = '#b5432a'
+const CASING_COLOR = '#ffffff'
+const ALT_COLOR = '#8f9a94'
 
-/** Draws the chosen route (and greyed alternatives) with start/end markers, like Google Maps. */
+/** Draws the chosen route in terracotta with a white edge (as in the design), alternatives in grey. */
 export default function RouteLayer({ routes, selected, origin }: Props) {
   const map = useMap()
 
@@ -41,7 +42,10 @@ export default function RouteLayer({ routes, selected, origin }: Props) {
     })
     polylines.push(
       ...chosen.createPolylines({
-        polylineOptions: { map, strokeColor: MAIN_COLOR, strokeWeight: 6, zIndex: 2 },
+        polylineOptions: { map, strokeColor: CASING_COLOR, strokeWeight: 10, zIndex: 2 },
+      }),
+      ...chosen.createPolylines({
+        polylineOptions: { map, strokeColor: MAIN_COLOR, strokeWeight: 5, zIndex: 3 },
       }),
     )
 

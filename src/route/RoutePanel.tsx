@@ -1,4 +1,5 @@
 import { useId } from 'react'
+import { Icon } from '../components/Icon'
 import type { PlaceSummary } from '../data/schema'
 import styles from './RoutePanel.module.css'
 import type { RoutePlanner } from './useRoutePlanner'
@@ -10,6 +11,7 @@ import {
   formatClock,
   formatDistance,
   formatDuration,
+  getTravelMode,
 } from './routeUtils'
 
 interface Props {
@@ -24,23 +26,25 @@ export default function RoutePanel({ place, planner, mapsAvailable }: Props) {
   const { origin, mode, state } = planner
   const cityValue = origin?.kind === 'city' ? origin.query : ''
   const googleUrl = buildGoogleMapsUrl(origin, { lat: place.lat, lng: place.lng }, mode)
+  const done = state.status === 'done'
 
   return (
     <section className={styles.panel} aria-labelledby={`${id}-title`}>
-      <h2 id={`${id}-title`} className={styles.title}>
-        Wyznacz trasę
+      <h2 id={`${id}-title`} className="visually-hidden">
+        Wyznacz trasę do: {place.name}
       </h2>
 
       <fieldset className={styles.group}>
-        <legend className={styles.legend}>1. Skąd jedziesz?</legend>
+        <legend className={styles.legend}>Skąd jedziesz?</legend>
         <div className={styles.startRow}>
           <button
             type="button"
-            className={styles.button}
+            className="chip"
             onClick={planner.locateMe}
             disabled={planner.locating}
             aria-pressed={origin?.kind === 'geo'}
           >
+            <Icon name="locate" size={18} />
             {planner.locating ? 'Ustalam lokalizację…' : 'Moja lokalizacja'}
           </button>
           <label className="visually-hidden" htmlFor={`${id}-city`}>
@@ -63,29 +67,30 @@ export default function RoutePanel({ place, planner, mapsAvailable }: Props) {
             ))}
           </select>
         </div>
-        {mapsAvailable && (
-          <p className={styles.hint}>Możesz też kliknąć w mapę, żeby ustawić start.</p>
-        )}
         {planner.locationError && (
           <p className={styles.error} role="alert">
             {planner.locationError}
           </p>
         )}
-        {origin && (
+        {origin ? (
           <p className={styles.current}>
             Start: <strong>{origin.label}</strong>
           </p>
+        ) : (
+          mapsAvailable && (
+            <p className={styles.hint}>Możesz też kliknąć w mapę, żeby ustawić start.</p>
+          )
         )}
       </fieldset>
 
       <fieldset className={styles.group}>
-        <legend className={styles.legend}>2. Czym?</legend>
+        <legend className={styles.legend}>Czym?</legend>
         <div className={styles.modes}>
           {TRAVEL_MODES.map((m) => (
             <button
               key={m.id}
               type="button"
-              className={styles.mode}
+              className="chip"
               aria-pressed={mode === m.id}
               onClick={() => planner.setMode(m.id)}
             >
@@ -96,26 +101,31 @@ export default function RoutePanel({ place, planner, mapsAvailable }: Props) {
         </div>
       </fieldset>
 
-      <div className={styles.actions}>
-        {mapsAvailable && (
-          <button
-            type="button"
-            className={styles.primary}
-            onClick={planner.compute}
-            disabled={!planner.canCompute}
-          >
-            {state.status === 'loading' ? 'Wyznaczam…' : 'Wyznacz trasę'}
-          </button>
-        )}
-        <a className={styles.secondary} href={googleUrl} target="_blank" rel="noreferrer">
-          Otwórz w Google Maps
-        </a>
-      </div>
-      {mapsAvailable && !origin && <p className={styles.hint}>Najpierw wybierz, skąd jedziesz.</p>}
+      {!done && (
+        <div className={styles.actions}>
+          {mapsAvailable && (
+            <button
+              type="button"
+              className="cta"
+              onClick={planner.compute}
+              disabled={!planner.canCompute}
+            >
+              <Icon name="route" size={22} />
+              {state.status === 'loading' ? 'Wyznaczam…' : 'Wyznacz trasę'}
+            </button>
+          )}
+          {mapsAvailable && !origin && (
+            <p className={styles.hint}>Najpierw wybierz, skąd jedziesz.</p>
+          )}
+          <a className={styles.google} href={googleUrl} target="_blank" rel="noreferrer">
+            Otwórz w Google Maps
+          </a>
+        </div>
+      )}
 
       <div aria-live="polite">
         {state.status === 'error' && <Problem planner={planner} />}
-        {state.status === 'done' && <RouteResult planner={planner} />}
+        {done && <RouteResult planner={planner} place={place} googleUrl={googleUrl} />}
       </div>
     </section>
   )
@@ -132,7 +142,15 @@ function Problem({ planner }: { planner: RoutePlanner }) {
   )
 }
 
-function RouteResult({ planner }: { planner: RoutePlanner }) {
+function RouteResult({
+  planner,
+  place,
+  googleUrl,
+}: {
+  planner: RoutePlanner
+  place: PlaceSummary
+  googleUrl: string
+}) {
   if (planner.state.status !== 'done') return null
   const { routes, selected } = planner.state
   const route = routes[selected] ?? routes[0]
@@ -142,6 +160,42 @@ function RouteResult({ planner }: { planner: RoutePlanner }) {
 
   return (
     <div className={styles.result}>
+      <div className={styles.card}>
+        <span className={styles.cardLabel}>Trasa do celu</span>
+        <p className={styles.summary}>
+          <span className={styles.big}>{formatDuration(route.durationMillis)}</span>
+          <span>
+            {formatDistance(route.distanceMeters)} · {getTravelMode(planner.mode).phrase}
+            {planner.mode === 'TRANSIT' &&
+              transitSteps.length > 0 &&
+              (transitSteps.length === 1
+                ? ' · bez przesiadek'
+                : ` · przesiadki: ${transitSteps.length - 1}`)}
+          </span>
+        </p>
+        <ol className={styles.stops}>
+          <li>
+            <span className={styles.stopStart} aria-hidden="true" />
+            <span>
+              <strong>{planner.origin?.label}</strong>
+              <span>Start</span>
+            </span>
+          </li>
+          <li>
+            <span className={styles.stopEnd} aria-hidden="true" />
+            <span>
+              <strong>{place.name}</strong>
+              <span>Cel podróży</span>
+            </span>
+          </li>
+        </ol>
+        <a className="cta" href={googleUrl} target="_blank" rel="noreferrer">
+          <Icon name="navigate" size={22} />
+          Rozpocznij nawigację
+          <span className="visually-hidden"> (otwiera Google Maps)</span>
+        </a>
+      </div>
+
       {routes.length > 1 && (
         <fieldset className={styles.alternatives}>
           <legend className={styles.legend}>Trasy do wyboru</legend>
@@ -162,19 +216,7 @@ function RouteResult({ planner }: { planner: RoutePlanner }) {
         </fieldset>
       )}
 
-      <p className={styles.summary}>
-        <span className={styles.big}>{formatDuration(route.durationMillis)}</span>
-        <span>{formatDistance(route.distanceMeters)}</span>
-        {planner.mode === 'TRANSIT' && transitSteps.length > 0 && (
-          <span>
-            {transitSteps.length === 1
-              ? 'bez przesiadek'
-              : `przesiadki: ${transitSteps.length - 1}`}
-          </span>
-        )}
-      </p>
-
-      <details className={styles.steps} open>
+      <details className={styles.steps}>
         <summary>Kroki trasy ({steps.length})</summary>
         <ol>
           {steps.map((step, index) => (
@@ -237,7 +279,7 @@ function ModeIcon({ mode }: { mode: string }) {
       'M15 4a2 2 0 1 1-4 0 2 2 0 0 1 4 0ZM5.5 13a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7Zm0 1.6a1.9 1.9 0 1 1 0 3.8 1.9 1.9 0 0 1 0-3.8Zm13-1.6a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7Zm0 1.6a1.9 1.9 0 1 1 0 3.8 1.9 1.9 0 0 1 0-3.8ZM10 8l-3 3 3 2.3V18h2v-5.6l-1.8-1.5 1.9-1.9 1.3 1.8H17V9h-2.6L12 6.3 10 8Z',
   }
   return (
-    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+    <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
       <path fill="currentColor" d={paths[mode]} />
     </svg>
   )

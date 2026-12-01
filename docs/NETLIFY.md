@@ -66,16 +66,17 @@ Od teraz każdy `git push` na GitHuba automatycznie publikuje nową wersję.
 
 Otwórz `https://NAZWA.netlify.app` i sprawdź:
 
-- [ ] na stronie głównej widać mapę z kolorowymi pinezkami, przy oddaleniu łączą się w grupy,
-- [ ] kliknięcie pinezki otwiera podgląd z linkiem do karty miejsca,
+- [ ] zakładka **Mapa** (na komputerze **Mapa i trasa**) pokazuje mapę z zielonymi kropkami, przy
+      oddaleniu łączą się w kółka z liczbą,
+- [ ] kliknięcie kropki pokazuje panel z nazwą miejsca i przyciskami **Szczegóły** i **Trasa**,
 - [ ] adres `https://NAZWA.netlify.app/miejsce/zamosc-rynek-wielki` otwiera kartę (także po
       odświeżeniu strony – to sprawdza przekierowanie w `netlify.toml`),
-- [ ] na karcie miejsca: wybierz **Lublin** i **Samochód** → **Wyznacz trasę** → niebieska linia na
-      mapie, czas, odległość, kroki,
+- [ ] na karcie miejsca **Wyznacz trasę** → wybierz **Lublin** i **Samochód** → **Wyznacz trasę** →
+      terakotowa linia na mapie, czas, odległość, kroki,
 - [ ] **Komunikacja** z Lublina do Zamościa → numery linii i przesiadki,
 - [ ] **Rower** do miejsca na wsi (np. Rezerwat Szum) → trasa albo czytelny komunikat,
 - [ ] **Moja lokalizacja** na telefonie → przeglądarka pyta o zgodę,
-- [ ] po wyznaczeniu trasy pojawia się galeria zdjęć.
+- [ ] **Rozpocznij nawigację** otwiera Google Maps z tą samą trasą.
 
 ## Gdy mapa nie działa
 

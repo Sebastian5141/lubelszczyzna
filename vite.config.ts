@@ -7,23 +7,37 @@ import { defineConfig, type Plugin } from 'vite'
 const PLACES_FILE = fileURLToPath(new URL('./src/data/places.json', import.meta.url))
 const SUMMARY_ID = 'virtual:places-summary'
 const DETAILS_ID = 'virtual:places-details'
+const DAILY_ID = 'virtual:daily-facts'
+const DAILY_MAX_LENGTH = 200
 const DETAIL_FIELDS = ['facts', 'tips', 'gallery', 'verified'] as const
 
 /**
  * src/data/places.json stays the single source of truth. This plugin splits it into
  *  - a small summary (list, map, search) loaded with the home page,
- *  - details (facts, gallery) loaded only together with the place page.
+ *  - details (facts, gallery) loaded only together with the place page,
+ *  - one short fact (with its source) per place for the "Ciekawostka dnia" card.
  */
 function placesData(): Plugin {
   return {
     name: 'places-data',
     resolveId(id) {
-      return id === SUMMARY_ID || id === DETAILS_ID ? `\0${id}` : undefined
+      return [SUMMARY_ID, DETAILS_ID, DAILY_ID].includes(id) ? `\0${id}` : undefined
     },
     load(id) {
-      if (id !== `\0${SUMMARY_ID}` && id !== `\0${DETAILS_ID}`) return undefined
+      if (![SUMMARY_ID, DETAILS_ID, DAILY_ID].some((v) => id === `\0${v}`)) return undefined
       this.addWatchFile(PLACES_FILE)
       const places = JSON.parse(readFileSync(PLACES_FILE, 'utf8')) as Record<string, unknown>[]
+      if (id === `\0${DAILY_ID}`) {
+        const daily = places.map((place) => {
+          const facts = place.facts as { text: string; source: string }[]
+          // The first fact that fits on the card, otherwise the shortest one.
+          const fact =
+            facts.find((f) => f.text.length <= DAILY_MAX_LENGTH) ??
+            [...facts].sort((a, b) => a.text.length - b.text.length)[0]
+          return { id: place.id, name: place.name, ...fact }
+        })
+        return `export default ${JSON.stringify(daily)}`
+      }
       if (id === `\0${SUMMARY_ID}`) {
         const summary = places.map((place) => {
           const copy = { ...place }
@@ -55,14 +69,15 @@ function siteUrl(): Plugin {
   }
 }
 
-/** Must match HERO_PLACE_ID in src/components/Hero.tsx. */
-const HERO_PLACE_ID = 'kazimierz-dolny-rynek'
+/** Must match FEATURED_PLACE_ID in src/pages/HomePage.tsx. */
+const FEATURED_PLACE_ID = 'kazimierz-dolny-rynek'
 const COMMONS_THUMB = 'https://thumb.wikimedia.org/wikipedia/commons/thumb/'
 
 /**
- * The main photo is the largest element of the home page and of every place page. A tiny inline
- * script starts downloading it right away, before the app's JavaScript runs. To keep index.html
- * small, Commons thumbnails are stored as short paths like "3/32/Name.jpg".
+ * The main photo is the largest element of every place page and of the home page on phones
+ * ("Polecamy" card). A tiny inline script starts downloading it right away, before the app's
+ * JavaScript runs. To keep index.html small, Commons thumbnails are stored as short paths like
+ * "3/32/Name.jpg".
  */
 function photoPreload(): Plugin {
   return {
@@ -82,7 +97,7 @@ function photoPreload(): Plugin {
         short[p.id] = m?.[1] ?? url
       }
       const map = JSON.stringify(short)
-      const script = `<script>(function(m,h){var p=location.pathname,id=p==='/'?h:(p.match(/^\\/miejsce\\/([a-z0-9-]+)$/)||[])[1],s=id&&m[id];if(!s)return;function u(w){if(/^https:/.test(s))return s;var n=s.split('/').pop();return '${COMMONS_THUMB}'+s+'/'+w+'px-'+n}[[500,'(max-width: 699px)'],[960,'(min-width: 700px)']].forEach(function(x){var l=document.createElement('link');l.rel='preload';l.as='image';l.href=u(x[0]);l.media=x[1];l.fetchPriority='high';document.head.appendChild(l)})})(${map},${JSON.stringify(HERO_PLACE_ID)})</script>`
+      const script = `<script>(function(m,h){var p=location.pathname,home=p==='/',id=home?h:(p.match(/^\\/miejsce\\/([a-z0-9-]+)$/)||[])[1],s=id&&m[id];if(!s)return;function u(w){if(/^https:/.test(s))return s;var n=s.split('/').pop();return '${COMMONS_THUMB}'+s+'/'+w+'px-'+n}(home?[[500,'(max-width: 899px)']]:[[500,'(max-width: 699px)'],[960,'(min-width: 700px)']]).forEach(function(x){var l=document.createElement('link');l.rel='preload';l.as='image';l.href=u(x[0]);l.media=x[1];l.fetchPriority='high';document.head.appendChild(l)})})(${map},${JSON.stringify(FEATURED_PLACE_ID)})</script>`
       return html.replace('</head>', `    ${script}\n  </head>`)
     },
   }

@@ -1,12 +1,13 @@
 .toggle {
   display: grid;
   place-items: center;
-  width: 40px;
-  height: 40px;
+  width: 44px;
+  height: 44px;
+  margin-left: 4px;
   color: var(--text-secondary);
   background: transparent;
   border: 1px solid var(--border);
-  border-radius: 10px;
+  border-radius: 22px;
   cursor: pointer;
   transition:
     background-color 150ms var(--ease),
@@ -15,5 +16,5 @@
 
 .toggle:hover {
   color: var(--text);
-  background: var(--raised);
+  background: color-mix(in srgb, var(--forest) 8%, transparent);
 }

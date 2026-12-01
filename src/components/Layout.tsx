@@ -1,41 +1,100 @@
-import { Link, Outlet } from 'react-router'
+import { Link, Outlet, useLocation } from 'react-router'
+import { Icon } from './Icon'
 import styles from './Layout.module.css'
 import ThemeToggle from './ThemeToggle'
 
+/** Which screen is shown – decides the navigation and the footer. */
+function useScreen(): 'home' | 'map' | 'place' | 'other' {
+  const { pathname } = useLocation()
+  if (pathname === '/') return 'home'
+  if (/^\/(mapa|trasa)(\/|$)/.test(pathname)) return 'map'
+  if (pathname.startsWith('/miejsce/')) return 'place'
+  return 'other'
+}
+
 export default function Layout() {
+  const screen = useScreen()
+  const onMap = screen === 'map'
+
   return (
-    <div className={styles.shell}>
+    <div className={styles.shell} data-screen={screen}>
       <a href="#tresc" className={styles.skip}>
         Przejdź do treści
       </a>
       <header className={styles.header}>
         <div className={styles.headerInner}>
           <Link to="/" className={styles.brand}>
-            <svg viewBox="0 0 24 32" width="18" height="24" aria-hidden="true">
-              <path
-                fill="currentColor"
-                d="M12 0C5.4 0 0 5.3 0 11.9 0 20.8 12 32 12 32s12-11.2 12-20.1C24 5.3 18.6 0 12 0Zm0 16.5a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9Z"
-              />
-            </svg>
-            Odkryj Lubelskie
+            Lubelskie
           </Link>
-          <ThemeToggle />
+          <nav aria-label="Nawigacja główna" className={styles.topNav}>
+            <Link
+              to="/"
+              className={styles.topLink}
+              aria-current={screen === 'home' ? 'page' : undefined}
+            >
+              Odkrywaj
+            </Link>
+            <Link to="/mapa" className={styles.topLink} aria-current={onMap ? 'page' : undefined}>
+              Mapa i trasa
+            </Link>
+            <ThemeToggle />
+          </nav>
         </div>
       </header>
+
       <main id="tresc" className={styles.main} tabIndex={-1}>
         <Outlet />
       </main>
-      <footer className={styles.footer}>
-        <div className={styles.footerInner}>
-          <p>
-            Projekt na konkurs Chopin IT. Teksty powstały na podstawie źródeł podanych przy każdej
-            ciekawostce.
-          </p>
-          <p>
-            Zdjęcia: Wikimedia Commons (autor i licencja przy każdym zdjęciu). Mapy i trasy: Google.
-          </p>
-        </div>
-      </footer>
+
+      {!onMap && (
+        <footer className={styles.footer}>
+          <div className={styles.footerInner}>
+            <p>
+              Projekt na konkurs Chopin IT. Teksty powstały na podstawie źródeł podanych przy każdej
+              ciekawostce.
+            </p>
+            <p>
+              Zdjęcia: Wikimedia Commons (autor i licencja przy każdym zdjęciu). Mapy i trasy:
+              Google.
+            </p>
+          </div>
+        </footer>
+      )}
+
+      {screen !== 'place' && <TabBar />}
     </div>
+  )
+}
+
+/** Bottom navigation on phones. */
+function TabBar() {
+  const { pathname } = useLocation()
+  // Keep the chosen place when switching between the map and the route tab.
+  const placeId = /^\/(?:mapa|trasa)\/([a-z0-9-]+)$/.exec(pathname)?.[1]
+  const suffix = placeId ? `/${placeId}` : ''
+  const tabs = [
+    { to: '/', label: 'Odkrywaj', icon: 'compass', active: pathname === '/' },
+    { to: `/mapa${suffix}`, label: 'Mapa', icon: 'map', active: pathname.startsWith('/mapa') },
+    {
+      to: `/trasa${suffix}`,
+      label: 'Trasa',
+      icon: 'route',
+      active: pathname.startsWith('/trasa'),
+    },
+  ] as const
+  return (
+    <nav aria-label="Zakładki" className={styles.tabBar}>
+      {tabs.map((tab) => (
+        <Link
+          key={tab.to}
+          to={tab.to}
+          className={styles.tab}
+          aria-current={tab.active ? 'page' : undefined}
+        >
+          <Icon name={tab.icon} size={24} />
+          {tab.label}
+        </Link>
+      ))}
+    </nav>
   )
 }

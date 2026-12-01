@@ -4,9 +4,22 @@
 
 .frame {
   aspect-ratio: 4 / 3;
-  border-radius: var(--radius);
   overflow: hidden;
-  background: color-mix(in srgb, var(--cat) 14%, var(--surface));
+  background: var(--sand);
+}
+
+.frame[data-category='przyroda'],
+.frame[data-category='ukryte'] {
+  background: var(--sage);
+}
+
+.fill,
+.fill .frame {
+  height: 100%;
+}
+
+.fill .frame {
+  aspect-ratio: auto;
 }
 
 .img {
@@ -20,18 +33,14 @@
   height: 100%;
   display: grid;
   place-items: center;
-  color: color-mix(in srgb, var(--cat) 60%, transparent);
-}
-
-.icon {
-  width: 36%;
-  max-width: 72px;
+  color: var(--tile-ink);
+  opacity: 0.6;
 }
 
 .credit {
-  margin-top: 4px;
-  font-size: 0.75rem;
-  color: var(--text-muted);
+  margin-top: 6px;
+  font-size: 12px;
+  color: var(--text-secondary);
   overflow-wrap: anywhere;
 }
 

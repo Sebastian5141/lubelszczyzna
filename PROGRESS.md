@@ -279,6 +279,42 @@ Aby to osiągnąć: zdjęcia na telefonie maksymalnie 500 px, zdjęcie główne 
 skrypt w `index.html` z listą zdjęć, generowany przy budowaniu), przycięte kroje pisma, animacja
 wejścia, która nie ukrywa treści.
 
+## Etap 10: design z pliku `design/Lubelskie — przewodnik.html` ✅
+
+Wygląd całej aplikacji przeniesiony z dostarczonego projektu (6 ekranów: 4 na telefon, 2 na
+komputer). Zastępuje kierunek „Szlak” z etapu 9.
+
+- **Kolory i kroje z projektu:** kremowe tło `#F5F0E6`, ciemna zieleń `#1F4A3F` (wybór, karty),
+  terakota `#B5432A` (główne przyciski), nagłówki Fraunces, tekst Inter. Kroje przycięte do polskich
+  znaków: razem 57 kB. Tryb ciemny zachowany, z kolorami dobranymi do nowej palety.
+- **Nawigacja:** na telefonie dolny pasek „Odkrywaj / Mapa / Trasa”, na komputerze górne menu
+  „Odkrywaj / Mapa i trasa”.
+- **Strona główna:** nagłówek „Odkryj Lubelszczyznę”, wyszukiwarka, kategorie jako pigułki, powiat,
+  „Polecamy” (telefon), „Ciekawostka dnia” (codziennie inna, zawsze z linkiem do źródła i miejsca),
+  lista z ikonami kategorii (telefon) albo karty ze zdjęciami (komputer), pas „Wybierz miejsce,
+  zobacz trasę”.
+- **Karta miejsca:** duże zdjęcie z podpisem autora, zaokrąglony arkusz z treścią, ponumerowane
+  ciekawostki w kolorze terakoty, galeria, przycisk „Wyznacz trasę” przyklejony na dole (telefon)
+  albo w zielonej karcie obok (komputer).
+- **Nowy ekran „Mapa i trasa”** (`/mapa`, `/mapa/:id`, `/trasa`, `/trasa/:id`): na komputerze
+  lista · mapa · szczegóły, na telefonie mapa na cały ekran z wyszukiwarką i wysuwanym panelem.
+  Pinezki jako kropki (wybrane miejsce większe, w terakocie), grupy jako zielone kółka z liczbą,
+  trasa terakotowa z białym obrysem. Wynik trasy w zielonej karcie: czas, odległość, start i cel,
+  przycisk „Rozpocznij nawigację” (otwiera Google Maps). Mapa nie jest już na stronie głównej ani na
+  karcie miejsca – jest w jednym miejscu.
+
+**Różnice względem projektu (świadome):**
+
+- Zamiast 4 kategorii z projektu (Miasta, Przyroda, Historia) jest naszych 8, bo tak są opisane dane.
+- Kafelki z liczbami (np. „1580 – rok założenia”) pominięte: nie mamy takich danych ze źródeł.
+- Na liście miejsc nie ma czasu dojazdu („ok. 1 h 25 min”) – trzeba by pytać Google o 76 tras przy
+  każdym wejściu (koszt). Czas pokazuje się po kliknięciu „Wyznacz trasę”.
+- „Wybór redakcji” → „Polecamy”; „ciekawostki po drodze” → opis tego, co aplikacja naprawdę robi.
+- Rysowana mapa z projektu zastąpiona prawdziwą mapą Google w tych samych kolorach pinezek.
+
+**Lighthouse (telefon):** strona główna 96 / 100 / 79 / 100, karta miejsca 91 / 100 / 79 / 100,
+mapa 98 / 100 / 100 / 100 (wydajność / dostępność / dobre praktyki / SEO).
+
 ## Co dalej (dla właściciela)
 
 1. Założyć klucz Google i stronę na Netlify według [docs/NETLIFY.md](docs/NETLIFY.md).

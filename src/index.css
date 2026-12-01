@@ -1,128 +1,156 @@
 /*
- * Odkryj Lubelskie – "Szlak" design direction.
- * World: a paper hiking map of the region. Warm paper neutrals, Roztocze forest green as the
- * single accent, category colours as PTTK-style trail blazes (white – colour – white).
+ * Odkryj Lubelskie – design from design/Lubelskie — przewodnik.html.
+ * Warm paper background, deep forest green for selection and feature cards, terracotta for the
+ * main actions. Headings in Fraunces, interface text in Inter.
  */
 /*
- * Fonts (SIL Open Font License, files in /public/fonts): subsets with Latin and Latin Extended-A
- * (Polish letters ą, ę, ł, ś…), Instrument Sans trimmed to weights 400–600, Newsreader to 500. Instrument Sans is preloaded in
- * index.html so text appears quickly.
+ * Fonts (SIL Open Font License, files and licences in /public/fonts): subsets with Latin and
+ * Latin Extended-A (Polish letters ą, ę, ł, ś…). Inter is variable (weights 400–600), Fraunces is
+ * a single static weight 600. Inter is preloaded in index.html so text appears quickly.
  */
 @font-face {
-  font-family: 'Instrument Sans Variable';
+  font-family: 'Inter';
   font-style: normal;
   font-display: swap;
   font-weight: 400 600;
-  src: url('/fonts/instrument-sans-400-600-latin.woff2') format('woff2-variations');
+  src: url('/fonts/inter-400-600-latin.woff2') format('woff2');
   unicode-range:
-    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329,
-    U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    U+0020-007E, U+00A0-00FF, U+2013-2014, U+2018-201E, U+2022, U+2026, U+2190, U+2192, U+2212;
 }
 
 @font-face {
-  font-family: 'Instrument Sans Variable';
+  font-family: 'Inter';
   font-style: normal;
   font-display: swap;
   font-weight: 400 600;
-  src: url('/fonts/instrument-sans-400-600-latin-ext.woff2') format('woff2-variations');
-  unicode-range:
-    U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329,
-    U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F,
-    U+A720-A7FF;
+  src: url('/fonts/inter-400-600-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-017F;
 }
 
 @font-face {
-  font-family: 'Newsreader Variable';
+  font-family: 'Fraunces';
   font-style: normal;
   font-display: swap;
-  font-weight: 500;
-  src: url('/fonts/newsreader-500-latin.woff2') format('woff2');
+  font-weight: 500 700;
+  src: url('/fonts/fraunces-600-latin.woff2') format('woff2');
   unicode-range:
-    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329,
-    U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    U+0020-007E, U+00A0-00FF, U+2013-2014, U+2018-201E, U+2022, U+2026, U+2190, U+2192, U+2212;
 }
 
 @font-face {
-  font-family: 'Newsreader Variable';
+  font-family: 'Fraunces';
   font-style: normal;
   font-display: swap;
-  font-weight: 500;
-  src: url('/fonts/newsreader-500-latin-ext.woff2') format('woff2');
-  unicode-range:
-    U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329,
-    U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F,
-    U+A720-A7FF;
+  font-weight: 500 700;
+  src: url('/fonts/fraunces-600-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-017F;
 }
 
 :root {
-  --font-ui: 'Instrument Sans Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --font-display: 'Newsreader Variable', Georgia, 'Times New Roman', serif;
+  --font-ui: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
 
-  /* Warm paper ramp (light) */
-  --bg: #f7f4ee;
-  --surface: #fdfbf7;
-  --raised: #efe9df;
-  --text: #1f1b16;
-  --text-secondary: #5e554a;
-  --text-muted: #6f675b;
-  --border: rgb(31 27 22 / 10%);
-  --border-strong: rgb(31 27 22 / 22%);
+  /* Paper */
+  --bg: #f5f0e6;
+  --surface: #ffffff;
+  --bar: #fbf8f1;
+  --text: #1c2b27;
+  --text-body: #3e4a45;
+  --text-secondary: #5b6660;
+  --border: #ddd5c4;
+  --border-strong: #cfc7b4;
+  --divider: #e2dac8;
 
-  /* Accent: Roztocze forest green */
-  --accent: #2f6b3a;
-  --accent-ink: #2a5f34;
+  /* Forest green: selection, feature cards */
+  --forest: #1f4a3f;
+  --on-forest: #f5f0e6;
+  --forest-label: #f0c9a0;
+
+  /* Terracotta: main actions */
+  --accent: #b5432a;
+  --accent-hover: #9e3922;
   --on-accent: #ffffff;
-  --link: #2a5f34;
-  --focus: #2f6b3a;
-  --danger: #b42318;
-  --surface-muted: #e9e3d8;
+  --accent-text: #b5432a;
 
-  --radius: 14px;
-  --radius-sm: 8px;
-  --shadow-float: 0 8px 24px rgb(31 27 22 / 8%);
+  /* Category tiles and the map placeholder */
+  --sand: #e6dcc8;
+  --sage: #d5e0d3;
+  --tile-ink: #1f4a3f;
+  --map-bg: #ece8db;
+
+  --link: #1f4a3f;
+  --focus: #1f4a3f;
+  --danger: #b42318;
+  --shadow-float: 0 4px 16px rgb(28 43 39 / 12%);
+  --shadow-sheet: 0 -6px 24px rgb(28 43 39 / 14%);
+
+  --radius-control: 16px;
+  --radius-card: 24px;
+  --radius-sheet: 28px;
+  --radius-feature: 32px;
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --tabbar-height: 68px;
   color-scheme: light;
 }
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme='light']) {
-    --bg: #161513;
-    --surface: #1c1a18;
-    --raised: #262421;
-    --text: #efe9de;
-    --text-secondary: #b3ab9f;
-    --text-muted: #9a9387;
-    --border: rgb(239 233 222 / 9%);
-    --border-strong: rgb(239 233 222 / 20%);
-    --accent: #8cc196;
-    --accent-ink: #9fd0a8;
-    --on-accent: #10200f;
-    --link: #9fd0a8;
-    --focus: #9fd0a8;
+    --bg: #111915;
+    --surface: #18221e;
+    --bar: #141d19;
+    --text: #eee8dc;
+    --text-body: #d3cec3;
+    --text-secondary: #a3ada7;
+    --border: #2c3833;
+    --border-strong: #3d4a44;
+    --divider: #25302b;
+    --forest: #24564a;
+    --on-forest: #f5f0e6;
+    --forest-label: #f0c9a0;
+    --accent: #b5432a;
+    --accent-hover: #c4502f;
+    --on-accent: #ffffff;
+    --accent-text: #ec9575;
+    --sand: #2b2924;
+    --sage: #1f2e27;
+    --tile-ink: #cfe0d2;
+    --map-bg: #1a2420;
+    --link: #a9d4bd;
+    --focus: #a9d4bd;
     --danger: #f2877d;
-    --surface-muted: #23211e;
-    --shadow-float: 0 8px 24px rgb(0 0 0 / 35%);
+    --shadow-float: 0 4px 16px rgb(0 0 0 / 40%);
+    --shadow-sheet: 0 -6px 24px rgb(0 0 0 / 45%);
     color-scheme: dark;
   }
 }
 
 :root[data-theme='dark'] {
-  --bg: #161513;
-  --surface: #1c1a18;
-  --raised: #262421;
-  --text: #efe9de;
-  --text-secondary: #b3ab9f;
-  --text-muted: #9a9387;
-  --border: rgb(239 233 222 / 9%);
-  --border-strong: rgb(239 233 222 / 20%);
-  --accent: #8cc196;
-  --accent-ink: #9fd0a8;
-  --on-accent: #10200f;
-  --link: #9fd0a8;
-  --focus: #9fd0a8;
+  --bg: #111915;
+  --surface: #18221e;
+  --bar: #141d19;
+  --text: #eee8dc;
+  --text-body: #d3cec3;
+  --text-secondary: #a3ada7;
+  --border: #2c3833;
+  --border-strong: #3d4a44;
+  --divider: #25302b;
+  --forest: #24564a;
+  --on-forest: #f5f0e6;
+  --forest-label: #f0c9a0;
+  --accent: #b5432a;
+  --accent-hover: #c4502f;
+  --on-accent: #ffffff;
+  --accent-text: #ec9575;
+  --sand: #2b2924;
+  --sage: #1f2e27;
+  --tile-ink: #cfe0d2;
+  --map-bg: #1a2420;
+  --link: #a9d4bd;
+  --focus: #a9d4bd;
   --danger: #f2877d;
-  --surface-muted: #23211e;
-  --shadow-float: 0 8px 24px rgb(0 0 0 / 35%);
+  --shadow-float: 0 4px 16px rgb(0 0 0 / 40%);
+  --shadow-sheet: 0 -6px 24px rgb(0 0 0 / 45%);
   color-scheme: dark;
 }
 
@@ -143,7 +171,6 @@ body {
   line-height: 1.55;
   color: var(--text);
   background: var(--bg);
-  font-variant-numeric: tabular-nums;
   transition:
     background-color 180ms var(--ease),
     color 180ms var(--ease);
@@ -172,27 +199,27 @@ img {
 h1,
 h2,
 h3 {
-  line-height: 1.2;
-  font-weight: 500;
-  letter-spacing: 0;
-}
-
-h1,
-h2 {
+  margin: 0;
   font-family: var(--font-display);
-  font-weight: 500;
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: 0;
+  text-wrap: balance;
 }
 
-h2 {
-  font-size: 1.5rem;
+p {
+  text-wrap: pretty;
 }
 
 code {
   font-size: 0.85em;
 }
 
-button {
-  font-family: inherit;
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
 }
 
 .visually-hidden {
@@ -205,6 +232,147 @@ button {
   clip: rect(0 0 0 0);
   white-space: nowrap;
   border: 0;
+}
+
+/* Small label above a heading, e.g. "Województwo lubelskie". */
+.eyebrow {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+
+/* Pill filter / choice button. */
+.chip {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 44px;
+  padding: 0 18px;
+  border-radius: 22px;
+  border: 1px solid var(--border-strong);
+  background: transparent;
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 500;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    background-color 150ms var(--ease),
+    border-color 150ms var(--ease);
+}
+
+.chip:hover {
+  border-color: var(--forest);
+}
+
+.chip[aria-pressed='true'] {
+  border-color: var(--forest);
+  background: var(--forest);
+  color: var(--on-forest);
+  font-weight: 600;
+}
+
+.chip:disabled {
+  cursor: default;
+  opacity: 0.6;
+}
+
+/* Main action: terracotta. */
+.cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 54px;
+  padding: 0 24px;
+  border: 0;
+  border-radius: var(--radius-control);
+  background: var(--accent);
+  color: var(--on-accent);
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 150ms var(--ease);
+}
+
+.cta:hover {
+  background: var(--accent-hover);
+}
+
+.cta:disabled {
+  cursor: default;
+  opacity: 0.55;
+}
+
+/* Secondary action: outlined in forest green. */
+.cta-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 52px;
+  padding: 0 20px;
+  border: 1px solid var(--forest);
+  border-radius: var(--radius-control);
+  background: transparent;
+  color: var(--text);
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.cta-outline:hover {
+  background: color-mix(in srgb, var(--forest) 8%, transparent);
+}
+
+/* Search field with an icon. */
+.search {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 52px;
+  padding: 0 16px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-control);
+}
+
+.search:focus-within {
+  border-color: var(--forest);
+}
+
+.search input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  font-size: 15px;
+}
+
+.search input::placeholder {
+  color: var(--text-secondary);
+  opacity: 1;
+}
+
+/* Text link in terracotta, e.g. "Zobacz na mapie". */
+.text-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--accent-text);
+  text-decoration: none;
+}
+
+.text-link:hover {
+  text-decoration: underline;
 }
 
 /*

@@ -1,0 +1,60 @@
+/* 32 px touch target around the visible dot. */
+.hit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  transform: translateY(50%);
+  cursor: pointer;
+}
+
+.dot {
+  display: block;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #1f4a3f;
+  border: 3px solid #f5f0e6;
+  box-shadow: 0 2px 6px rgb(28 43 39 / 30%);
+  transition:
+    width 150ms ease,
+    height 150ms ease;
+}
+
+.hit:hover .dot {
+  width: 20px;
+  height: 20px;
+}
+
+.active,
+.hit:hover .active {
+  width: 24px;
+  height: 24px;
+  background: #b5432a;
+}
+
+.cluster {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 36px;
+  height: 36px;
+  padding: 0 8px;
+  transform: translateY(50%);
+  border-radius: 18px;
+  background: #1f4a3f;
+  border: 3px solid #f5f0e6;
+  box-shadow: 0 2px 6px rgb(28 43 39 / 30%);
+  color: #f5f0e6;
+  font:
+    600 13px/1 'Inter',
+    system-ui,
+    sans-serif;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dot {
+    transition: none;
+  }
+}

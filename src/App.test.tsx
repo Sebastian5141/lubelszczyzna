@@ -1,4 +1,4 @@
-import { render, screen } from '@testing-library/react'
+import { render, screen, within } from '@testing-library/react'
 import { MemoryRouter } from 'react-router'
 import { describe, expect, it } from 'vitest'
 import App from './App'
@@ -15,9 +15,16 @@ describe('App routing', () => {
   it('shows the home page at /', () => {
     renderAt('/')
     expect(
-      screen.getByRole('heading', { level: 1, name: 'Lubelskie od Roztocza po Polesie' }),
+      screen.getByRole('heading', { level: 1, name: 'Odkryj Lubelszczyznę' }),
     ).toBeInTheDocument()
     expect(screen.getByRole('list', { name: 'Lista miejsc' })).toBeInTheDocument()
+  })
+
+  it('shows a fact of the day with its source', () => {
+    renderAt('/')
+    const card = screen.getByRole('region', { name: 'Ciekawostka dnia' })
+    expect(card.querySelector('a[href^="/miejsce/"]')).not.toBeNull()
+    expect(card.querySelector('a[href^="https://"]')).toHaveTextContent(/^źródło:/)
   })
 
   it('shows the place page at /miejsce/:id', async () => {
@@ -27,6 +34,36 @@ describe('App routing', () => {
     )
     expect(await screen.findByRole('heading', { name: 'Ciekawostki' })).toBeInTheDocument()
     expect(screen.getAllByRole('link', { name: /źródło:/ }).length).toBeGreaterThanOrEqual(3)
+    expect(screen.getByRole('link', { name: 'Wyznacz trasę' })).toHaveAttribute(
+      'href',
+      '/trasa/zamosc-rynek-wielki',
+    )
+  })
+
+  it('shows the chosen place on the map screen', async () => {
+    renderAt('/mapa/zamosc-rynek-wielki')
+    const panel = await screen.findByRole('complementary', { name: 'Wybrane miejsce' })
+    expect(panel).toHaveTextContent('Rynek Wielki w Zamościu')
+    expect(within(panel).getByRole('link', { name: 'Trasa' })).toHaveAttribute(
+      'href',
+      '/trasa/zamosc-rynek-wielki',
+    )
+  })
+
+  it('shows the route planner on the route screen', async () => {
+    renderAt('/trasa/zamosc-rynek-wielki')
+    expect(await screen.findByLabelText('Miasto startowe')).toBeInTheDocument()
+    expect(screen.getByRole('link', { name: 'Otwórz w Google Maps' })).toBeInTheDocument()
+  })
+
+  it('asks for a destination on the route screen without a place', async () => {
+    renderAt('/trasa')
+    expect(await screen.findByRole('heading', { name: 'Wybierz cel podróży' })).toBeInTheDocument()
+  })
+
+  it('shows the 404 page for an unknown place on the map', async () => {
+    renderAt('/mapa/nie-ma-takiego')
+    expect(await screen.findByRole('heading', { name: 'Nie ma takiej strony' })).toBeInTheDocument()
   })
 
   it('shows the 404 page for an unknown place id', async () => {
@@ -62,9 +99,9 @@ describe('Home page search', () => {
 })
 
 describe('Without a Google Maps key', () => {
-  it('still shows content and a readable map message', () => {
-    renderAt('/')
-    expect(screen.getAllByText('Mapa jest chwilowo niedostępna.').length).toBeGreaterThan(0)
-    expect(screen.getByRole('list', { name: 'Lista miejsc' })).toBeInTheDocument()
+  it('still shows the places and a readable map message', async () => {
+    renderAt('/mapa')
+    expect(await screen.findByText('Mapa jest chwilowo niedostępna.')).toBeInTheDocument()
+    expect(screen.getByRole('list', { name: 'Wyniki' })).toHaveTextContent('Zamek Lubelski')
   })
 })

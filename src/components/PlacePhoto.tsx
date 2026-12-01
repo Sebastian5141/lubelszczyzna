@@ -1,6 +1,7 @@
 import { getCategory } from '../data/categories'
 import type { CategoryId, Photo } from '../data/schema'
 import { sizedThumb, thumbSrcSet } from '../lib/photos'
+import { LineIcon } from './Icon'
 import styles from './PlacePhoto.module.css'
 
 interface Props {
@@ -14,6 +15,8 @@ interface Props {
   sizes?: string
   /** Largest thumbnail width to load (330 for small cards). */
   maxWidth?: 330 | 500 | 960
+  /** Fill the parent's height instead of keeping a 4:3 frame. */
+  fill?: boolean
 }
 
 /** Fixed-ratio photo with a tidy placeholder when there is no picture. */
@@ -25,11 +28,11 @@ export default function PlacePhoto({
   eager,
   sizes,
   maxWidth = 960,
+  fill,
 }: Props) {
-  const color = getCategory(category).color
   return (
-    <figure className={styles.figure}>
-      <div className={styles.frame} style={{ '--cat': color } as React.CSSProperties}>
+    <figure className={fill ? `${styles.figure} ${styles.fill}` : styles.figure}>
+      <div className={styles.frame} data-category={category}>
         {photo?.thumbUrl ? (
           <picture>
             {maxWidth > 500 && (
@@ -55,12 +58,7 @@ export default function PlacePhoto({
           </picture>
         ) : (
           <div className={styles.placeholder} role="img" aria-label={`${alt} (brak zdjęcia)`}>
-            <svg viewBox="0 0 24 24" aria-hidden="true" className={styles.icon}>
-              <path
-                fill="currentColor"
-                d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"
-              />
-            </svg>
+            <LineIcon d={getCategory(category).icon} size={40} />
           </div>
         )}
       </div>

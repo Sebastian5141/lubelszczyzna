@@ -5,15 +5,17 @@ export type TravelModeId = 'DRIVING' | 'TRANSIT' | 'WALKING' | 'BICYCLING'
 export interface TravelModeInfo {
   id: TravelModeId
   label: string
+  /** "… km · samochodem" */
+  phrase: string
   /** Value of `travelmode` in a Google Maps URL. */
   urlMode: 'driving' | 'transit' | 'walking' | 'bicycling'
 }
 
 export const TRAVEL_MODES: readonly TravelModeInfo[] = [
-  { id: 'DRIVING', label: 'Samochód', urlMode: 'driving' },
-  { id: 'TRANSIT', label: 'Komunikacja', urlMode: 'transit' },
-  { id: 'WALKING', label: 'Pieszo', urlMode: 'walking' },
-  { id: 'BICYCLING', label: 'Rower', urlMode: 'bicycling' },
+  { id: 'DRIVING', label: 'Samochód', phrase: 'samochodem', urlMode: 'driving' },
+  { id: 'TRANSIT', label: 'Komunikacja', phrase: 'komunikacją', urlMode: 'transit' },
+  { id: 'WALKING', label: 'Pieszo', phrase: 'pieszo', urlMode: 'walking' },
+  { id: 'BICYCLING', label: 'Rower', phrase: 'rowerem', urlMode: 'bicycling' },
 ]
 
 export function getTravelMode(id: TravelModeId): TravelModeInfo {

@@ -15,7 +15,7 @@ export default function PhotoGallery({
   return (
     <section className={styles.gallery} aria-labelledby="gallery-title">
       <h2 id="gallery-title" className={styles.title}>
-        Zdjęcia: {placeName}
+        Zdjęcia
       </h2>
       <ul className={styles.grid}>
         {photos.map((photo, index) => (

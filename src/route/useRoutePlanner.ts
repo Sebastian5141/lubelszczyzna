@@ -1,4 +1,4 @@
-import { useCallback, useState } from 'react'
+import { useCallback, useEffect, useRef, useState } from 'react'
 import type { PlaceSummary } from '../data/schema'
 import { computeRoute } from './computeRoute'
 import {
@@ -28,9 +28,13 @@ export interface RoutePlanner {
   selectRoute: (index: number) => void
 }
 
-/** All route-panel state for one place. `lib` is the Google Routes library (null without a key). */
+/**
+ * All route-panel state. `place` is the destination (none chosen yet: undefined), `lib` is the
+ * Google Routes library (null without a key). Choosing another destination clears the old
+ * result but keeps the start and the travel mode.
+ */
 export function useRoutePlanner(
-  place: PlaceSummary,
+  place: PlaceSummary | undefined,
   lib: google.maps.RoutesLibrary | null,
 ): RoutePlanner {
   const [origin, setOriginState] = useState<RouteOrigin | null>(null)
@@ -38,15 +42,29 @@ export function useRoutePlanner(
   const [state, setState] = useState<PlannerState>({ status: 'idle' })
   const [locating, setLocating] = useState(false)
   const [locationError, setLocationError] = useState<string | null>(null)
+  const [destinationId, setDestinationId] = useState(place?.id)
+
+  if (destinationId !== place?.id) {
+    setDestinationId(place?.id)
+    setState({ status: 'idle' })
+  }
+
+  // A route that arrives after the destination (or start, or mode) changed is ignored.
+  const request = useRef(0)
+  useEffect(() => {
+    request.current++
+  }, [place?.id])
 
   // Changing the start or the mode clears the old result; a new route is computed only on click.
   const setOrigin = useCallback((next: RouteOrigin | null) => {
+    request.current++
     setOriginState(next)
     setLocationError(null)
     setState({ status: 'idle' })
   }, [])
 
   const setMode = useCallback((next: TravelModeId) => {
+    request.current++
     setModeState(next)
     setState({ status: 'idle' })
   }, [])
@@ -79,21 +97,25 @@ export function useRoutePlanner(
     )
   }, [setOrigin])
 
+  const lat = place?.lat
+  const lng = place?.lng
   const compute = useCallback(() => {
-    if (!origin) return
+    if (!origin || lat === undefined || lng === undefined) return
     if (!lib) {
       setState({ status: 'error', problem: 'no-key' })
       return
     }
     setState({ status: 'loading' })
-    void computeRoute(lib, origin, { lat: place.lat, lng: place.lng }, mode).then((outcome) => {
+    const current = ++request.current
+    void computeRoute(lib, origin, { lat, lng }, mode).then((outcome) => {
+      if (current !== request.current) return
       setState(
         outcome.ok
           ? { status: 'done', routes: outcome.routes, selected: 0 }
           : { status: 'error', problem: outcome.problem },
       )
     })
-  }, [lib, origin, mode, place.lat, place.lng])
+  }, [lib, origin, mode, lat, lng])
 
   const selectRoute = useCallback((index: number) => {
     setState((s) => (s.status === 'done' ? { ...s, selected: index } : s))
@@ -105,7 +127,7 @@ export function useRoutePlanner(
     state,
     locating,
     locationError,
-    canCompute: origin !== null && state.status !== 'loading',
+    canCompute: origin !== null && place !== undefined && state.status !== 'loading',
     setOrigin,
     setMode,
     locateMe,

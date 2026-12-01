@@ -1,124 +1,212 @@
 .page {
-  padding-top: 8px;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+/* Photo across the top; the content sheet slides over its lower edge. */
+.hero {
+  position: relative;
+  height: 300px;
+  background: var(--forest);
 }
 
 .back {
-  margin: 0 0 16px;
-  font-size: 14px;
-}
-
-.back a {
-  color: var(--text-secondary);
-  text-decoration: none;
-}
-
-.back a:hover {
+  position: absolute;
+  left: 16px;
+  top: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 22px;
+  background: var(--bg);
   color: var(--text);
-  text-decoration: underline;
+  box-shadow: 0 2px 8px rgb(28 43 39 / 20%);
+}
+
+.credit {
+  position: absolute;
+  right: 12px;
+  top: 16px;
+  max-width: calc(100% - 88px);
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgb(20 30 26 / 62%);
+  color: #f5f0e6;
+}
+
+.credit figcaption {
+  margin: 0;
+  color: inherit;
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+.sheet {
+  position: relative;
+  margin-top: -28px;
+  padding: 28px 24px 32px;
+  border-radius: var(--radius-sheet) var(--radius-sheet) 0 0;
+  background: var(--bg);
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  min-width: 0;
 }
 
 .header {
-  margin-bottom: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
 }
 
 .title {
-  margin: 8px 0 4px;
   font-size: 36px;
-  line-height: 1.1;
-  letter-spacing: -0.02em;
+  line-height: 1.05;
 }
 
 .where {
   margin: 0;
+  font-size: 16px;
   color: var(--text-secondary);
 }
 
-.layout {
-  display: grid;
-  gap: 32px;
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
 }
 
-.main {
-  min-width: 0;
+.badgeFilled,
+.badgeOutline {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  padding: 0 12px;
+  border-radius: 999px;
+  font-size: 13px;
+}
+
+.badgeFilled {
+  background: var(--forest);
+  color: var(--on-forest);
+  font-weight: 600;
+}
+
+.badgeOutline {
+  border: 1px solid var(--border-strong);
+  color: var(--text);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.badgeOutline:hover {
+  border-color: var(--forest);
 }
 
 .short {
-  margin: 20px 0 32px;
-  font-size: 18px;
-  line-height: 1.6;
-  color: var(--text);
-}
-
-.main h2 {
-  margin: 0 0 16px;
-  font-size: 26px;
-}
-
-.facts {
-  display: grid;
-  gap: 16px;
-  margin: 0 0 32px;
-  padding: 0;
-  list-style: none;
-  counter-reset: fact;
-}
-
-.facts li {
-  position: relative;
-  padding-left: 40px;
-  counter-increment: fact;
-}
-
-.facts li::before {
-  content: counter(fact);
-  position: absolute;
-  left: 0;
-  top: 0;
-  display: grid;
-  place-items: center;
-  width: 28px;
-  height: 28px;
-  font-size: 13px;
-  font-weight: 600;
-  color: var(--accent-ink);
-  background: color-mix(in srgb, var(--accent) 14%, var(--surface));
-  border-radius: 50%;
-}
-
-.source {
-  display: inline-block;
-  margin-top: 2px;
-  font-size: 13px;
-  color: var(--text-muted);
-  white-space: nowrap;
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.55;
 }
 
 .note {
+  margin: 0;
   font-size: 13px;
-  color: var(--text-muted);
+  color: var(--text-secondary);
 }
 
-.map {
-  height: 360px;
+/* Phones: the route button sticks to the bottom of the screen. */
+.side {
+  position: sticky;
+  bottom: 0;
+  z-index: 5;
+  margin: 32px -24px -32px;
+  padding: 12px 24px calc(12px + env(safe-area-inset-bottom));
+  background: var(--bar);
+  border-top: 1px solid var(--border);
+}
+
+.routeCard > :not(.routeButton) {
+  display: none;
+}
+
+.routeButton {
+  width: 100%;
 }
 
 @media (min-width: 900px) {
-  .title {
-    font-size: 48px;
-    letter-spacing: -0.02em;
+  .page {
+    padding: 8px 40px 0;
   }
 
-  .layout {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    gap: 48px;
+  .hero {
+    height: 440px;
+    overflow: hidden;
+    border-radius: var(--radius-feature);
+  }
+
+  .sheet {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 360px;
+    gap: 64px;
     align-items: start;
+    margin-top: 0;
+    padding: 40px 0 72px;
+    border-radius: 0;
+  }
+
+  .main {
+    max-width: 720px;
+  }
+
+  .title {
+    font-size: 56px;
   }
 
   .side {
-    position: sticky;
-    top: 72px;
-    max-height: calc(100vh - 88px);
-    overflow-y: auto;
-    padding-bottom: 8px;
+    top: 24px;
+    bottom: auto;
+    margin: 0;
+    padding: 0;
+    background: none;
+    border: 0;
+  }
+
+  .routeCard {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 24px;
+    border-radius: 20px;
+    background: var(--forest);
+    color: var(--on-forest);
+  }
+
+  .routeCard > :not(.routeButton) {
+    display: block;
+  }
+
+  .routeLabel {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--forest-label);
+  }
+
+  .routeCard p {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.5;
+  }
+
+  .routeButton {
+    margin-top: 4px;
   }
 }

@@ -1,0 +1,66 @@
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.title {
+  font-size: 24px;
+}
+
+.facts {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.fact {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+}
+
+.number {
+  flex: none;
+  width: 32px;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 26px;
+  line-height: 1;
+  color: var(--accent-text);
+}
+
+.fact p,
+.tips {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+.source {
+  font-size: 13px;
+  color: var(--text-secondary);
+  white-space: nowrap;
+}
+
+.note {
+  margin: 0;
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.compact {
+  gap: 14px;
+}
+
+.compact .title {
+  font-size: 22px;
+}
+
+.compact .number {
+  width: 28px;
+  font-size: 24px;
+}
