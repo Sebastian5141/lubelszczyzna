@@ -6,7 +6,7 @@ cmentarze, miejsca sakralne, muzea, przyrodę, miejsca pamięci i miejsca ukryte
 
 ## Jak uruchomić na swoim komputerze
 
-1. Zainstaluj [Node.js](https://nodejs.org/) (wersja 20.19 lub nowsza).
+1. Zainstaluj [Node.js](https://nodejs.org/) (wersja 22.22 lub nowsza, najlepiej 24).
 2. W folderze projektu wpisz w terminalu:
 
    ```bash
@@ -60,7 +60,7 @@ i uruchamiając `npm run fetch-photos`.
 ## Publikacja
 
 Strona jest publikowana na Netlify automatycznie po każdym wysłaniu zmian na GitHuba (ustawienia w
-pliku `netlify.toml`).
+pliku `netlify.toml`). Instrukcja krok po kroku: [docs/NETLIFY.md](docs/NETLIFY.md).
 
 ## Technologie
 

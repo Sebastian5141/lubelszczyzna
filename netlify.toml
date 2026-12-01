@@ -3,7 +3,7 @@
   publish = "dist"
 
 [build.environment]
-  NODE_VERSION = "22"
+  NODE_VERSION = "24"
 
 # Single Page App: every address (e.g. /miejsce/zamosc-rynek-wielki) serves index.html
 [[redirects]]
