@@ -1,10 +1,10 @@
 import { Link } from 'react-router'
-import type { Place } from '../data/schema'
+import type { PlaceSummary } from '../data/schema'
 import CategoryBadge from './CategoryBadge'
 import styles from './PlaceCard.module.css'
 import PlacePhoto from './PlacePhoto'
 
-export default function PlaceCard({ place }: { place: Place }) {
+export default function PlaceCard({ place }: { place: PlaceSummary }) {
   return (
     <article className={styles.card}>
       <div className={styles.thumb}>

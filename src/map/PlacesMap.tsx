@@ -3,7 +3,7 @@ import { AdvancedMarker, InfoWindow, Map, useMap } from '@vis.gl/react-google-ma
 import { useCallback, useEffect, useMemo, useState } from 'react'
 import { Link } from 'react-router'
 import { getCategory } from '../data/categories'
-import type { Place } from '../data/schema'
+import type { PlaceSummary } from '../data/schema'
 import CategoryPin from './CategoryPin'
 import { GOOGLE_MAP_ID, REGION_BOUNDS, REGION_CENTER } from './config'
 import MapFrame from './MapFrame'
@@ -12,14 +12,13 @@ import styles from './PlacesMap.module.css'
 type MarkerElement = google.maps.marker.AdvancedMarkerElement
 
 interface Props {
-  places: readonly Place[]
-  height?: string
+  places: readonly PlaceSummary[]
 }
 
 /** Map of many places: coloured pins, clustering when zoomed out, preview on click. */
-export default function PlacesMap({ places, height }: Props) {
+export default function PlacesMap({ places }: Props) {
   return (
-    <MapFrame height={height}>
+    <MapFrame>
       <Map
         mapId={GOOGLE_MAP_ID}
         defaultCenter={REGION_CENTER}
@@ -37,7 +36,7 @@ export default function PlacesMap({ places, height }: Props) {
   )
 }
 
-function ClusteredMarkers({ places }: { places: readonly Place[] }) {
+function ClusteredMarkers({ places }: { places: readonly PlaceSummary[] }) {
   const map = useMap()
   const [markers, setMarkers] = useState<Record<string, MarkerElement>>({})
   const [selectedId, setSelectedId] = useState<string | null>(null)

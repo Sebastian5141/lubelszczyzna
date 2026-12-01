@@ -42,6 +42,10 @@ Aplikacja działa także bez klucza (lista miejsc i ciekawostki), ale mapa i tra
    VITE_GOOGLE_MAP_ID=twój_map_id
    ```
 
+Uwaga: klucz do map Google działa w przeglądarce, więc każdy odwiedzający może go zobaczyć w kodzie
+strony – tak działa każda mapa Google na stronach www. Dlatego **koniecznie** ogranicz klucz do
+adresów swojej strony (punkt 3), wtedy nikt inny nie użyje go na swojej stronie.
+
 **Nigdy nie wysyłaj pliku `.env.local` na GitHuba** (jest w `.gitignore`). Na Netlify te same
 wartości wpisuje się w ustawieniach strony jako zmienne środowiskowe.
 

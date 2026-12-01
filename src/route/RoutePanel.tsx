@@ -1,5 +1,5 @@
 import { useId } from 'react'
-import type { Place } from '../data/schema'
+import type { PlaceSummary } from '../data/schema'
 import styles from './RoutePanel.module.css'
 import type { RoutePlanner } from './useRoutePlanner'
 import {
@@ -13,7 +13,7 @@ import {
 } from './routeUtils'
 
 interface Props {
-  place: Place
+  place: PlaceSummary
   planner: RoutePlanner
   /** False when there is no Google Maps key – only the Google Maps link is offered. */
   mapsAvailable: boolean

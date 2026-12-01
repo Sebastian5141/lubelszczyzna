@@ -18,6 +18,7 @@
 
 .main {
   flex: 1;
+  min-height: 100vh;
   width: 100%;
   max-width: 1200px;
   margin: 0 auto;
@@ -29,4 +30,23 @@
   border-top: 1px solid #ddd;
   font-size: 0.85rem;
   color: #555;
+}
+
+.skip {
+  position: absolute;
+  left: 8px;
+  top: -100px;
+  z-index: 10;
+  padding: 8px 12px;
+  background: var(--surface);
+  border: 2px solid var(--focus);
+  border-radius: var(--radius-sm);
+}
+
+.skip:focus {
+  top: 8px;
+}
+
+.main:focus {
+  outline: none;
 }

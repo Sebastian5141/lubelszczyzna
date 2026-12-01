@@ -1,17 +1,7 @@
 import { z } from 'zod'
+import { CATEGORY_IDS, type CategoryId } from './categoryIds.ts'
 
-export const CATEGORY_IDS = [
-  'zabytki',
-  'zamki-palace',
-  'cmentarze',
-  'sakralne',
-  'muzea',
-  'przyroda',
-  'pamiec',
-  'ukryte',
-] as const
-
-export type CategoryId = (typeof CATEGORY_IDS)[number]
+export { CATEGORY_IDS, type CategoryId }
 
 /** Rough bounding box of the Lublin Voivodeship. */
 export const REGION_BOUNDS = { minLat: 50.25, maxLat: 52.3, minLng: 21.6, maxLng: 24.15 } as const
@@ -68,3 +58,8 @@ export const placesSchema = z.array(placeSchema).superRefine((places, ctx) => {
 export type Photo = z.infer<typeof photoSchema>
 export type Fact = z.infer<typeof factSchema>
 export type Place = z.infer<typeof placeSchema>
+
+/** Fields shown only on the place page (loaded separately). */
+export type PlaceDetails = Pick<Place, 'facts' | 'tips' | 'gallery' | 'verified'>
+/** Fields needed for the list, the map and searching. */
+export type PlaceSummary = Omit<Place, keyof PlaceDetails>

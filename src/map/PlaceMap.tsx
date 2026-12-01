@@ -1,13 +1,12 @@
 import { AdvancedMarker, Map } from '@vis.gl/react-google-maps'
 import type { ReactNode } from 'react'
-import type { Place } from '../data/schema'
+import type { PlaceSummary } from '../data/schema'
 import CategoryPin from './CategoryPin'
 import { GOOGLE_MAP_ID } from './config'
 import MapFrame from './MapFrame'
 
 interface Props {
-  place: Place
-  height?: string
+  place: PlaceSummary
   /** Extra map layers, e.g. the route. */
   children?: ReactNode
   onMapClick?: (position: google.maps.LatLngLiteral) => void
@@ -16,9 +15,9 @@ interface Props {
 }
 
 /** Map centred on one place. */
-export default function PlaceMap({ place, height, children, onMapClick, hidePin }: Props) {
+export default function PlaceMap({ place, children, onMapClick, hidePin }: Props) {
   return (
-    <MapFrame height={height}>
+    <MapFrame>
       <Map
         mapId={GOOGLE_MAP_ID}
         defaultCenter={{ lat: place.lat, lng: place.lng }}

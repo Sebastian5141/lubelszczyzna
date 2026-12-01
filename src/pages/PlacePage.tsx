@@ -1,36 +1,31 @@
-import { useCallback, useState } from 'react'
+import { lazy, Suspense, useCallback, useState } from 'react'
 import { Link, useParams } from 'react-router'
 import CategoryBadge from '../components/CategoryBadge'
-import PhotoGallery from '../components/PhotoGallery'
 import PlacePhoto from '../components/PlacePhoto'
-import { getPlace } from '../data/places'
-import type { Place } from '../data/schema'
+import { getPlaceSummary } from '../data/places'
+import type { PlaceSummary } from '../data/schema'
 import { HAS_MAPS_KEY } from '../map/config'
-import PlaceMap from '../map/PlaceMap'
-import RouteLayer from '../route/RouteLayer'
+import MapSlot from '../map/MapSlot'
 import RoutePanel from '../route/RoutePanel'
-import RoutesLibraryLoader from '../route/RoutesLibraryLoader'
 import { useRoutePlanner } from '../route/useRoutePlanner'
 import NotFoundPage from './NotFoundPage'
 import styles from './PlacePage.module.css'
 
-function sourceLabel(url: string): string {
-  try {
-    return new URL(url).hostname.replace(/^www\./, '')
-  } catch {
-    return url
-  }
-}
+// Facts and photo galleries of all places are a bigger file – load it next to the page.
+const PlaceFacts = lazy(() => import('./PlaceFacts'))
+const PlaceGallery = lazy(() => import('./PlaceGallery'))
+// Google Maps code is loaded only when the map is shown.
+const PlaceRouteMap = lazy(() => import('../map/PlaceRouteMap'))
 
 export default function PlacePage() {
   const { id } = useParams()
-  const place = getPlace(id)
+  const place = getPlaceSummary(id)
   if (!place) return <NotFoundPage />
   // key → fresh route state when moving to another place
   return <PlaceDetails key={place.id} place={place} />
 }
 
-function PlaceDetails({ place }: { place: Place }) {
+function PlaceDetails({ place }: { place: PlaceSummary }) {
   const [routesLib, setRoutesLib] = useState<google.maps.RoutesLibrary | null>(null)
   const onLibLoad = useCallback((lib: google.maps.RoutesLibrary) => setRoutesLib(lib), [])
   const planner = useRoutePlanner(place, routesLib)
@@ -46,7 +41,8 @@ function PlaceDetails({ place }: { place: Place }) {
 
   return (
     <article className={styles.page}>
-      {HAS_MAPS_KEY && <RoutesLibraryLoader onLoad={onLibLoad} />}
+      <title>{`${place.name} – Odkryj Lubelskie`}</title>
+      <meta name="description" content={place.short} />
       <p className={styles.back}>
         <Link to="/">← Wszystkie miejsca</Link>
       </p>
@@ -63,7 +59,7 @@ function PlaceDetails({ place }: { place: Place }) {
         <div className={styles.main}>
           <PlacePhoto
             photo={place.photo}
-            alt={place.name}
+            alt={`Zdjęcie: ${place.name}`}
             category={place.category}
             withCredit
             eager
@@ -72,48 +68,35 @@ function PlaceDetails({ place }: { place: Place }) {
 
           <p className={styles.short}>{place.short}</p>
 
-          <section aria-labelledby="facts">
-            <h2 id="facts">Ciekawostki</h2>
-            <ol className={styles.facts}>
-              {place.facts.map((fact) => (
-                <li key={fact.text}>
-                  {fact.text}{' '}
-                  <a href={fact.source} target="_blank" rel="noreferrer" className={styles.source}>
-                    źródło: {sourceLabel(fact.source)}
-                  </a>
-                </li>
-              ))}
-            </ol>
-          </section>
-
-          {place.tips && (
-            <section aria-labelledby="tips">
-              <h2 id="tips">Warto wiedzieć</h2>
-              <p>{place.tips}</p>
-            </section>
-          )}
+          <Suspense fallback={<p role="status">Wczytuję ciekawostki…</p>}>
+            <PlaceFacts id={place.id} />
+          </Suspense>
 
           {place.coordsApprox && (
             <p className={styles.note}>
               Pinezka pokazuje przybliżone położenie (np. środek parku lub rezerwatu).
             </p>
           )}
-          {!place.verified && (
-            <p className={styles.note}>
-              Część informacji o tym miejscu nie została jeszcze potwierdzona w drugim źródle.
-            </p>
-          )}
         </div>
 
         <aside className={styles.side} aria-label="Mapa i trasa">
           <div className={styles.map}>
-            <PlaceMap place={place} hidePin={routes !== null} onMapClick={onMapClick}>
-              <RouteLayer routes={routes} selected={selected} origin={planner.origin} />
-            </PlaceMap>
+            <MapSlot>
+              <PlaceRouteMap
+                place={place}
+                routes={routes}
+                selected={selected}
+                origin={planner.origin}
+                onMapClick={onMapClick}
+                onRoutesLibrary={onLibLoad}
+              />
+            </MapSlot>
           </div>
           <RoutePanel place={place} planner={planner} mapsAvailable={HAS_MAPS_KEY} />
-          {(routes || !HAS_MAPS_KEY) && place.gallery && (
-            <PhotoGallery photos={place.gallery} placeName={place.name} />
+          {(routes || !HAS_MAPS_KEY) && (
+            <Suspense fallback={null}>
+              <PlaceGallery id={place.id} />
+            </Suspense>
           )}
         </aside>
       </div>

@@ -18,15 +18,18 @@ describe('App routing', () => {
     expect(screen.getByRole('list', { name: 'Lista miejsc' })).toBeInTheDocument()
   })
 
-  it('shows the place page at /miejsce/:id', () => {
+  it('shows the place page at /miejsce/:id', async () => {
     renderAt('/miejsce/zamosc-rynek-wielki')
-    expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent('Rynek Wielki w Zamościu')
-    expect(screen.getByRole('heading', { name: 'Ciekawostki' })).toBeInTheDocument()
+    expect(await screen.findByRole('heading', { level: 1 })).toHaveTextContent(
+      'Rynek Wielki w Zamościu',
+    )
+    expect(await screen.findByRole('heading', { name: 'Ciekawostki' })).toBeInTheDocument()
+    expect(screen.getAllByRole('link', { name: /źródło:/ }).length).toBeGreaterThanOrEqual(3)
   })
 
-  it('shows the 404 page for an unknown place id', () => {
+  it('shows the 404 page for an unknown place id', async () => {
     renderAt('/miejsce/nie-ma-takiego')
-    expect(screen.getByRole('heading', { name: 'Nie ma takiej strony' })).toBeInTheDocument()
+    expect(await screen.findByRole('heading', { name: 'Nie ma takiej strony' })).toBeInTheDocument()
   })
 
   it('shows the 404 page for unknown addresses', () => {

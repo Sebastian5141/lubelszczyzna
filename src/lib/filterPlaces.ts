@@ -1,4 +1,4 @@
-import type { CategoryId, Place } from '../data/schema'
+import type { CategoryId, PlaceSummary } from '../data/schema'
 import { normalizeText } from './text'
 
 export interface PlaceFilters {
@@ -9,7 +9,7 @@ export interface PlaceFilters {
 
 export const EMPTY_FILTERS: PlaceFilters = { query: '', categories: [], county: '' }
 
-function searchableText(place: Place): string {
+function searchableText(place: PlaceSummary): string {
   return normalizeText([place.name, place.town, place.county, place.short].join(' '))
 }
 
@@ -17,7 +17,10 @@ function searchableText(place: Place): string {
  * Filters places by free text (name, town, county, description; diacritics optional),
  * by any of the selected categories and by county.
  */
-export function filterPlaces(places: readonly Place[], filters: PlaceFilters): Place[] {
+export function filterPlaces(
+  places: readonly PlaceSummary[],
+  filters: PlaceFilters,
+): PlaceSummary[] {
   const words = normalizeText(filters.query).split(/\s+/).filter(Boolean)
   return places.filter((place) => {
     if (filters.categories.length > 0 && !filters.categories.includes(place.category)) return false
@@ -29,7 +32,7 @@ export function filterPlaces(places: readonly Place[], filters: PlaceFilters): P
 }
 
 /** Unique, alphabetically sorted list of counties (Polish collation). */
-export function listCounties(places: readonly Place[]): string[] {
+export function listCounties(places: readonly PlaceSummary[]): string[] {
   return [...new Set(places.map((p) => p.county))].sort((a, b) => a.localeCompare(b, 'pl'))
 }
 

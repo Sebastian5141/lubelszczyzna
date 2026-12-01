@@ -3,7 +3,6 @@ import { createRoot } from 'react-dom/client'
 import { BrowserRouter } from 'react-router'
 import App from './App'
 import './index.css'
-import MapsProvider from './map/MapsProvider'
 
 const root = document.getElementById('root')
 if (!root) throw new Error('Brak elementu #root w index.html')
@@ -11,9 +10,7 @@ if (!root) throw new Error('Brak elementu #root w index.html')
 createRoot(root).render(
   <StrictMode>
     <BrowserRouter>
-      <MapsProvider>
-        <App />
-      </MapsProvider>
+      <App />
     </BrowserRouter>
   </StrictMode>,
 )

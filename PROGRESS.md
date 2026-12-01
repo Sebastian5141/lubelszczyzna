@@ -172,3 +172,39 @@
 - Kilka miejsc ma tylko 2 zdjęcia albo samo zdjęcie główne (np. Jezioro Białe, Rezerwat Szum,
   Zespół Synagogalny we Włodawie) – w Wikipedii nie ma więcej wolnych zdjęć.
 - Zdjęcia panoramiczne (Rynek Wielki, Rotunda) są przycinane do proporcji 4:3.
+
+## Etap 7: Jakość ✅
+
+**Lighthouse (telefon, zbudowana wersja bez klucza Google)**
+
+| Strona                               | Wydajność | Dostępność | Dobre praktyki | SEO |
+| ------------------------------------ | --------- | ---------- | -------------- | --- |
+| Strona główna                        | 100       | 100        | 79             | 100 |
+| Karta miejsca (Rynek Wielki, Zamość) | 93        | 100        | 79             | 100 |
+| Karta miejsca (Rezerwat Szum)        | 91        | 100        | 79             | 100 |
+| Strona 404                           | 100       | 100        | 100            | 100 |
+
+„Dobre praktyki” 79 wynika wyłącznie z ciasteczek, które ustawia serwer zdjęć Wikimedia
+(upload.wikimedia.org) – nie mamy na to wpływu (strona 404 bez zdjęć ma 100).
+
+**Zrobione**
+
+- Mniejsza paczka: główny JS 105 kB gzip (wcześniej 177 kB). Bez zod w przeglądarce (dane sprawdza
+  `npm run validate-data`, które teraz uruchamia się automatycznie przed każdym `npm run build`),
+  dane podzielone na krótkie (lista, mapa) i szczegóły (ciekawostki, galerie – ładowane z kartą
+  miejsca), kod map Google ładowany dopiero, gdy mapa ma się pokazać, i nigdy bez klucza.
+- Zdjęcie na karcie miejsca ładuje się od razu (`fetchpriority="high"`, `srcset`), preconnect do
+  upload.wikimedia.org.
+- Dostępność: link „Przejdź do treści”, poprawna kolejność nagłówków, widoczna obwódka fokusu,
+  przyciski z `aria-pressed`, opisy alternatywne zdjęć („Zdjęcie: …”, w galerii „… – zdjęcie 2 z 6”),
+  miniatury na liście są dekoracyjne (`alt=""`, bo obok jest nazwa), komunikaty w `role="alert"` /
+  `aria-live`.
+- Strona 404 (także dla nieznanego miejsca), tytuł karty przeglądarki i opis dla każdego miejsca.
+- Meta tagi Open Graph i Twitter (podgląd linku z obrazkiem `og-image.png` 1200×630; na Netlify adres
+  obrazka jest uzupełniany automatycznie), ikona `apple-touch-icon.png`, `theme-color`, `robots.txt`.
+- `netlify.toml`: długie cache dla plików z `/assets`, nagłówki `X-Content-Type-Options` i
+  `Referrer-Policy`.
+- Sprawdzone zrzutami ekranu: 360 px i 1280 px, brak poziomego przewijania.
+- Przegląd kodu pod kątem wycieku klucza: brak klucza w repozytorium, historii git i zbudowanych
+  plikach; `.env.local` jest ignorowany. Aplikacja bez klucza działa (lista, karty, ciekawostki,
+  zdjęcia, link do Google Maps) – mapa pokazuje komunikat.

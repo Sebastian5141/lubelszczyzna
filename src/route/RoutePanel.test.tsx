@@ -1,7 +1,7 @@
 import { render, screen } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { describe, expect, it } from 'vitest'
-import { getPlace } from '../data/places'
+import { getPlace } from '../data/placeDetails'
 import RoutePanel from './RoutePanel'
 import { useRoutePlanner } from './useRoutePlanner'
 

@@ -1,11 +1,13 @@
-import { useMemo, useState } from 'react'
+import { lazy, useMemo, useState } from 'react'
 import PlaceCard from '../components/PlaceCard'
 import SearchFilters from '../components/SearchFilters'
 import { PLACES } from '../data/places'
 import { filterPlaces, listCounties, pluralPlaces } from '../lib/filterPlaces'
 import { useFilters } from '../lib/useFilters'
-import PlacesMap from '../map/PlacesMap'
+import MapSlot from '../map/MapSlot'
 import styles from './HomePage.module.css'
+
+const HomeMap = lazy(() => import('../map/HomeMap'))
 
 const COUNTIES = listCounties(PLACES)
 
@@ -47,6 +49,7 @@ export default function HomePage() {
 
       <div className={styles.layout} data-view={view}>
         <div className={styles.listPane}>
+          <h2 className="visually-hidden">Wyniki wyszukiwania</h2>
           {results.length > 0 ? (
             <ul className={styles.list} aria-label="Lista miejsc">
               {results.map((place) => (
@@ -62,7 +65,9 @@ export default function HomePage() {
           )}
         </div>
         <div className={styles.mapPane}>
-          <PlacesMap places={results} />
+          <MapSlot>
+            <HomeMap places={results} />
+          </MapSlot>
         </div>
       </div>
     </section>

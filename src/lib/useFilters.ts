@@ -1,6 +1,6 @@
 import { useCallback, useMemo } from 'react'
 import { useSearchParams } from 'react-router'
-import { CATEGORY_IDS, type CategoryId } from '../data/schema'
+import { CATEGORY_IDS, type CategoryId } from '../data/categoryIds'
 import type { PlaceFilters } from './filterPlaces'
 
 const isCategory = (v: string): v is CategoryId => (CATEGORY_IDS as readonly string[]).includes(v)

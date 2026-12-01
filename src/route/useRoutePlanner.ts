@@ -1,5 +1,5 @@
 import { useCallback, useState } from 'react'
-import type { Place } from '../data/schema'
+import type { PlaceSummary } from '../data/schema'
 import { computeRoute } from './computeRoute'
 import {
   describeGeolocationError,
@@ -29,7 +29,10 @@ export interface RoutePlanner {
 }
 
 /** All route-panel state for one place. `lib` is the Google Routes library (null without a key). */
-export function useRoutePlanner(place: Place, lib: google.maps.RoutesLibrary | null): RoutePlanner {
+export function useRoutePlanner(
+  place: PlaceSummary,
+  lib: google.maps.RoutesLibrary | null,
+): RoutePlanner {
   const [origin, setOriginState] = useState<RouteOrigin | null>(null)
   const [mode, setModeState] = useState<TravelModeId>('DRIVING')
   const [state, setState] = useState<PlannerState>({ status: 'idle' })
