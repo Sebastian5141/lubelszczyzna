@@ -7,8 +7,45 @@
   color: var(--text-muted);
 }
 
-.count {
+.bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
   margin: 16px 0 8px;
+}
+
+.count {
+  margin: 0;
+}
+
+.toggle {
+  display: inline-flex;
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.toggleButton {
+  min-height: 40px;
+  min-width: 72px;
+  padding: 6px 14px;
+  font: inherit;
+  color: inherit;
+  background: var(--surface);
+  border: 0;
+  cursor: pointer;
+}
+
+.toggleButton[aria-pressed='true'] {
+  background: var(--text);
+  color: var(--surface);
+  font-weight: 600;
+}
+
+.layout {
+  display: grid;
+  gap: 16px;
 }
 
 .list {
@@ -24,4 +61,39 @@
   text-align: center;
   border: 1px dashed var(--border-strong);
   border-radius: var(--radius);
+}
+
+/* Phone: one view at a time */
+.layout[data-view='lista'] .mapPane,
+.layout[data-view='mapa'] .listPane {
+  display: none;
+}
+
+.mapPane {
+  height: 70vh;
+  min-height: 360px;
+}
+
+/* Desktop: list next to the map */
+@media (min-width: 900px) {
+  .toggle {
+    display: none;
+  }
+
+  .layout {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+    align-items: start;
+  }
+
+  .layout[data-view] .mapPane,
+  .layout[data-view] .listPane {
+    display: block;
+  }
+
+  .mapPane {
+    position: sticky;
+    top: 16px;
+    height: calc(100vh - 32px);
+    max-height: 820px;
+  }
 }

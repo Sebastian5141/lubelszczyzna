@@ -55,3 +55,11 @@ describe('Home page search', () => {
     )
   })
 })
+
+describe('Without a Google Maps key', () => {
+  it('still shows content and a readable map message', () => {
+    renderAt('/')
+    expect(screen.getAllByText('Mapa jest chwilowo niedostępna.').length).toBeGreaterThan(0)
+    expect(screen.getByRole('list', { name: 'Lista miejsc' })).toBeInTheDocument()
+  })
+})

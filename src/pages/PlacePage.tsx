@@ -2,6 +2,7 @@ import { Link, useParams } from 'react-router'
 import CategoryBadge from '../components/CategoryBadge'
 import PlacePhoto from '../components/PlacePhoto'
 import { getPlace } from '../data/places'
+import PlaceMap from '../map/PlaceMap'
 import NotFoundPage from './NotFoundPage'
 import styles from './PlacePage.module.css'
 
@@ -79,7 +80,9 @@ export default function PlacePage() {
         </div>
 
         <aside className={styles.side} aria-label="Mapa i trasa">
-          <div className={styles.mapSlot}>Mapa pojawi się w kolejnym etapie.</div>
+          <div className={styles.map}>
+            <PlaceMap place={place} />
+          </div>
         </aside>
       </div>
     </article>

@@ -46,15 +46,8 @@
   color: var(--text-muted);
 }
 
-.mapSlot {
-  display: grid;
-  place-items: center;
-  min-height: 280px;
-  padding: 16px;
-  text-align: center;
-  border: 1px dashed var(--border-strong);
-  border-radius: var(--radius);
-  color: var(--text-muted);
+.map {
+  height: 360px;
 }
 
 @media (min-width: 900px) {

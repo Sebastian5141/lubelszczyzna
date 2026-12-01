@@ -86,3 +86,28 @@
 - Układ działa od 360 px (karta na telefonie: miniatura 88 px + tekst; na komputerze dwie kolumny).
 - Testy: filtrowanie (bez polskich znaków, wiele słów, kategorie, powiat), odmiana liczebnika,
   wyszukiwanie na żywo na stronie głównej, filtr z adresu, karta miejsca i 404.
+
+## Etap 4: Mapa Google ✅ (wymaga sprawdzenia z prawdziwym kluczem)
+
+**Zrobione**
+
+- `@vis.gl/react-google-maps`: `APIProvider` ładowany **raz** dla całej aplikacji (`src/map/MapsProvider.tsx`),
+  język polski, region PL. Klucz i Map ID tylko ze zmiennych `VITE_GOOGLE_MAPS_API_KEY` i
+  `VITE_GOOGLE_MAP_ID`.
+- Bez klucza aplikacja działa: zamiast mapy jest komunikat „Mapa jest chwilowo niedostępna”, a lista,
+  karty i ciekawostki działają normalnie (jest na to test). Testy nigdy nie łączą się z Google.
+- Mapa województwa z `AdvancedMarker` dla każdego miejsca w kolorze kategorii, grupowanie pinezek
+  (`@googlemaps/markerclusterer`), kliknięcie pinezki otwiera podgląd (nazwa, kategoria, miejscowość,
+  opis, link „Zobacz kartę miejsca”).
+- Filtry z listy działają na mapie; mapa sama dopasowuje widok do znalezionych miejsc.
+- Strona główna: na komputerze lista obok mapy (mapa „przyklejona” przy przewijaniu), na telefonie
+  przełącznik „Lista / Mapa”.
+- Karta miejsca: mapa wyśrodkowana na miejscu (przy przybliżonych współrzędnych mniejsze przybliżenie).
+- Gdy nie ma własnego Map ID, używany jest `DEMO_MAP_ID` od Google (działa, ale bez własnego stylu).
+
+**Nie sprawdzone**
+
+- Nie mam klucza Google, więc mapy nie dało się obejrzeć w przeglądarce. Kod jest zgodny z
+  dokumentacją i przechodzi kompilację TypeScript, ale trzeba go sprawdzić po wpisaniu klucza do
+  `.env.local`.
+- Paczka JS ma ok. 500 kB (ostrzeżenie Vite). Do poprawy w etapie 7 (dzielenie kodu).

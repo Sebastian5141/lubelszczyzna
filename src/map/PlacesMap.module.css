@@ -1,0 +1,27 @@
+.previewTitle {
+  font-size: 1rem;
+  line-height: 1.3;
+}
+
+.preview {
+  max-width: 260px;
+  font-family: inherit;
+  color: #1c1d1f;
+}
+
+.meta {
+  margin: 0 0 4px;
+  font-size: 0.8rem;
+  color: #565a60;
+}
+
+.short {
+  margin: 0 0 8px;
+  font-size: 0.875rem;
+  line-height: 1.4;
+}
+
+.link {
+  font-weight: 600;
+  color: #1d5c8f;
+}

@@ -8,6 +8,8 @@ export default defineConfig({
   test: {
     environment: 'jsdom',
     setupFiles: ['./src/test/setup.ts'],
+    // Tests never talk to Google, even if .env.local contains a real key.
+    env: { VITE_GOOGLE_MAPS_API_KEY: '', VITE_GOOGLE_MAP_ID: '' },
     css: { modules: { classNameStrategy: 'non-scoped' } },
   },
 })
