@@ -208,3 +208,22 @@
 - Przegląd kodu pod kątem wycieku klucza: brak klucza w repozytorium, historii git i zbudowanych
   plikach; `.env.local` jest ignorowany. Aplikacja bez klucza działa (lista, karty, ciekawostki,
   zdjęcia, link do Google Maps) – mapa pokazuje komunikat.
+
+## Etap 8: Publikacja na Netlify ⏳ (czeka na kliknięcia właściciela)
+
+**Zrobione**
+
+- Instrukcja krok po kroku: [docs/NETLIFY.md](docs/NETLIFY.md) – klucz Google (włączenie Maps
+  JavaScript API i Routes API, ograniczenia do adresów, limit zapytań, budżet z alertem, Map ID),
+  import repozytorium na Netlify, zmienne `VITE_GOOGLE_MAPS_API_KEY` i `VITE_GOOGLE_MAP_ID`, nazwa
+  strony, dopisanie `https://NAZWA.netlify.app/*` do ograniczeń klucza, lista kontrolna po publikacji i
+  tabela typowych błędów Google.
+- Netlify buduje na Node 24 (`NODE_VERSION` w `netlify.toml`, `.nvmrc`); React Router 8 wymaga Node
+  ≥ 22.22.
+- Sprawdzone: świeży klon repozytorium → `npm ci` → `npm run build` przechodzi (walidacja danych,
+  TypeScript, Vite), adres obrazka Open Graph uzupełnia się z adresu strony.
+
+**Nie zrobione (wymaga właściciela)**
+
+- Założenie strony na Netlify i wpisanie kluczy – nie zakładam kont i nie wpisuję kluczy.
+- Sprawdzenie mapy i tras pod adresem Netlify – do zrobienia według listy w docs/NETLIFY.md, część C.
