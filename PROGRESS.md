@@ -111,3 +111,38 @@
   dokumentacją i przechodzi kompilację TypeScript, ale trzeba go sprawdzić po wpisaniu klucza do
   `.env.local`.
 - Paczka JS ma ok. 500 kB (ostrzeżenie Vite). Do poprawy w etapie 7 (dzielenie kodu).
+
+## Etap 5: Trasa ✅ (wymaga sprawdzenia z prawdziwym kluczem)
+
+**Zrobione**
+
+- Panel „Wyznacz trasę” na karcie miejsca:
+  - **start**: „Moja lokalizacja” (Geolocation API z obsługą odmowy, braku wsparcia, braku https i
+    przekroczenia czasu), kliknięcie w mapę („Punkt wskazany na mapie”, pinezka „Start”) albo miasto
+    z listy (Lublin, Zamość, Chełm, Biała Podlaska, Puławy, Kraśnik, Biłgoraj, Warszawa, Rzeszów),
+  - **transport** jako 4 przyciski z ikonami: samochód (`DRIVING`), komunikacja (`TRANSIT`), pieszo
+    (`WALKING`), rower (`BICYCLING`),
+  - **wynik**: czas, odległość, liczba przesiadek, lista kroków; w komunikacji publicznej kolorowy znaczek
+    linii (np. „Autobus 18”), kierunek, przystanki, godziny odjazdu i przyjazdu, liczba przystanków,
+  - **alternatywy**: gdy Google zwraca kilka tras, można wybrać inną (radio), szara linia na mapie.
+- Trasa liczona nową klasą `Route` (`google.maps.importLibrary("routes")`, `Route.computeRoutes`), bez
+  przestarzałego `DirectionsService`. Na mapie: `createPolylines()` (wybrana trasa niebieska,
+  alternatywy szare), `createWaypointAdvancedMarkers()` (pinezki startu i celu), dopasowanie widoku do
+  `viewport` trasy.
+- Koszty: trasa liczy się dopiero po kliknięciu „Wyznacz trasę”; ten sam start, cel i transport = wynik
+  z pamięci, bez nowego zapytania (także przy przełączaniu tam i z powrotem); field mask tylko z
+  potrzebnymi polami (`path`, `viewport`, `distanceMeters`, `durationMillis`, `localizedValues`,
+  `routeLabels`, `legs`), bez `*`.
+- Błędy po polsku z podpowiedzią: brak trasy (osobno dla komunikacji – PKS na wsi, roweru, pieszo,
+  samochodu), brak internetu, błąd usługi Google, brak klucza.
+- „Otwórz w Google Maps” (`https://www.google.com/maps/dir/?api=1&origin=…&destination=…&travelmode=…`)
+  zawsze dostępny jako zapas – działa także bez klucza.
+- Testy: link do Google Maps, formatowanie czasu i odległości, mapowanie trybów, klucz pamięci,
+  rozpoznawanie błędów, zapytanie z udawanym Google (field mask, pamięć, brak trasy, ponowienie po
+  błędzie), panel (wybór miasta i transportu, brak startu, brak klucza, odmowa lokalizacji).
+
+**Nie sprawdzone**
+
+- Bez klucza Google nie dało się wyznaczyć prawdziwej trasy. Po wpisaniu klucza trzeba sprawdzić
+  m.in. trasę komunikacją z Lublina do Zamościa i rowerem do miejsca na wsi.
+- Klucz musi mieć włączone **Maps JavaScript API** i **Routes API** (opisane w README).

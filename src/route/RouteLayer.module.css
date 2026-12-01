@@ -1,0 +1,12 @@
+.start {
+  display: inline-block;
+  padding: 3px 8px;
+  font:
+    600 12px/1.4 system-ui,
+    sans-serif;
+  color: #fff;
+  background: #1a73e8;
+  border: 2px solid #fff;
+  border-radius: 999px;
+  box-shadow: 0 1px 3px rgb(0 0 0 / 35%);
+}

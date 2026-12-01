@@ -1,8 +1,15 @@
+import { useCallback, useState } from 'react'
 import { Link, useParams } from 'react-router'
 import CategoryBadge from '../components/CategoryBadge'
 import PlacePhoto from '../components/PlacePhoto'
 import { getPlace } from '../data/places'
+import type { Place } from '../data/schema'
+import { HAS_MAPS_KEY } from '../map/config'
 import PlaceMap from '../map/PlaceMap'
+import RouteLayer from '../route/RouteLayer'
+import RoutePanel from '../route/RoutePanel'
+import RoutesLibraryLoader from '../route/RoutesLibraryLoader'
+import { useRoutePlanner } from '../route/useRoutePlanner'
 import NotFoundPage from './NotFoundPage'
 import styles from './PlacePage.module.css'
 
@@ -18,9 +25,27 @@ export default function PlacePage() {
   const { id } = useParams()
   const place = getPlace(id)
   if (!place) return <NotFoundPage />
+  // key → fresh route state when moving to another place
+  return <PlaceDetails key={place.id} place={place} />
+}
+
+function PlaceDetails({ place }: { place: Place }) {
+  const [routesLib, setRoutesLib] = useState<google.maps.RoutesLibrary | null>(null)
+  const onLibLoad = useCallback((lib: google.maps.RoutesLibrary) => setRoutesLib(lib), [])
+  const planner = useRoutePlanner(place, routesLib)
+  const routes = planner.state.status === 'done' ? planner.state.routes : null
+  const selected = planner.state.status === 'done' ? planner.state.selected : 0
+  const { setOrigin } = planner
+
+  const onMapClick = useCallback(
+    (position: google.maps.LatLngLiteral) =>
+      setOrigin({ kind: 'map', label: 'Punkt wskazany na mapie', position }),
+    [setOrigin],
+  )
 
   return (
     <article className={styles.page}>
+      {HAS_MAPS_KEY && <RoutesLibraryLoader onLoad={onLibLoad} />}
       <p className={styles.back}>
         <Link to="/">← Wszystkie miejsca</Link>
       </p>
@@ -67,22 +92,25 @@ export default function PlacePage() {
             </section>
           )}
 
-          {!place.verified && (
-            <p className={styles.unverified}>
-              Część informacji o tym miejscu nie została jeszcze potwierdzona w drugim źródle.
-            </p>
-          )}
           {place.coordsApprox && (
             <p className={styles.note}>
               Pinezka pokazuje przybliżone położenie (np. środek parku lub rezerwatu).
+            </p>
+          )}
+          {!place.verified && (
+            <p className={styles.note}>
+              Część informacji o tym miejscu nie została jeszcze potwierdzona w drugim źródle.
             </p>
           )}
         </div>
 
         <aside className={styles.side} aria-label="Mapa i trasa">
           <div className={styles.map}>
-            <PlaceMap place={place} />
+            <PlaceMap place={place} hidePin={routes !== null} onMapClick={onMapClick}>
+              <RouteLayer routes={routes} selected={selected} origin={planner.origin} />
+            </PlaceMap>
           </div>
+          <RoutePanel place={place} planner={planner} mapsAvailable={HAS_MAPS_KEY} />
         </aside>
       </div>
     </article>
