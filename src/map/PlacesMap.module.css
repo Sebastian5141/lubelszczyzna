@@ -1,27 +1,27 @@
 .previewTitle {
-  font-size: 1rem;
+  font-size: 16px;
   line-height: 1.3;
 }
 
+/* Colours come from Google's InfoWindow, so the preview works in light and dark maps. */
 .preview {
   max-width: 260px;
-  font-family: inherit;
-  color: #1c1d1f;
+  font-family: var(--font-ui);
 }
 
 .meta {
   margin: 0 0 4px;
-  font-size: 0.8rem;
-  color: #565a60;
+  font-size: 13px;
+  opacity: 0.75;
 }
 
 .short {
   margin: 0 0 8px;
-  font-size: 0.875rem;
-  line-height: 1.4;
+  font-size: 14px;
+  line-height: 1.45;
 }
 
 .link {
-  font-weight: 600;
-  color: #1d5c8f;
+  font-weight: 500;
+  color: inherit;
 }

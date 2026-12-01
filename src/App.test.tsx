@@ -14,7 +14,9 @@ function renderAt(path: string) {
 describe('App routing', () => {
   it('shows the home page at /', () => {
     renderAt('/')
-    expect(screen.getByRole('heading', { level: 1, name: 'Odkryj Lubelskie' })).toBeInTheDocument()
+    expect(
+      screen.getByRole('heading', { level: 1, name: 'Lubelskie od Roztocza po Polesie' }),
+    ).toBeInTheDocument()
     expect(screen.getByRole('list', { name: 'Lista miejsc' })).toBeInTheDocument()
   })
 
@@ -52,7 +54,7 @@ describe('Home page search', () => {
     renderAt('/?kat=cmentarze')
     const items = screen.getAllByRole('listitem')
     expect(items.length).toBeGreaterThanOrEqual(6)
-    expect(screen.getByRole('button', { name: 'Cmentarze' })).toHaveAttribute(
+    expect(screen.getByRole('button', { name: /^Cmentarze/ })).toHaveAttribute(
       'aria-pressed',
       'true',
     )

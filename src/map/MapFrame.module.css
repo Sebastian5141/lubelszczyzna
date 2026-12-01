@@ -4,7 +4,7 @@
   min-height: 280px;
   border-radius: var(--radius);
   overflow: hidden;
-  background: var(--surface-muted, #e9e7e1);
+  background: var(--surface-muted);
 }
 
 .message {
@@ -18,9 +18,9 @@
   padding: 16px;
   text-align: center;
   color: var(--text-muted);
-  border: 1px dashed var(--border-strong);
+  border: 1px solid var(--border);
   border-radius: var(--radius);
-  background: var(--surface);
+  background: var(--surface-muted);
 }
 
 .message strong {

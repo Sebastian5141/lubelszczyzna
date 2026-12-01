@@ -415,16 +415,6 @@
         "pageUrl": "https://commons.wikimedia.org/wiki/File:Kamienice_na_Starym_Mie%C5%9Bcie_w_Zamo%C5%9Bciu_02.jpg"
       },
       {
-        "file": "Rynek Wielki Zamość - plan.png",
-        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Rynek_Wielki_Zamo%C5%9B%C4%87_-_plan.png/960px-Rynek_Wielki_Zamo%C5%9B%C4%87_-_plan.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 960,
-        "height": 1275,
-        "author": "MaKa~commonswiki",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Rynek_Wielki_Zamo%C5%9B%C4%87_-_plan.png"
-      },
-      {
         "file": "Rynek Wielki zach Zamość.JPG",
         "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Rynek_Wielki_zach_Zamo%C5%9B%C4%87.JPG/960px-Rynek_Wielki_zach_Zamo%C5%9B%C4%87.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "width": 960,
@@ -453,6 +443,16 @@
         "license": "CC BY 2.5",
         "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
         "pageUrl": "https://commons.wikimedia.org/wiki/File:Rynek_staszica_pd.JPG"
+      },
+      {
+        "file": "Rynek wielki1.JPG",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Rynek_wielki1.JPG/960px-Rynek_wielki1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 960,
+        "height": 720,
+        "author": "MaKa~commonswiki",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Rynek_wielki1.JPG"
       }
     ]
   },
@@ -609,16 +609,6 @@
         "pageUrl": "https://commons.wikimedia.org/wiki/File:Jan%C3%B3w_Podlaski_State_Stud_15.jpg"
       },
       {
-        "file": "Industriegebiet.png",
-        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/6/67/Industriegebiet.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "width": 960,
-        "height": 960,
-        "author": "Sal73x",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Industriegebiet.png"
-      },
-      {
         "file": "Janów Podlaski-stajnia zegarowa.jpg",
         "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Jan%C3%B3w_Podlaski-stajnia_zegarowa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
         "width": 960,
@@ -657,6 +647,16 @@
         "license": "CC BY-SA 3.0 pl",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en",
         "pageUrl": "https://commons.wikimedia.org/wiki/File:Stadnina_koni_arabskich_mane%C5%BC_-_Wygoda_gmina_Jan%C3%B3w_Podlaski_powiat_bialski_woj._lubelskie_ArPiCh_A-76.JPG"
+      },
+      {
+        "file": "Stadnina koni arabskich stajnia wyścigowa (1848r.) - Wygoda gmina Janów Podlaski powiat bialski woj. lubelskie ArPiCh A-76.JPG",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Stadnina_koni_arabskich_stajnia_wy%C5%9Bcigowa_%281848r.%29_-_Wygoda_gmina_Jan%C3%B3w_Podlaski_powiat_bialski_woj._lubelskie_ArPiCh_A-76.JPG/960px-Stadnina_koni_arabskich_stajnia_wy%C5%9Bcigowa_%281848r.%29_-_Wygoda_gmina_Jan%C3%B3w_Podlaski_powiat_bialski_woj._lubelskie_ArPiCh_A-76.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 960,
+        "height": 580,
+        "author": "ArPiCh",
+        "license": "CC BY-SA 3.0 pl",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Stadnina_koni_arabskich_stajnia_wy%C5%9Bcigowa_(1848r.)_-_Wygoda_gmina_Jan%C3%B3w_Podlaski_powiat_bialski_woj._lubelskie_ArPiCh_A-76.JPG"
       }
     ]
   },
@@ -1022,13 +1022,14 @@
         "pageUrl": "https://commons.wikimedia.org/wiki/File:Stare_Miasto_w_Lublinie_-_wie%C5%BCa_trynitarska,_archikatedra_i_baszta_gotycka.jpg"
       },
       {
-        "file": "Tower.png",
-        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Tower.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "file": "Wieża Trynitarska w Lublinie, 11-11-11, 01.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Wie%C5%BCa_Trynitarska_w_Lublinie%2C_11-11-11%2C_01.jpg/960px-Wie%C5%BCa_Trynitarska_w_Lublinie%2C_11-11-11%2C_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "width": 960,
-        "height": 1234,
-        "author": "Kurpfalzbilder.de",
-        "license": "Public domain",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Tower.png"
+        "height": 1444,
+        "author": "Szater",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Wie%C5%BCa_Trynitarska_w_Lublinie,_11-11-11,_01.jpg"
       }
     ]
   },
@@ -1646,13 +1647,14 @@
         "pageUrl": "https://commons.wikimedia.org/wiki/File:Fronton._Palac_w_Koz%C5%82%C3%B3wce.jpg"
       },
       {
-        "file": "Józef Buchbinder Andrzej Zamoyski.png",
-        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/45/J%C3%B3zef_Buchbinder_Andrzej_Zamoyski.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "file": "Kozlowka Palace and Gardens aerial photograph 2018 P02.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Kozlowka_Palace_and_Gardens_aerial_photograph_2018_P02.jpg/960px-Kozlowka_Palace_and_Gardens_aerial_photograph_2018_P02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "width": 960,
-        "height": 904,
-        "author": "Józef Buchbinder",
-        "license": "Public domain",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:J%C3%B3zef_Buchbinder_Andrzej_Zamoyski.png"
+        "height": 720,
+        "author": "Fallaner",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Kozlowka_Palace_and_Gardens_aerial_photograph_2018_P02.jpg"
       }
     ]
   },
@@ -2747,15 +2749,6 @@
         "pageUrl": "https://commons.wikimedia.org/wiki/File:5_Lublin_36.jpg"
       },
       {
-        "file": "Andrzej biskup kijowski.PNG",
-        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Andrzej_biskup_kijowski.PNG/960px-Andrzej_biskup_kijowski.PNG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 960,
-        "height": 1390,
-        "author": "Mathiasrex",
-        "license": "Public domain",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Andrzej_biskup_kijowski.PNG"
-      },
-      {
         "file": "Basilica of the Dominican Friars in Lublin Saint Vincet Ferrer and Our Lady of the Rosary altars.JPG",
         "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Basilica_of_the_Dominican_Friars_in_Lublin_Saint_Vincet_Ferrer_and_Our_Lady_of_the_Rosary_altars.JPG/960px-Basilica_of_the_Dominican_Friars_in_Lublin_Saint_Vincet_Ferrer_and_Our_Lady_of_the_Rosary_altars.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "width": 960,
@@ -2782,6 +2775,15 @@
         "author": "Fra Angelico (Piotr z Fiesole)",
         "license": "Public domain",
         "pageUrl": "https://commons.wikimedia.org/wiki/File:Fra_Angelico_St._Dominic.jpg"
+      },
+      {
+        "file": "Kościół i klasztor dominikanów w Lublinie (1964, T. Chrzanowski).JPG",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Ko%C5%9Bci%C3%B3%C5%82_i_klasztor_dominikan%C3%B3w_w_Lublinie_%281964%2C_T._Chrzanowski%29.JPG/960px-Ko%C5%9Bci%C3%B3%C5%82_i_klasztor_dominikan%C3%B3w_w_Lublinie_%281964%2C_T._Chrzanowski%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 960,
+        "height": 730,
+        "author": "T. Chrzanowski",
+        "license": "Public domain",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_i_klasztor_dominikan%C3%B3w_w_Lublinie_(1964,_T._Chrzanowski).JPG"
       }
     ]
   },
@@ -5113,15 +5115,6 @@
         "pageUrl": "https://commons.wikimedia.org/wiki/File:PL_Wieprz.jpg"
       },
       {
-        "file": "Roztoczanski.png",
-        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/Roztoczanski.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "width": 960,
-        "height": 960,
-        "author": "Związek Pracodawców Polskich Parków Narodowych",
-        "license": "Public domain",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Roztoczanski.png"
-      },
-      {
         "file": "Roztocze National Park (03).JPG",
         "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Roztocze_National_Park_%2803%29.JPG/960px-Roztocze_National_Park_%2803%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "width": 960,
@@ -6194,26 +6187,6 @@
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "pageUrl": "https://commons.wikimedia.org/wiki/File:Czermno.jpg"
-      },
-      {
-        "file": "Polska 960 - 992.png",
-        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Polska_960_-_992.png/960px-Polska_960_-_992.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 960,
-        "height": 947,
-        "author": "Poznaniak, Popik",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Polska_960_-_992.png"
-      },
-      {
-        "file": "Polska 992 - 1025.png",
-        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Polska_992_-_1025.png/960px-Polska_992_-_1025.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "width": 960,
-        "height": 861,
-        "author": "Poznaniak, Popik",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Polska_992_-_1025.png"
       }
     ]
   },

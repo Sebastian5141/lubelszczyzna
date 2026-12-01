@@ -1,51 +1,63 @@
-.title {
-  margin: 0 0 4px;
+.places {
+  scroll-margin-top: 72px;
 }
 
-.lead {
-  margin: 0 0 16px;
-  color: var(--text-muted);
-}
-
-.bar {
+.head {
   display: flex;
-  align-items: center;
+  flex-wrap: wrap;
+  align-items: baseline;
   justify-content: space-between;
-  gap: 12px;
-  margin: 16px 0 8px;
+  gap: 4px 16px;
+  margin-bottom: 16px;
+}
+
+.title {
+  margin: 0;
+  font-size: 30px;
+  line-height: 1.15;
 }
 
 .count {
   margin: 0;
+  font-size: 14px;
+  color: var(--text-secondary);
 }
 
 .toggle {
   display: inline-flex;
-  border: 1px solid var(--border-strong);
-  border-radius: 999px;
-  overflow: hidden;
+  margin: 16px 0 12px;
+  padding: 4px;
+  background: var(--raised);
+  border-radius: 10px;
 }
 
 .toggleButton {
-  min-height: 40px;
-  min-width: 72px;
-  padding: 6px 14px;
+  min-height: 36px;
+  min-width: 80px;
+  padding: 0 16px;
   font: inherit;
-  color: inherit;
-  background: var(--surface);
+  font-size: 14px;
+  color: var(--text-secondary);
+  background: transparent;
   border: 0;
+  border-radius: 6px;
   cursor: pointer;
+  transition:
+    background-color 150ms var(--ease),
+    color 150ms var(--ease);
 }
 
 .toggleButton[aria-pressed='true'] {
-  background: var(--text);
-  color: var(--surface);
-  font-weight: 600;
+  color: var(--text);
+  background: var(--surface);
+  box-shadow: 0 1px 2px rgb(0 0 0 / 8%);
+  font-weight: 500;
 }
 
 .layout {
   display: grid;
-  gap: 16px;
+  gap: 24px;
+  margin-top: 8px;
 }
 
 .list {
@@ -53,12 +65,13 @@
   margin: 0;
   padding: 0;
   display: grid;
-  gap: 10px;
+  gap: 12px;
 }
 
 .empty {
-  padding: 24px;
+  padding: 32px 24px;
   text-align: center;
+  color: var(--text-secondary);
   border: 1px dashed var(--border-strong);
   border-radius: var(--radius);
 }
@@ -70,12 +83,16 @@
 }
 
 .mapPane {
-  height: 70vh;
-  min-height: 360px;
+  height: 72vh;
+  min-height: 380px;
 }
 
 /* Desktop: list next to the map */
 @media (min-width: 900px) {
+  .title {
+    font-size: 36px;
+  }
+
   .toggle {
     display: none;
   }
@@ -83,6 +100,7 @@
   .layout {
     grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
     align-items: start;
+    margin-top: 24px;
   }
 
   .layout[data-view] .mapPane,
@@ -92,8 +110,8 @@
 
   .mapPane {
     position: sticky;
-    top: 16px;
-    height: calc(100vh - 32px);
+    top: 72px;
+    height: calc(100vh - 96px);
     max-height: 820px;
   }
 }

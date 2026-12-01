@@ -89,3 +89,26 @@ Otwórz konsolę przeglądarki (F12 → Console) i poszukaj komunikatu Google:
 | `BillingNotEnabledMapError`      | projekt nie ma konta rozliczeniowego (część A, punkt 3)                           |
 | trasa: „błąd usługi Google”      | nie włączono **Routes API** albo klucz nie ma do niego dostępu                    |
 | „Mapa jest chwilowo niedostępna” | Netlify nie ma zmiennej `VITE_GOOGLE_MAPS_API_KEY` albo nie było nowej publikacji |
+
+## Część D: styl mapy dopasowany do aplikacji (opcjonalnie)
+
+Wygląd mapy ustawia się w Google Cloud (Cloud-based map styling) i przypisuje do Map ID – w kodzie nic
+nie trzeba zmieniać. Aplikacja sama przełącza mapę na wersję jasną lub ciemną razem z motywem.
+
+1. Menu ☰ → **Google Maps Platform** → **Style map** → **Utwórz styl** → szablon **Standardowy**.
+2. Ustaw kolory w stylu „papierowej mapy turystycznej” (jak w aplikacji):
+
+   | Element                         | Kolor (jasny) | Kolor (ciemny) |
+   | ------------------------------- | ------------- | -------------- |
+   | Teren (Landscape)               | `#f1ece2`     | `#1f1d1a`      |
+   | Lasy i parki (Natural → Parks)  | `#d6e3c9`     | `#24301f`      |
+   | Woda (Water)                    | `#b9d3df`     | `#1d2a30`      |
+   | Drogi (Road) – wypełnienie      | `#ffffff`     | `#34312c`      |
+   | Etykiety (Labels) – tekst       | `#5e554a`     | `#b3ab9f`      |
+   | Punkty POI (Points of interest) | ukryj         | ukryj          |
+
+   Ukrycie punktów POI Google sprawia, że na mapie widać przede wszystkim nasze pinezki.
+
+3. **Zapisz** i **Opublikuj** styl jasny. Tak samo utwórz styl ciemny.
+4. **Zarządzanie mapami** → Twój Map ID → **Powiązane style**: wybierz styl jasny jako **Light** i
+   ciemny jako **Dark** → **Zapisz**. Zmiana jest widoczna po kilku minutach i odświeżeniu strony.

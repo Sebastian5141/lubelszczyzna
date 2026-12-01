@@ -1,6 +1,7 @@
 import { AdvancedMarker, Map } from '@vis.gl/react-google-maps'
 import type { ReactNode } from 'react'
 import type { PlaceSummary } from '../data/schema'
+import { useTheme } from '../lib/theme'
 import CategoryPin from './CategoryPin'
 import { GOOGLE_MAP_ID } from './config'
 import MapFrame from './MapFrame'
@@ -16,9 +17,12 @@ interface Props {
 
 /** Map centred on one place. */
 export default function PlaceMap({ place, children, onMapClick, hidePin }: Props) {
+  const theme = useTheme()
   return (
     <MapFrame>
       <Map
+        key={theme}
+        colorScheme={theme === 'dark' ? 'DARK' : 'LIGHT'}
         mapId={GOOGLE_MAP_ID}
         defaultCenter={{ lat: place.lat, lng: place.lng }}
         defaultZoom={place.coordsApprox ? 11 : 14}

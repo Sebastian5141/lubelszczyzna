@@ -1,24 +1,41 @@
+.page {
+  padding-top: 8px;
+}
+
 .back {
-  margin: 0 0 8px;
+  margin: 0 0 16px;
+  font-size: 14px;
+}
+
+.back a {
+  color: var(--text-secondary);
+  text-decoration: none;
+}
+
+.back a:hover {
+  color: var(--text);
+  text-decoration: underline;
 }
 
 .header {
-  margin-bottom: 16px;
+  margin-bottom: 24px;
 }
 
 .title {
-  margin: 4px 0;
-  font-size: clamp(1.5rem, 5vw, 2.2rem);
+  margin: 8px 0 4px;
+  font-size: 36px;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
 }
 
 .where {
   margin: 0;
-  color: var(--text-muted);
+  color: var(--text-secondary);
 }
 
 .layout {
   display: grid;
-  gap: 24px;
+  gap: 32px;
 }
 
 .main {
@@ -26,22 +43,58 @@
 }
 
 .short {
-  font-size: 1.1rem;
+  margin: 20px 0 32px;
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--text);
+}
+
+.main h2 {
+  margin: 0 0 16px;
+  font-size: 26px;
 }
 
 .facts {
-  padding-left: 1.3em;
   display: grid;
-  gap: 10px;
+  gap: 16px;
+  margin: 0 0 32px;
+  padding: 0;
+  list-style: none;
+  counter-reset: fact;
+}
+
+.facts li {
+  position: relative;
+  padding-left: 40px;
+  counter-increment: fact;
+}
+
+.facts li::before {
+  content: counter(fact);
+  position: absolute;
+  left: 0;
+  top: 0;
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--accent-ink);
+  background: color-mix(in srgb, var(--accent) 14%, var(--surface));
+  border-radius: 50%;
 }
 
 .source {
-  font-size: 0.8rem;
+  display: inline-block;
+  margin-top: 2px;
+  font-size: 13px;
+  color: var(--text-muted);
   white-space: nowrap;
 }
 
 .note {
-  font-size: 0.85rem;
+  font-size: 13px;
   color: var(--text-muted);
 }
 
@@ -50,15 +103,22 @@
 }
 
 @media (min-width: 900px) {
+  .title {
+    font-size: 48px;
+    letter-spacing: -0.02em;
+  }
+
   .layout {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 48px;
     align-items: start;
   }
 
   .side {
     position: sticky;
-    top: 16px;
-    max-height: calc(100vh - 32px);
+    top: 72px;
+    max-height: calc(100vh - 88px);
     overflow-y: auto;
+    padding-bottom: 8px;
   }
 }

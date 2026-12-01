@@ -55,9 +55,42 @@ function siteUrl(): Plugin {
   }
 }
 
+/** Must match HERO_PLACE_ID in src/components/Hero.tsx. */
+const HERO_PLACE_ID = 'kazimierz-dolny-rynek'
+const COMMONS_THUMB = 'https://thumb.wikimedia.org/wikipedia/commons/thumb/'
+
+/**
+ * The main photo is the largest element of the home page and of every place page. A tiny inline
+ * script starts downloading it right away, before the app's JavaScript runs. To keep index.html
+ * small, Commons thumbnails are stored as short paths like "3/32/Name.jpg".
+ */
+function photoPreload(): Plugin {
+  return {
+    name: 'photo-preload',
+    transformIndexHtml(html) {
+      const places = JSON.parse(readFileSync(PLACES_FILE, 'utf8')) as {
+        id: string
+        photo?: { thumbUrl?: string }
+      }[]
+      const short: Record<string, string> = {}
+      for (const p of places) {
+        const url = p.photo?.thumbUrl?.split('?')[0]
+        if (!url) continue
+        const m = url.startsWith(COMMONS_THUMB)
+          ? /^(.+)\/\d+px-[^/]+$/.exec(url.slice(COMMONS_THUMB.length))
+          : null
+        short[p.id] = m?.[1] ?? url
+      }
+      const map = JSON.stringify(short)
+      const script = `<script>(function(m,h){var p=location.pathname,id=p==='/'?h:(p.match(/^\\/miejsce\\/([a-z0-9-]+)$/)||[])[1],s=id&&m[id];if(!s)return;function u(w){if(/^https:/.test(s))return s;var n=s.split('/').pop();return '${COMMONS_THUMB}'+s+'/'+w+'px-'+n}[[500,'(max-width: 699px)'],[960,'(min-width: 700px)']].forEach(function(x){var l=document.createElement('link');l.rel='preload';l.as='image';l.href=u(x[0]);l.media=x[1];l.fetchPriority='high';document.head.appendChild(l)})})(${map},${JSON.stringify(HERO_PLACE_ID)})</script>`
+      return html.replace('</head>', `    ${script}\n  </head>`)
+    },
+  }
+}
+
 // https://vite.dev/config/
 export default defineConfig({
-  plugins: [react(), placesData(), siteUrl()],
+  plugins: [react(), placesData(), siteUrl(), photoPreload()],
   test: {
     environment: 'jsdom',
     setupFiles: ['./src/test/setup.ts'],

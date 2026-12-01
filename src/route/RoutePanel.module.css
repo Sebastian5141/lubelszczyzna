@@ -1,8 +1,8 @@
 .panel {
   display: grid;
-  gap: 12px;
+  gap: 16px;
   margin-top: 16px;
-  padding: 16px;
+  padding: 20px;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
@@ -10,7 +10,9 @@
 
 .title {
   margin: 0;
-  font-size: 1.25rem;
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 500;
 }
 
 .group {
@@ -22,8 +24,10 @@
 
 .legend {
   padding: 0;
-  margin-bottom: 6px;
-  font-weight: 600;
+  margin-bottom: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-secondary);
 }
 
 .startRow {
@@ -40,16 +44,21 @@
   color: inherit;
   background: var(--surface);
   border: 1px solid var(--border-strong);
-  border-radius: var(--radius-sm);
+  border-radius: 10px;
 }
 
 .button {
   cursor: pointer;
+  transition: background-color 150ms var(--ease);
+}
+
+.button:hover {
+  background: var(--raised);
 }
 
 .button[aria-pressed='true'] {
-  border-color: var(--link);
-  box-shadow: inset 0 0 0 1px var(--link);
+  border-color: var(--accent);
+  box-shadow: inset 0 0 0 1px var(--accent);
 }
 
 .select {
@@ -67,7 +76,7 @@
 .error {
   margin: 6px 0 0;
   font-size: 0.875rem;
-  color: var(--danger, #a3262a);
+  color: var(--danger);
 }
 
 .modes {
@@ -87,16 +96,23 @@
   font-size: 0.8rem;
   color: inherit;
   background: var(--surface);
-  border: 1px solid var(--border-strong);
-  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  border-radius: 10px;
   cursor: pointer;
+  transition:
+    background-color 150ms var(--ease),
+    color 150ms var(--ease);
+}
+
+.mode:hover {
+  background: var(--raised);
 }
 
 .mode[aria-pressed='true'] {
-  color: #fff;
-  background: var(--link);
-  border-color: var(--link);
-  font-weight: 600;
+  color: var(--on-accent);
+  background: var(--accent);
+  border-color: var(--accent);
+  font-weight: 500;
 }
 
 .actions {
@@ -113,17 +129,25 @@
   min-height: 44px;
   padding: 8px 16px;
   font: inherit;
-  font-weight: 600;
-  border-radius: var(--radius-sm);
+  font-weight: 500;
+  border-radius: 10px;
   text-decoration: none;
   cursor: pointer;
+  transition:
+    background-color 150ms var(--ease),
+    transform 120ms var(--ease);
+}
+
+.primary:active:not(:disabled),
+.secondary:active {
+  transform: scale(0.98);
 }
 
 .primary {
   flex: 1;
-  color: #fff;
-  background: var(--link);
-  border: 1px solid var(--link);
+  color: var(--on-accent);
+  background: var(--accent);
+  border: 1px solid var(--accent);
 }
 
 .primary:disabled {
@@ -132,9 +156,13 @@
 }
 
 .secondary {
-  color: var(--link);
-  background: transparent;
-  border: 1px solid var(--link);
+  color: var(--text);
+  background: var(--raised);
+  border: 1px solid var(--border);
+}
+
+.secondary:hover {
+  background: color-mix(in srgb, var(--raised) 80%, var(--text) 8%);
 }
 
 .problem {
@@ -142,9 +170,9 @@
   gap: 4px;
   padding: 12px;
   font-size: 0.9rem;
-  background: color-mix(in srgb, var(--danger, #a3262a) 8%, var(--surface));
-  border-left: 4px solid var(--danger, #a3262a);
-  border-radius: var(--radius-sm);
+  background: color-mix(in srgb, var(--danger) 8%, var(--surface));
+  border: 1px solid color-mix(in srgb, var(--danger) 30%, transparent);
+  border-radius: 10px;
 }
 
 .result {
@@ -179,13 +207,14 @@
 }
 
 .big {
-  font-size: 1.5rem;
-  font-weight: 700;
+  font-size: 28px;
+  font-weight: 500;
+  line-height: 1.1;
   color: var(--text);
 }
 
 .steps summary {
-  font-weight: 600;
+  font-weight: 500;
   cursor: pointer;
   min-height: 32px;
 }

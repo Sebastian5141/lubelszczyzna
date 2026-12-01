@@ -4,6 +4,7 @@ import { useCallback, useEffect, useMemo, useState } from 'react'
 import { Link } from 'react-router'
 import { getCategory } from '../data/categories'
 import type { PlaceSummary } from '../data/schema'
+import { useTheme } from '../lib/theme'
 import CategoryPin from './CategoryPin'
 import { GOOGLE_MAP_ID, REGION_BOUNDS, REGION_CENTER } from './config'
 import MapFrame from './MapFrame'
@@ -17,9 +18,12 @@ interface Props {
 
 /** Map of many places: coloured pins, clustering when zoomed out, preview on click. */
 export default function PlacesMap({ places }: Props) {
+  const theme = useTheme()
   return (
     <MapFrame>
       <Map
+        key={theme}
+        colorScheme={theme === 'dark' ? 'DARK' : 'LIGHT'}
         mapId={GOOGLE_MAP_ID}
         defaultCenter={REGION_CENTER}
         defaultZoom={7}

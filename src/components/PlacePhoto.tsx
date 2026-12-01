@@ -31,18 +31,28 @@ export default function PlacePhoto({
     <figure className={styles.figure}>
       <div className={styles.frame} style={{ '--cat': color } as React.CSSProperties}>
         {photo?.thumbUrl ? (
-          <img
-            src={sizedThumb(photo.thumbUrl, maxWidth)}
-            srcSet={thumbSrcSet(photo.thumbUrl, maxWidth)}
-            alt={alt}
-            width={photo.width}
-            height={photo.height}
-            loading={eager ? 'eager' : 'lazy'}
-            fetchPriority={eager ? 'high' : undefined}
-            decoding="async"
-            sizes={sizes}
-            className={styles.img}
-          />
+          <picture>
+            {maxWidth > 500 && (
+              // Phones (narrower than 700 px) never need more than the 500 px version.
+              <source
+                media="(min-width: 700px)"
+                srcSet={thumbSrcSet(photo.thumbUrl, maxWidth)}
+                sizes={sizes}
+              />
+            )}
+            <img
+              src={sizedThumb(photo.thumbUrl, Math.min(maxWidth, 500))}
+              srcSet={thumbSrcSet(photo.thumbUrl, Math.min(maxWidth, 500))}
+              alt={alt}
+              width={photo.width}
+              height={photo.height}
+              loading={eager ? 'eager' : 'lazy'}
+              fetchPriority={eager ? 'high' : undefined}
+              decoding="async"
+              sizes={maxWidth > 500 ? '100vw' : sizes}
+              className={styles.img}
+            />
+          </picture>
         ) : (
           <div className={styles.placeholder} role="img" aria-label={`${alt} (brak zdjęcia)`}>
             <svg viewBox="0 0 24 24" aria-hidden="true" className={styles.icon}>

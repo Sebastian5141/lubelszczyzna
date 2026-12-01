@@ -17,3 +17,11 @@ describe('photo helpers', () => {
     expect(thumbSrcSet(original)).toBeUndefined()
   })
 })
+
+describe('tracking parameters', () => {
+  it('are removed from thumbnail URLs', () => {
+    expect(sizedThumb(`${url}?utm_source=commons.wikimedia.org`, 500)).toBe(
+      'https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Zamosc.jpg/500px-Zamosc.jpg',
+    )
+  })
+})

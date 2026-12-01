@@ -227,3 +227,61 @@
 
 - Założenie strony na Netlify i wpisanie kluczy – nie zakładam kont i nie wpisuję kluczy.
 - Sprawdzenie mapy i tras pod adresem Netlify – do zrobienia według listy w docs/NETLIFY.md, część C.
+
+## Etap 9: Design ✅
+
+**Dwie propozycje kierunku** (właściciel poprosił o pracę bez pytania, więc wybrałem A; B można
+wdrożyć zamiast niej):
+
+- **A „Szlak” – wdrożony.** Świat papierowej mapy turystycznej. Ciepłe, papierowe tło (`#f7f4ee`),
+  jeden akcent – zieleń lasów Roztocza (`#2f6b3a`), nagłówki szeryfowym krojem Newsreader, tekst
+  krojem Instrument Sans. Znak rozpoznawczy: kategorie oznaczone jak szlaki PTTK
+  (biały – kolor – biały). Paleta: papier `#f7f4ee`, karta `#fdfbf7`, tekst `#1f1b16` / `#5e554a`,
+  akcent `#2f6b3a`; kolory kategorii: cegła `#b4532a`, śliwka `#8a4f7d`, łupek `#5b6470`, ochra
+  `#b8860b`, Wisła `#2f6f9f`, mech `#3f7f3a`, ciemna czerwień `#9b2c2c`, turkus `#1f7a73`.
+- **B „Kronika” – niewdrożona.** Archiwalny, książkowy charakter: szeryfowy krój także w tekście,
+  sepia `#efe4d2`, atrament `#2b2118`, akcent czerwień laku `#8e2b22`, ciekawostki jak przypisy w
+  książce, numerowane źródła. Bardziej „szkolny” i historyczny, mniej turystyczny.
+
+**Zrobione (kierunek A)**
+
+- Ekran startowy: duże zdjęcie rynku w Kazimierzu Dolnym (Wikimedia Commons, podpis z autorem i
+  licencją), nagłówek „Lubelskie od Roztocza po Polesie”, krótki opis i dwa przyciski: „Przeglądaj
+  miejsca” i „Pokaż na mapie”.
+- Kroje z polskimi znakami: Instrument Sans (interfejs) i Newsreader (nagłówki), licencja SIL OFL,
+  hostowane w aplikacji (`public/fonts`, bez zewnętrznych serwerów), przycięte do potrzebnych znaków
+  i grubości – razem 63 kB.
+- Znaczki szlaków przy kategoriach, filtrach (z liczbą miejsc) i na kartach; ponumerowane
+  ciekawostki; spokojne przyciski i pola, jeden kolor akcentu.
+- Tryb ciemny: automatycznie według ustawień systemu albo przełącznikiem w nagłówku (wybór jest
+  zapamiętany, bez mignięcia jasnego ekranu). Mapa Google przełącza się na wersję ciemną razem z
+  motywem.
+- Styl mapy przez Map ID: instrukcja z gotowymi kolorami jasnymi i ciemnymi w
+  [docs/NETLIFY.md](docs/NETLIFY.md), część D (ustawia się w Google Cloud, kod jest gotowy).
+- Delikatne animacje: krótkie uniesienie treści przy wejściu na stronę, płynne zmiany kolorów przy
+  najechaniu, lekkie wciśnięcie przycisków. Przy włączonym „ogranicz ruch” (`prefers-reduced-motion`)
+  animacje są wyłączone.
+- Nowy obrazek podglądu linku (`og-image.jpg`, ze zdjęciem i podpisem autora) i ikona.
+- Galerie: pominięte pliki PNG (to prawie zawsze mapy i schematy, nie zdjęcia).
+
+**Lighthouse po zmianie wyglądu (telefon)**
+
+| Strona                  | Wydajność | Dostępność | Dobre praktyki | SEO |
+| ----------------------- | --------- | ---------- | -------------- | --- |
+| Strona główna           | 95        | 100        | 79             | 100 |
+| Rynek Wielki w Zamościu | 94        | 100        | 79             | 100 |
+| Rezerwat Szum           | 92        | 100        | 79             | 100 |
+| Zamek Lubelski          | 94        | 100        | 79             | 100 |
+| Grodzisko Czerwień      | 93        | 100        | 79             | 100 |
+| Strona 404              | 99        | 100        | 100            | 100 |
+
+Aby to osiągnąć: zdjęcia na telefonie maksymalnie 500 px, zdjęcie główne pobierane od razu (mały
+skrypt w `index.html` z listą zdjęć, generowany przy budowaniu), przycięte kroje pisma, animacja
+wejścia, która nie ukrywa treści.
+
+## Co dalej (dla właściciela)
+
+1. Założyć klucz Google i stronę na Netlify według [docs/NETLIFY.md](docs/NETLIFY.md).
+2. Sprawdzić mapę i trasy pod adresem Netlify (lista kontrolna w części C).
+3. Opcjonalnie ustawić styl mapy (część D).
+4. Przed oddaniem pracy: przejrzeć ciekawostki z nauczycielką – każda ma link do źródła.

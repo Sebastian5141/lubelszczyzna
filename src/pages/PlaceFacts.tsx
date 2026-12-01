@@ -20,7 +20,8 @@ export default function PlaceFacts({ id }: { id: string }) {
         <ol className={styles.facts}>
           {place.facts.map((fact) => (
             <li key={fact.text}>
-              {fact.text}{' '}
+              {fact.text}
+              <br />
               <a href={fact.source} target="_blank" rel="noreferrer" className={styles.source}>
                 źródło: {sourceLabel(fact.source)}
               </a>

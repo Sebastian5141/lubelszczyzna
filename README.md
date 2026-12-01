@@ -64,4 +64,5 @@ pliku `netlify.toml`). Instrukcja krok po kroku: [docs/NETLIFY.md](docs/NETLIFY.
 
 ## Technologie
 
-Vite, React, TypeScript, React Router, Google Maps (`@vis.gl/react-google-maps`), zod, Vitest.
+Vite, React, TypeScript, React Router, Google Maps (`@vis.gl/react-google-maps`, klasa `Route`),
+zod, Vitest. Kroje pisma: Instrument Sans i Newsreader (SIL Open Font License, `public/fonts`).

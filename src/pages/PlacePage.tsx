@@ -40,7 +40,7 @@ function PlaceDetails({ place }: { place: PlaceSummary }) {
   )
 
   return (
-    <article className={styles.page}>
+    <article className={`${styles.page} enter`}>
       <title>{`${place.name} – Odkryj Lubelskie`}</title>
       <meta name="description" content={place.short} />
       <p className={styles.back}>

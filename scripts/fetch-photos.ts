@@ -114,7 +114,7 @@ async function articleImages(title: string): Promise<string[]> {
   const images = data.query?.pages?.[0]?.images ?? []
   return images
     .map((i) => i.title.replace(/^(Plik|File):/, ''))
-    .filter((f) => /\.(jpe?g|png|webp)$/i.test(f) && !SKIP.test(f))
+    .filter((f) => /\.(jpe?g|webp)$/i.test(f) && !SKIP.test(f)) // PNG files are almost always maps or diagrams
 }
 
 /** Commons metadata for up to 50 files at once. */
