@@ -22,6 +22,6 @@
 
 **Nie działa / do zrobienia**
 
-- Brak zdalnego repozytorium na GitHubie: commit zrobiony lokalnie, push czeka na adres repozytorium.
+- Nic. Kod jest na GitHubie: https://github.com/Sebastian5141/lubelszczyzna
 
 **Dalej:** etap 2, dane (schemat zod, skrypt `validate-data`, pierwsze 30 miejsc).
