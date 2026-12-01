@@ -1,0 +1,2307 @@
+[
+  {
+    "id": "lublin-brama-krakowska",
+    "name": "Brama Krakowska w Lublinie",
+    "category": "zabytki",
+    "town": "Lublin",
+    "county": "Lublin (miasto)",
+    "lat": 51.24756,
+    "lng": 22.56642,
+    "coordsApprox": false,
+    "short": "Gotycka brama z XIV wieku, symbol Lublina. W środku mieści się Muzeum Historii Miasta Lublina.",
+    "facts": [
+      {
+        "text": "Brama powstała około połowy XIV wieku razem z murami miejskimi, zbudowanymi po najeździe Tatarów na Lublin w 1341 roku.",
+        "source": "https://pl.wikipedia.org/wiki/Brama_Krakowska_w_Lublinie"
+      },
+      {
+        "text": "W dawnych księgach miejskich nazywano ją Bramą Wyższą, w odróżnieniu od niżej położonej Bramy Grodzkiej.",
+        "source": "https://pl.wikipedia.org/wiki/Brama_Krakowska_w_Lublinie"
+      },
+      {
+        "text": "W XVI wieku brama miała ganki dla trębaczy i muzyków, którzy grali dla przyjemności mieszkańców, oraz zegar miejski.",
+        "source": "https://pl.wikipedia.org/wiki/Brama_Krakowska_w_Lublinie"
+      },
+      {
+        "text": "W muzeum w bramie jest kopia przywileju lokacyjnego Lublina z 1317 roku i dzwon zegarowy z 1585 roku.",
+        "source": "https://pl.wikipedia.org/wiki/Brama_Krakowska_w_Lublinie"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "kazimierz-dolny-kamienice-przybylow",
+    "name": "Kamienice Przybyłów",
+    "category": "zabytki",
+    "town": "Kazimierz Dolny",
+    "county": "powiat puławski",
+    "lat": 51.32169,
+    "lng": 21.94732,
+    "coordsApprox": false,
+    "short": "Dwie renesansowe kamienice przy rynku, Pod Świętym Mikołajem i Pod Świętym Krzysztofem, z bogato zdobionymi fasadami i attykami.",
+    "facts": [
+      {
+        "text": "Przebudowali je bracia Mikołaj i Krzysztof Przybyłowie. Prace zakończono w 1615 roku.",
+        "source": "https://pl.wikipedia.org/wiki/Kamienice_Przyby%C5%82%C3%B3w"
+      },
+      {
+        "text": "Na fasadach są płaskorzeźby patronów braci: św. Mikołaja i św. Krzysztofa, który przenosi Dzieciątko przez rzekę.",
+        "source": "https://pl.wikipedia.org/wiki/Kamienice_Przyby%C5%82%C3%B3w"
+      },
+      {
+        "text": "Kamienice zbudowano z wapienia z miejscowych kamieniołomów.",
+        "source": "https://pl.wikipedia.org/wiki/Kamienice_Przyby%C5%82%C3%B3w"
+      },
+      {
+        "text": "Ich architektura nawiązuje do renesansu włoskiego i niderlandzkiego.",
+        "source": "https://pl.wikipedia.org/wiki/Kamienice_Przyby%C5%82%C3%B3w"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "lublin-trasa-podziemna",
+    "name": "Lubelska Trasa Podziemna",
+    "category": "zabytki",
+    "town": "Lublin",
+    "county": "Lublin (miasto)",
+    "lat": 51.2479,
+    "lng": 22.5679,
+    "coordsApprox": false,
+    "short": "Około 300-metrowa trasa turystyczna piwnicami pod Starym Miastem, od Trybunału Koronnego do placu Po Farze.",
+    "facts": [
+      {
+        "text": "Trasę otwarto w czerwcu 2006 roku.",
+        "source": "https://pl.wikipedia.org/wiki/Lubelska_Trasa_Podziemna"
+      },
+      {
+        "text": "Korytarze i sale leżą na trzech kondygnacjach, na głębokości od 9 do 12 metrów.",
+        "source": "https://pl.wikipedia.org/wiki/Lubelska_Trasa_Podziemna"
+      },
+      {
+        "text": "Piwnice od początku XVI wieku służyły jako składy kupieckie, gdy Lublin słynął z jarmarków w całej Europie.",
+        "source": "https://pl.wikipedia.org/wiki/Lubelska_Trasa_Podziemna"
+      },
+      {
+        "text": "Kulminacją trasy jest multimedialny pokaz Wielkiego Pożaru Lublina z 2 czerwca 1719 roku.",
+        "source": "https://pl.wikipedia.org/wiki/Lubelska_Trasa_Podziemna"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "chelm-podziemia-kredowe",
+    "name": "Podziemia kredowe w Chełmie",
+    "category": "zabytki",
+    "town": "Chełm",
+    "county": "Chełm (miasto)",
+    "lat": 51.133,
+    "lng": 23.4713,
+    "coordsApprox": false,
+    "short": "Zabytkowa kopalnia kredy pod Starym Miastem: wielopoziomowy labirynt korytarzy i komór, unikat górnictwa kredowego w Europie.",
+    "facts": [
+      {
+        "text": "Kredę zaczęto wydobywać w XIII wieku. Mieszkańcy kopali ją wprost ze swoich piwnic i sprzedawali, m.in. do Krakowa dla Akademii Krakowskiej.",
+        "source": "https://pl.wikipedia.org/wiki/Podziemia_kredowe_w_Che%C5%82mie"
+      },
+      {
+        "text": "W XVII wieku na 100 domów w centrum miasta aż 80 miało wejście do podziemi.",
+        "source": "https://pl.wikipedia.org/wiki/Podziemia_kredowe_w_Che%C5%82mie"
+      },
+      {
+        "text": "Według szacunków labirynt ma około 40 km długości, a dawne wyrobiska leżały na 4–5 poziomach, nawet ponad 20 m pod ziemią.",
+        "source": "https://pl.wikipedia.org/wiki/Podziemia_kredowe_w_Che%C5%82mie"
+      },
+      {
+        "text": "W 1965 roku zapadła się część ulicy Lubelskiej. Wtedy zaczęto zabezpieczać i badać podziemia.",
+        "source": "https://pl.wikipedia.org/wiki/Podziemia_kredowe_w_Che%C5%82mie"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "zamosc-rynek-wielki",
+    "name": "Rynek Wielki w Zamościu",
+    "category": "zabytki",
+    "town": "Zamość",
+    "county": "Zamość (miasto)",
+    "lat": 50.7169,
+    "lng": 23.2522,
+    "coordsApprox": false,
+    "short": "Kwadratowy plac w sercu renesansowego Zamościa, otoczony kamienicami z podcieniami i ratuszem z 52-metrową wieżą.",
+    "facts": [
+      {
+        "text": "Rynek ma wymiary 100 na 100 metrów.",
+        "source": "https://pl.wikipedia.org/wiki/Rynek_Wielki_(Zamo%C5%9B%C4%87)"
+      },
+      {
+        "text": "Ratusz nie stoi na środku placu, lecz w północnej pierzei. Założyciel miasta Jan Zamoyski chciał, by nie konkurował on z jego pałacem.",
+        "source": "https://pl.wikipedia.org/wiki/Rynek_Wielki_(Zamo%C5%9B%C4%87)"
+      },
+      {
+        "text": "Wieża zegarowa ratusza ma 52 metry, a wachlarzowe schody dobudowano w XVIII wieku.",
+        "source": "https://pl.wikipedia.org/wiki/Rynek_Wielki_(Zamo%C5%9B%C4%87)"
+      },
+      {
+        "text": "W północnej pierzei stoją kamienice ormiańskie z I połowy XVII wieku, wyróżniające się attykami i płaskorzeźbami.",
+        "source": "https://pl.wikipedia.org/wiki/Rynek_Wielki_(Zamo%C5%9B%C4%87)"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "kazimierz-dolny-rynek",
+    "name": "Rynek w Kazimierzu Dolnym",
+    "category": "zabytki",
+    "town": "Kazimierz Dolny",
+    "county": "powiat puławski",
+    "lat": 51.32207,
+    "lng": 21.94744,
+    "coordsApprox": false,
+    "short": "Średniowieczny plac w centrum Kazimierza Dolnego, otoczony kamienicami podcieniowymi odbudowanymi po wojnach.",
+    "facts": [
+      {
+        "text": "W 1406 roku Władysław Jagiełło przeniósł miasto na prawo magdeburskie i ustanowił targi w soboty.",
+        "source": "https://pl.wikipedia.org/wiki/Rynek_w_Kazimierzu_Dolnym"
+      },
+      {
+        "text": "W 1657 roku Szwedzi podpalili miasto. Spłonęła zabudowa rynku od ulicy Lubelskiej aż po farę.",
+        "source": "https://pl.wikipedia.org/wiki/Rynek_w_Kazimierzu_Dolnym"
+      },
+      {
+        "text": "Przy odbudowie kamienic podcieniowych korzystano z rysunków Michała Elwira Andriollego.",
+        "source": "https://pl.wikipedia.org/wiki/Rynek_w_Kazimierzu_Dolnym"
+      },
+      {
+        "text": "W 1915 roku północno-zachodnią pierzeję podpaliły wycofujące się wojska rosyjskie.",
+        "source": "https://pl.wikipedia.org/wiki/Rynek_w_Kazimierzu_Dolnym"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "janow-podlaski-stadnina",
+    "name": "Stadnina Koni Janów Podlaski",
+    "category": "zabytki",
+    "town": "Wygoda (Janów Podlaski)",
+    "county": "powiat bialski",
+    "lat": 52.20889,
+    "lng": 23.23278,
+    "coordsApprox": false,
+    "short": "Najstarsza państwowa stadnina koni arabskich w Polsce, działająca od 1817 roku w klasycystycznym zespole stajni.",
+    "facts": [
+      {
+        "text": "Stado rządowe utworzono w 1817 roku dekretem cesarza Aleksandra I.",
+        "source": "https://pl.wikipedia.org/wiki/Stadnina_Koni_Jan%C3%B3w_Podlaski"
+      },
+      {
+        "text": "W grudniu 1817 roku sprowadzono 54 ogiery, 100 klaczy i 33 źrebaki.",
+        "source": "https://pl.wikipedia.org/wiki/Stadnina_Koni_Jan%C3%B3w_Podlaski"
+      },
+      {
+        "text": "Stadnina zajmuje 2500 ha, czyli około 18% powierzchni gminy Janów Podlaski.",
+        "source": "https://pl.wikipedia.org/wiki/Stadnina_Koni_Jan%C3%B3w_Podlaski"
+      },
+      {
+        "text": "Pierwszą murowaną stajnię „Czołową” wzniesiono w 1841 roku według planów Henryka Marconiego.",
+        "source": "https://pl.wikipedia.org/wiki/Stadnina_Koni_Jan%C3%B3w_Podlaski"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "lublin-trybunal-koronny",
+    "name": "Trybunał Koronny w Lublinie",
+    "category": "zabytki",
+    "town": "Lublin",
+    "county": "Lublin (miasto)",
+    "lat": 51.2479,
+    "lng": 22.5679,
+    "coordsApprox": false,
+    "short": "Gmach na środku Rynku Starego Miasta: dawny ratusz, a od 1578 roku siedziba najwyższego sądu szlacheckiego dla Małopolski.",
+    "facts": [
+      {
+        "text": "Trybunał Koronny utworzono w 1578 roku, gdy król Stefan Batory zrzekł się roli najwyższego sędziego na rzecz sądu szlacheckiego.",
+        "source": "https://pl.wikipedia.org/wiki/Trybuna%C5%82_G%C5%82%C3%B3wny_Koronny_w_Lublinie"
+      },
+      {
+        "text": "Sesje w Lublinie zaczynały się po Wielkanocy i trwały zwykle do 24 sierpnia, dnia św. Bartłomieja.",
+        "source": "https://pl.wikipedia.org/wiki/Trybuna%C5%82_G%C5%82%C3%B3wny_Koronny_w_Lublinie"
+      },
+      {
+        "text": "Dzięki Trybunałowi Lublin stał się centrum prawniczym Rzeczypospolitej, a w mieście zaczęły wyrastać pałace magnatów.",
+        "source": "https://pl.wikipedia.org/wiki/Trybuna%C5%82_G%C5%82%C3%B3wny_Koronny_w_Lublinie"
+      },
+      {
+        "text": "Murowany gmach zastąpił drewniany ratusz, który spłonął w 1389 roku.",
+        "source": "https://pl.wikipedia.org/wiki/Trybuna%C5%82_G%C5%82%C3%B3wny_Koronny_w_Lublinie"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "twierdza-deblin",
+    "name": "Twierdza Dęblin",
+    "category": "zabytki",
+    "town": "Dęblin",
+    "county": "powiat rycki",
+    "lat": 51.5575,
+    "lng": 21.8375,
+    "coordsApprox": true,
+    "short": "XIX-wieczna rosyjska twierdza u zbiegu Wieprza i Wisły, dawniej zwana Iwangorodem.",
+    "facts": [
+      {
+        "text": "Budowę rozpoczęto w 1832 roku, wkrótce po upadku powstania listopadowego.",
+        "source": "https://pl.wikipedia.org/wiki/Twierdza_D%C4%99blin"
+      },
+      {
+        "text": "Twierdza i miasto nosiły nazwę Iwangorod, od imienia namiestnika Królestwa Iwana Paskiewicza.",
+        "source": "https://pl.wikipedia.org/wiki/Twierdza_D%C4%99blin"
+      },
+      {
+        "text": "Wewnątrz twierdzy stał m.in. gmach koszarowy o długości około 1500 metrów.",
+        "source": "https://pl.wikipedia.org/wiki/Twierdza_D%C4%99blin"
+      },
+      {
+        "text": "4 sierpnia 1915 roku do opuszczonej twierdzy wkroczyły wojska niemieckie.",
+        "source": "https://pl.wikipedia.org/wiki/Twierdza_D%C4%99blin"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "twierdza-zamosc",
+    "name": "Twierdza Zamość",
+    "category": "zabytki",
+    "town": "Zamość",
+    "county": "Zamość (miasto)",
+    "lat": 50.717,
+    "lng": 23.2526,
+    "coordsApprox": true,
+    "short": "Fortyfikacje wokół Zamościa wzniesione w latach 1579–1618 na zlecenie Jana Zamoyskiego, jedna z największych twierdz dawnej Rzeczypospolitej.",
+    "facts": [
+      {
+        "text": "Twierdzę i całe miasto zaprojektował włoski architekt Bernardo Morando.",
+        "source": "https://pl.wikipedia.org/wiki/Twierdza_Zamo%C5%9B%C4%87"
+      },
+      {
+        "text": "Twierdza przeszła 5 oblężeń. Najdłuższe, rosyjskie w 1813 roku, trwało aż 10 miesięcy.",
+        "source": "https://pl.wikipedia.org/wiki/Twierdza_Zamo%C5%9B%C4%87"
+      },
+      {
+        "text": "Szturmem zdobyto ją tylko raz, w 1809 roku, i to przez wojska polskie.",
+        "source": "https://pl.wikipedia.org/wiki/Twierdza_Zamo%C5%9B%C4%87"
+      },
+      {
+        "text": "Fosy miały kilkanaście metrów szerokości i 6–7 metrów głębokości. Twierdzę zlikwidowano w 1866 roku.",
+        "source": "https://pl.wikipedia.org/wiki/Twierdza_Zamo%C5%9B%C4%87"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "lublin-wieza-trynitarska",
+    "name": "Wieża Trynitarska w Lublinie",
+    "category": "zabytki",
+    "town": "Lublin",
+    "county": "Lublin (miasto)",
+    "lat": 51.24706,
+    "lng": 22.56806,
+    "coordsApprox": false,
+    "short": "Neogotycka wieża-dzwonnica przy archikatedrze, najwyższy zabytkowy punkt Lublina, z tarasem widokowym na wysokości 40 metrów.",
+    "facts": [
+      {
+        "text": "Platforma widokowa jest na wysokości 40 metrów, skąd widać rozległą panoramę miasta.",
+        "source": "https://pl.wikipedia.org/wiki/Wie%C5%BCa_Trynitarska_w_Lublinie"
+      },
+      {
+        "text": "Na początku była tylko furtą klasztorną. W 1627 roku podwyższono ją i zamieniono na dzwonnicę.",
+        "source": "https://pl.wikipedia.org/wiki/Wie%C5%BCa_Trynitarska_w_Lublinie"
+      },
+      {
+        "text": "Nazwa pochodzi od zakonu trynitarzy, choć budowla należała do nich bardzo krótko.",
+        "source": "https://pl.wikipedia.org/wiki/Wie%C5%BCa_Trynitarska_w_Lublinie"
+      },
+      {
+        "text": "W XIX wieku przebudowano ją w stylu neogotyckim według projektu Antonia Corazziego. Dziś mieści Muzeum Archidiecezjalne.",
+        "source": "https://pl.wikipedia.org/wiki/Wie%C5%BCa_Trynitarska_w_Lublinie"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "pulawy-palac-czartoryskich",
+    "name": "Pałac Czartoryskich w Puławach",
+    "category": "zamki-palace",
+    "town": "Puławy",
+    "county": "powiat puławski",
+    "lat": 51.41222,
+    "lng": 21.95908,
+    "coordsApprox": false,
+    "short": "Dawna rezydencja Lubomirskich, Sieniawskich i Czartoryskich, z dwoma dziedzińcami i parkiem na skarpie wiślanej.",
+    "facts": [
+      {
+        "text": "Pierwszy barokowy pałac wzniesiono w latach 1671–1679 według projektu Tylmana z Gameren.",
+        "source": "https://pl.wikipedia.org/wiki/Pa%C5%82ac_Czartoryskich_w_Pu%C5%82awach"
+      },
+      {
+        "text": "Do dziś zachowała się XVII-wieczna sień wejściowa z oryginalną kolumnadą.",
+        "source": "https://pl.wikipedia.org/wiki/Pa%C5%82ac_Czartoryskich_w_Pu%C5%82awach"
+      },
+      {
+        "text": "W 1706 roku pałac zniszczyły wojska szwedzkie podczas wojny północnej.",
+        "source": "https://pl.wikipedia.org/wiki/Pa%C5%82ac_Czartoryskich_w_Pu%C5%82awach"
+      },
+      {
+        "text": "Nowy pałac w stylu rokokowym powstał w latach 1731–1736 według projektu Jana Zygmunta Deybla.",
+        "source": "https://pl.wikipedia.org/wiki/Pa%C5%82ac_Czartoryskich_w_Pu%C5%82awach"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "kock-palac",
+    "name": "Pałac Jabłonowskiej w Kocku",
+    "category": "zamki-palace",
+    "town": "Kock",
+    "county": "powiat lubartowski",
+    "lat": 51.63622,
+    "lng": 22.44486,
+    "coordsApprox": false,
+    "short": "Klasycystyczny pałac, w XVIII wieku ważny ośrodek nauki i kultury za sprawą księżnej Anny Jabłonowskiej.",
+    "facts": [
+      {
+        "text": "Początki rezydencji sięgają XVI wieku, gdy należała do rodu Firlejów.",
+        "source": "https://pl.wikipedia.org/wiki/Pa%C5%82ac_w_Kocku"
+      },
+      {
+        "text": "Po 1777 roku pałac całkowicie przebudowano dla Anny z Sapiehów Jabłonowskiej według projektu Szymona Bogumiła Zuga.",
+        "source": "https://pl.wikipedia.org/wiki/Pa%C5%82ac_w_Kocku"
+      },
+      {
+        "text": "W drugiej połowie XVIII wieku rezydencja była ważnym ośrodkiem życia naukowego i kulturalnego.",
+        "source": "https://pl.wikipedia.org/wiki/Pa%C5%82ac_w_Kocku"
+      },
+      {
+        "text": "Dzisiejszy klasycystyczny wygląd nadał mu po 1825 roku Henryk Marconi.",
+        "source": "https://pl.wikipedia.org/wiki/Pa%C5%82ac_w_Kocku"
+      }
+    ],
+    "tips": "W pałacu mieści się dom pomocy społecznej, więc oglądamy go głównie z zewnątrz.",
+    "verified": true
+  },
+  {
+    "id": "naleczow-palac-malachowskich",
+    "name": "Pałac Małachowskich w Nałęczowie",
+    "category": "zamki-palace",
+    "town": "Nałęczów",
+    "county": "powiat puławski",
+    "lat": 51.28558,
+    "lng": 22.2115,
+    "coordsApprox": false,
+    "short": "Barokowy pałac w Parku Zdrojowym uzdrowiska Nałęczów, centrum życia kulturalnego miasteczka.",
+    "facts": [
+      {
+        "text": "Pałac zbudowano w latach 1771–1775 dla Stanisława Małachowskiego.",
+        "source": "https://pl.wikipedia.org/wiki/Pa%C5%82ac_Ma%C5%82achowskich_w_Na%C5%82%C4%99czowie"
+      },
+      {
+        "text": "Zaprojektował go architekt królewski Ferdynand Naxa.",
+        "source": "https://pl.wikipedia.org/wiki/Pa%C5%82ac_Ma%C5%82achowskich_w_Na%C5%82%C4%99czowie"
+      },
+      {
+        "text": "Nad półkolistym frontonem są herby małżonków: Nałęcz Małachowskich i Pilawa Potockich.",
+        "source": "https://pl.wikipedia.org/wiki/Pa%C5%82ac_Ma%C5%82achowskich_w_Na%C5%82%C4%99czowie"
+      },
+      {
+        "text": "Do 2016 roku mieściło się tu Muzeum Bolesława Prusa.",
+        "source": "https://pl.wikipedia.org/wiki/Pa%C5%82ac_Ma%C5%82achowskich_w_Na%C5%82%C4%99czowie"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "miedzyrzec-podlaski-palac-potockich",
+    "name": "Pałac Potockich w Międzyrzecu Podlaskim",
+    "category": "zamki-palace",
+    "town": "Międzyrzec Podlaski",
+    "county": "powiat bialski",
+    "lat": 51.9828,
+    "lng": 22.7828,
+    "coordsApprox": false,
+    "short": "Modernistyczny pałac z lat 1930–1931 z wnętrzami art déco, po remoncie otwarty ponownie w 2024 roku jako ośrodek kultury.",
+    "facts": [
+      {
+        "text": "Pałac zbudowano w latach 1930–1931 według projektu Antoniego Dygata, w stylu wczesnego polskiego modernizmu.",
+        "source": "https://pl.wikipedia.org/wiki/Pa%C5%82ac_Potockich_w_Mi%C4%99dzyrzecu_Podlaskim"
+      },
+      {
+        "text": "Od 1946 do 1998 roku mieścił się w nim dom dziecka.",
+        "source": "https://pl.wikipedia.org/wiki/Pa%C5%82ac_Potockich_w_Mi%C4%99dzyrzecu_Podlaskim"
+      },
+      {
+        "text": "Po gruntownym remoncie w lutym 2024 roku pałac otwarto ponownie dla Miejskiego Ośrodka Kultury.",
+        "source": "https://pl.wikipedia.org/wiki/Pa%C5%82ac_Potockich_w_Mi%C4%99dzyrzecu_Podlaskim"
+      },
+      {
+        "text": "Wcześniejszy pałac Potockich z lat 1852–1855 spalili w listopadzie 1918 roku wycofujący się Niemcy. W parku stoi jego makieta.",
+        "source": "https://pl.wikipedia.org/wiki/Pa%C5%82ac_Potockich_w_Mi%C4%99dzyrzecu_Podlaskim"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "radzyn-podlaski-palac",
+    "name": "Pałac Potockich w Radzyniu Podlaskim",
+    "category": "zamki-palace",
+    "town": "Radzyń Podlaski",
+    "county": "powiat radzyński",
+    "lat": 51.7822,
+    "lng": 22.6222,
+    "coordsApprox": false,
+    "short": "Jedna z najpiękniejszych rezydencji okresu rokoka w Polsce, przebudowana dla Eustachego Potockiego.",
+    "facts": [
+      {
+        "text": "Pałac zbudowano w latach 1685–1709 na miejscu XVI-wiecznego zamku i przebudowano w latach 1750–1759.",
+        "source": "https://pl.wikipedia.org/wiki/Pa%C5%82ac_w_Radzyniu_Podlaskim"
+      },
+      {
+        "text": "Głównym architektem przebudowy był Jakub Fontana.",
+        "source": "https://pl.wikipedia.org/wiki/Pa%C5%82ac_w_Radzyniu_Podlaskim"
+      },
+      {
+        "text": "Za czasów Eustachego Potockiego w pałacu działały teatr i orkiestra, organizowano bale i koncerty.",
+        "source": "https://pl.wikipedia.org/wiki/Pa%C5%82ac_w_Radzyniu_Podlaskim"
+      },
+      {
+        "text": "Kapelmistrzem nadwornej kapeli był Feliks Lipiński, ojciec urodzonego w Radzyniu skrzypka Karola Lipińskiego.",
+        "source": "https://pl.wikipedia.org/wiki/Pa%C5%82ac_w_Radzyniu_Podlaskim"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "lubartow-palac-sanguszkow",
+    "name": "Pałac Sanguszków w Lubartowie",
+    "category": "zamki-palace",
+    "town": "Lubartów",
+    "county": "powiat lubartowski",
+    "lat": 51.46559,
+    "lng": 22.60979,
+    "coordsApprox": false,
+    "short": "Barokowy pałac w centrum Lubartowa, zbudowany przez Tylmana z Gameren, z parkiem, oranżerią i XVIII-wieczną bramą.",
+    "facts": [
+      {
+        "text": "Pałac zbudował w XVII wieku Tylman z Gameren na zlecenie Lubomirskich, w miejscu dawnego dworu obronnego Firlejów.",
+        "source": "https://pl.wikipedia.org/wiki/Pa%C5%82ac_Sanguszk%C3%B3w_w_Lubartowie"
+      },
+      {
+        "text": "Później kilka razy go przebudowywano, m.in. według projektu Pawła Antoniego Fontany.",
+        "source": "https://pl.wikipedia.org/wiki/Pa%C5%82ac_Sanguszk%C3%B3w_w_Lubartowie"
+      },
+      {
+        "text": "W skład zespołu wchodzą oranżeria, brama i mostek z połowy XVIII wieku.",
+        "source": "https://pl.wikipedia.org/wiki/Pa%C5%82ac_Sanguszk%C3%B3w_w_Lubartowie"
+      },
+      {
+        "text": "Pałacowy park od 1935 roku jest parkiem miejskim.",
+        "source": "https://pl.wikipedia.org/wiki/Pa%C5%82ac_Sanguszk%C3%B3w_w_Lubartowie"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "kozlowka-palac",
+    "name": "Pałac Zamoyskich w Kozłówce",
+    "category": "zamki-palace",
+    "town": "Kozłówka",
+    "county": "powiat lubartowski",
+    "lat": 51.45961,
+    "lng": 22.48942,
+    "coordsApprox": false,
+    "short": "Barokowy pałac Zamoyskich z bogato urządzonymi wnętrzami, dziś Muzeum Zamoyskich, otoczony parkiem.",
+    "facts": [
+      {
+        "text": "Pałac zbudowano w latach 1736–1742 dla wojewody Michała Bielińskiego.",
+        "source": "https://pl.wikipedia.org/wiki/Pa%C5%82ac_w_Koz%C5%82%C3%B3wce"
+      },
+      {
+        "text": "W latach 1799–1944 majątek należał do Zamoyskich.",
+        "source": "https://pl.wikipedia.org/wiki/Pa%C5%82ac_w_Koz%C5%82%C3%B3wce"
+      },
+      {
+        "text": "Podczas przebudowy na przełomie XIX i XX wieku pałac unowocześniono: w wieżach umieszczono zbiorniki na wodę, a na parterze i piętrze zainstalowano łazienki.",
+        "source": "https://pl.wikipedia.org/wiki/Pa%C5%82ac_w_Koz%C5%82%C3%B3wce"
+      },
+      {
+        "text": "W 1928 roku w ogrodach trenowała polska reprezentacja gimnastyczna przed igrzyskami olimpijskimi w Amsterdamie.",
+        "source": "https://pl.wikipedia.org/wiki/Pa%C5%82ac_w_Koz%C5%82%C3%B3wce"
+      },
+      {
+        "text": "Od 16 maja 2007 roku zespół pałacowo-parkowy jest Pomnikiem historii.",
+        "source": "https://pl.wikipedia.org/wiki/Pa%C5%82ac_w_Koz%C5%82%C3%B3wce"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "lublin-zamek",
+    "name": "Zamek Lubelski",
+    "category": "zamki-palace",
+    "town": "Lublin",
+    "county": "Lublin (miasto)",
+    "lat": 51.25048,
+    "lng": 22.57173,
+    "coordsApprox": false,
+    "short": "Zamek na wzgórzu nad Starym Miastem: dawny gród i rezydencja królewska, potem więzienie. Dziś siedziba Muzeum Narodowego w Lublinie.",
+    "facts": [
+      {
+        "text": "Gród na wzgórzu istniał już w XII wieku. Kazimierz Wielki zastąpił go w XIV wieku murowanym zamkiem.",
+        "source": "https://pl.wikipedia.org/wiki/Zamek_w_Lublinie"
+      },
+      {
+        "text": "W 1418 roku na zlecenie Władysława Jagiełły kaplicę Trójcy Świętej ozdobiono polichromią w stylu rusko-bizantyńskim.",
+        "source": "https://pl.wikipedia.org/wiki/Zamek_w_Lublinie"
+      },
+      {
+        "text": "Na zamku pod okiem Jana Długosza wychowywali się synowie Kazimierza Jagiellończyka.",
+        "source": "https://pl.wikipedia.org/wiki/Zamek_w_Lublinie"
+      },
+      {
+        "text": "W latach 1831–1954 zamek był więzieniem, a od 1957 roku mieści muzeum.",
+        "source": "https://pl.wikipedia.org/wiki/Zamek_w_Lublinie"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "kazimierz-dolny-zamek",
+    "name": "Zamek i baszta w Kazimierzu Dolnym",
+    "category": "zamki-palace",
+    "town": "Kazimierz Dolny",
+    "county": "powiat puławski",
+    "lat": 51.3236,
+    "lng": 21.9489,
+    "coordsApprox": false,
+    "short": "Ruiny gotyckiego zamku Kazimierza Wielkiego i okrągła baszta na Górze Zamkowej w Kazimierzu Dolnym.",
+    "facts": [
+      {
+        "text": "Według Jana Długosza zamek zbudowano na polecenie Kazimierza Wielkiego w latach 40. XIV wieku.",
+        "source": "https://pl.wikipedia.org/wiki/Zamek_w_Kazimierzu_Dolnym"
+      },
+      {
+        "text": "Mury baszty mają u podstawy 4,2 metra grubości, a jedyne wejście jest 6 metrów nad ziemią.",
+        "source": "https://pl.wikipedia.org/wiki/Zamek_w_Kazimierzu_Dolnym"
+      },
+      {
+        "text": "Baszta strzegła przeprawy przez Wisłę. Później na jej szczycie palono ognisko, które pomagało nocą żeglować po rzece.",
+        "source": "https://pl.wikipedia.org/wiki/Zamek_w_Kazimierzu_Dolnym"
+      },
+      {
+        "text": "Zamek i baszta zbudowane są z wapienia dostępnego w okolicy.",
+        "source": "https://pl.wikipedia.org/wiki/Zamek_w_Kazimierzu_Dolnym"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "janowiec-zamek",
+    "name": "Zamek w Janowcu",
+    "category": "zamki-palace",
+    "town": "Janowiec",
+    "county": "powiat puławski",
+    "lat": 51.3244,
+    "lng": 21.8922,
+    "coordsApprox": false,
+    "short": "Renesansowy zamek Firlejów, zbudowany w latach 1508–1526 na wysokiej skarpie wiślanej w Janowcu.",
+    "facts": [
+      {
+        "text": "Budowę rozpoczął w 1508 roku Mikołaj Firlej.",
+        "source": "https://pl.wikipedia.org/wiki/Zamek_w_Janowcu"
+      },
+      {
+        "text": "Po przebudowie prowadzonej przez Santiego Gucciego rezydencja miała dwa dziedzińce, siedem dużych sal i około stu komnat.",
+        "source": "https://pl.wikipedia.org/wiki/Zamek_w_Janowcu"
+      },
+      {
+        "text": "W XVII wieku mury zewnętrzne pomalowano w biało-czerwone pasy i postacie żołnierzy.",
+        "source": "https://pl.wikipedia.org/wiki/Zamek_w_Janowcu"
+      },
+      {
+        "text": "7 lutego 1656 roku zamek ograbili i spalili Szwedzi. Odbudową kierował potem Tylman z Gameren.",
+        "source": "https://pl.wikipedia.org/wiki/Zamek_w_Janowcu"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "biala-podlaska-zespol-radziwillow",
+    "name": "Zespół zamkowy Radziwiłłów w Białej Podlaskiej",
+    "category": "zamki-palace",
+    "town": "Biała Podlaska",
+    "county": "Biała Podlaska (miasto)",
+    "lat": 52.03171,
+    "lng": 23.114,
+    "coordsApprox": false,
+    "short": "Pozostałości zamku Radziwiłłów, zbudowanego na planie pięcioramiennej gwiazdy z bastionami, fosą i barokową bramą wjazdową.",
+    "facts": [
+      {
+        "text": "Budowę dużego zespołu zamkowego rozpoczął w 1622 roku książę Aleksander Ludwik Radziwiłł.",
+        "source": "https://pl.wikipedia.org/wiki/Zesp%C3%B3%C5%82_pa%C5%82acowo-parkowy_Radziwi%C5%82%C5%82%C3%B3w_w_Bia%C5%82ej_Podlaskiej"
+      },
+      {
+        "text": "Fortyfikacje miały kształt pięcioramiennej gwiazdy z pięcioma bastionami otoczonymi fosą i wałem.",
+        "source": "https://pl.wikipedia.org/wiki/Zesp%C3%B3%C5%82_pa%C5%82acowo-parkowy_Radziwi%C5%82%C5%82%C3%B3w_w_Bia%C5%82ej_Podlaskiej"
+      },
+      {
+        "text": "Zespół bramny z lat 1674–1680 lub około 1684 roku miał upamiętniać zwycięstwo wojsk polskich pod Chocimiem.",
+        "source": "https://pl.wikipedia.org/wiki/Zesp%C3%B3%C5%82_pa%C5%82acowo-parkowy_Radziwi%C5%82%C5%82%C3%B3w_w_Bia%C5%82ej_Podlaskiej"
+      },
+      {
+        "text": "Pałac miał wymiary 41 × 31 metrów i cztery pięcioboczne wieżyczki w narożach.",
+        "source": "https://pl.wikipedia.org/wiki/Zesp%C3%B3%C5%82_pa%C5%82acowo-parkowy_Radziwi%C5%82%C5%82%C3%B3w_w_Bia%C5%82ej_Podlaskiej"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "jastkow-cmentarz-legionistow",
+    "name": "Cmentarz Legionistów Polskich w Jastkowie",
+    "category": "cmentarze",
+    "town": "Jastków",
+    "county": "powiat lubelski",
+    "lat": 51.3036,
+    "lng": 22.4363,
+    "coordsApprox": false,
+    "short": "Cmentarz wojenny poległych w bitwie pod Jastkowem w 1915 roku, w której walczyła I Brygada Legionów Polskich.",
+    "facts": [
+      {
+        "text": "W bitwie poległo 128 legionistów i 108 żołnierzy austriackich. Wszystkich pochowano tutaj.",
+        "source": "https://pl.wikipedia.org/wiki/Cmentarz_Legionist%C3%B3w_Polskich_w_Jastkowie"
+      },
+      {
+        "text": "W 1924 roku na zjazd uczestników bitwy przyjechał Józef Piłsudski.",
+        "source": "https://pl.wikipedia.org/wiki/Cmentarz_Legionist%C3%B3w_Polskich_w_Jastkowie"
+      },
+      {
+        "text": "4 czerwca 1931 roku odsłonięto pomnik. W uroczystości uczestniczył prezydent Ignacy Mościcki.",
+        "source": "https://pl.wikipedia.org/wiki/Cmentarz_Legionist%C3%B3w_Polskich_w_Jastkowie"
+      },
+      {
+        "text": "Na pamiątkę bitwy obok cmentarza zbudowano szkołę powszechną.",
+        "source": "https://pl.wikipedia.org/wiki/Cmentarz_Legionist%C3%B3w_Polskich_w_Jastkowie"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "lublin-cmentarz-lipowa",
+    "name": "Cmentarz przy ul. Lipowej w Lublinie",
+    "category": "cmentarze",
+    "town": "Lublin",
+    "county": "Lublin (miasto)",
+    "lat": 51.24306,
+    "lng": 22.54833,
+    "coordsApprox": false,
+    "short": "Najstarszy i najbardziej znany zespół cmentarzy we wschodniej Polsce: katolicki, ewangelicki, prawosławny i wojskowy.",
+    "facts": [
+      {
+        "text": "Najstarszą część nekropolii założono w 1794 roku.",
+        "source": "https://pl.wikipedia.org/wiki/Cmentarze_przy_ul._Lipowej_w_Lublinie"
+      },
+      {
+        "text": "Zespół tworzą cmentarze rzymskokatolicki, ewangelicko-augsburski, prawosławny i wojskowo-komunalny.",
+        "source": "https://pl.wikipedia.org/wiki/Cmentarze_przy_ul._Lipowej_w_Lublinie"
+      },
+      {
+        "text": "Wcześniej lublinian chowano w kryptach i na małych cmentarzach przy kościołach. Zmieniło to zarządzenie władz austriackich.",
+        "source": "https://pl.wikipedia.org/wiki/Cmentarze_przy_ul._Lipowej_w_Lublinie"
+      },
+      {
+        "text": "Spoczywa tu m.in. ks. Piotr Ściegienny, zesłaniec i działacz chłopski.",
+        "source": "https://pl.wikipedia.org/wiki/Cmentarze_przy_ul._Lipowej_w_Lublinie"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "kazimierz-dolny-nowy-cmentarz-zydowski",
+    "name": "Cmentarz żydowski w Kazimierzu Dolnym",
+    "category": "cmentarze",
+    "town": "Kazimierz Dolny",
+    "county": "powiat puławski",
+    "lat": 51.314,
+    "lng": 21.952,
+    "coordsApprox": false,
+    "short": "Kirkut przy ulicy Czerniawy z poruszającym lapidarium ułożonym z fragmentów zniszczonych macew.",
+    "facts": [
+      {
+        "text": "Cmentarz powstał w 1851 roku i ma powierzchnię 0,71 ha.",
+        "source": "https://pl.wikipedia.org/wiki/Nowy_cmentarz_%C5%BCydowski_w_Kazimierzu_Dolnym"
+      },
+      {
+        "text": "Najstarszy zachowany nagrobek pochodzi z połowy XIX wieku.",
+        "source": "https://pl.wikipedia.org/wiki/Nowy_cmentarz_%C5%BCydowski_w_Kazimierzu_Dolnym"
+      },
+      {
+        "text": "W czasie okupacji Niemcy rozstrzeliwali tu Żydów i Polaków.",
+        "source": "https://pl.wikipedia.org/wiki/Nowy_cmentarz_%C5%BCydowski_w_Kazimierzu_Dolnym"
+      },
+      {
+        "text": "Z fragmentów uszkodzonych macew ułożono lapidarium.",
+        "source": "https://pl.wikipedia.org/wiki/Nowy_cmentarz_%C5%BCydowski_w_Kazimierzu_Dolnym"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "szczebrzeszyn-cmentarz-zydowski",
+    "name": "Cmentarz żydowski w Szczebrzeszynie",
+    "category": "cmentarze",
+    "town": "Szczebrzeszyn",
+    "county": "powiat zamojski",
+    "lat": 50.693,
+    "lng": 22.973,
+    "coordsApprox": false,
+    "short": "XVI-wieczny kirkut z około 400 zachowanymi macewami, wśród nich jedną z 1545 roku.",
+    "facts": [
+      {
+        "text": "Cmentarz założono w XVI wieku. Zajmuje 1,8 ha.",
+        "source": "https://pl.wikipedia.org/wiki/Cmentarz_%C5%BCydowski_w_Szczebrzeszynie"
+      },
+      {
+        "text": "Zachowało się około 400 widocznych macew. Najstarsza pochodzi z 1545 roku.",
+        "source": "https://pl.wikipedia.org/wiki/Cmentarz_%C5%BCydowski_w_Szczebrzeszynie"
+      },
+      {
+        "text": "Pochowany jest tu m.in. Elimelech Hurwicz, cadyk z Jaworowa.",
+        "source": "https://pl.wikipedia.org/wiki/Cmentarz_%C5%BCydowski_w_Szczebrzeszynie"
+      },
+      {
+        "text": "Cmentarz zniszczono w czasie II wojny światowej, a po wojnie nagrobki kradziono na cele budowlane.",
+        "source": "https://pl.wikipedia.org/wiki/Cmentarz_%C5%BCydowski_w_Szczebrzeszynie"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "leczna-cmentarz-zydowski",
+    "name": "Cmentarz żydowski w Łęcznej",
+    "category": "cmentarze",
+    "town": "Łęczna",
+    "county": "powiat łęczyński",
+    "lat": 51.302,
+    "lng": 22.875,
+    "coordsApprox": false,
+    "short": "XVI-wieczny kirkut z odbudowanym ohelem cadyka. Odzyskane macewy ustawiono przy dawnej synagodze.",
+    "facts": [
+      {
+        "text": "Cmentarz założono w XVI wieku. Ma powierzchnię 1,1 ha.",
+        "source": "https://pl.wikipedia.org/wiki/Cmentarz_%C5%BCydowski_w_%C5%81%C4%99cznej"
+      },
+      {
+        "text": "Na samym cmentarzu nie zachowały się żadne nagrobki.",
+        "source": "https://pl.wikipedia.org/wiki/Cmentarz_%C5%BCydowski_w_%C5%81%C4%99cznej"
+      },
+      {
+        "text": "W ostatnich latach odbudowano tu ohel cadyka.",
+        "source": "https://pl.wikipedia.org/wiki/Cmentarz_%C5%BCydowski_w_%C5%81%C4%99cznej"
+      },
+      {
+        "text": "Odzyskane macewy można oglądać w pobliżu synagogi w Łęcznej.",
+        "source": "https://pl.wikipedia.org/wiki/Cmentarz_%C5%BCydowski_w_%C5%81%C4%99cznej"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "wlodawa-cmentarz-zydowski",
+    "name": "Cmentarz żydowski we Włodawie",
+    "category": "cmentarze",
+    "town": "Włodawa",
+    "county": "powiat włodawski",
+    "lat": 51.5503,
+    "lng": 23.5508,
+    "coordsApprox": false,
+    "short": "Dawny kirkut z XVIII wieku przy ul. Mielczarskiego, dziś park, ślad po dużej społeczności żydowskiej Włodawy.",
+    "facts": [
+      {
+        "text": "Cmentarz powstał w XVIII wieku.",
+        "source": "https://pl.wikipedia.org/wiki/Cmentarz_%C5%BCydowski_we_W%C5%82odawie"
+      },
+      {
+        "text": "Ostatni pogrzeb odbył się tu w 1943 roku.",
+        "source": "https://pl.wikipedia.org/wiki/Cmentarz_%C5%BCydowski_we_W%C5%82odawie"
+      },
+      {
+        "text": "Po zniszczeniach wojennych zachowały się tylko 4 macewy. Są w zbiorach Muzeum – Zespołu Synagogalnego we Włodawie.",
+        "source": "https://pl.wikipedia.org/wiki/Cmentarz_%C5%BCydowski_we_W%C5%82odawie"
+      },
+      {
+        "text": "Dziś teren jest parkiem pod opieką miasta.",
+        "source": "https://pl.wikipedia.org/wiki/Cmentarz_%C5%BCydowski_we_W%C5%82odawie"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "lublin-stary-cmentarz-zydowski",
+    "name": "Stary cmentarz żydowski w Lublinie",
+    "category": "cmentarze",
+    "town": "Lublin",
+    "county": "Lublin (miasto)",
+    "lat": 51.25222,
+    "lng": 22.57944,
+    "coordsApprox": false,
+    "short": "Jeden z najstarszych cmentarzy żydowskich w Polsce, na wzgórzu Grodzisko z widokiem na Stare Miasto.",
+    "facts": [
+      {
+        "text": "Najstarsza zachowana macewa pochodzi z 1541 roku.",
+        "source": "https://pl.wikipedia.org/wiki/Stary_cmentarz_%C5%BCydowski_w_Lublinie"
+      },
+      {
+        "text": "Pierwsza pisemna wzmianka o cmentarzu pochodzi z 1555 roku.",
+        "source": "https://pl.wikipedia.org/wiki/Stary_cmentarz_%C5%BCydowski_w_Lublinie"
+      },
+      {
+        "text": "Cmentarz zamknięto w 1830 roku z braku miejsc. Otacza go XVII-wieczny mur.",
+        "source": "https://pl.wikipedia.org/wiki/Stary_cmentarz_%C5%BCydowski_w_Lublinie"
+      },
+      {
+        "text": "Podczas II wojny światowej Niemcy dewastowali cmentarz i używali macew m.in. do brukowania dróg.",
+        "source": "https://pl.wikipedia.org/wiki/Stary_cmentarz_%C5%BCydowski_w_Lublinie"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "lublin-archikatedra",
+    "name": "Archikatedra w Lublinie",
+    "category": "sakralne",
+    "town": "Lublin",
+    "county": "Lublin (miasto)",
+    "lat": 51.24677,
+    "lng": 22.56853,
+    "coordsApprox": false,
+    "short": "Barokowy dawny kościół jezuitów przy Bramie Trynitarskiej, z iluzjonistycznymi freskami Józefa Meyera.",
+    "facts": [
+      {
+        "text": "Budowę rozpoczęto w 1586 roku, a ukończono w 1625 roku.",
+        "source": "https://pl.wikipedia.org/wiki/Archikatedra_%C5%9Bw._Jana_Chrzciciela_i_%C5%9Bw._Jana_Ewangelisty_w_Lublinie"
+      },
+      {
+        "text": "Okna musiały być wyżej niż linia murów obronnych, bo kościół był do nich wbudowany.",
+        "source": "https://pl.wikipedia.org/wiki/Archikatedra_%C5%9Bw._Jana_Chrzciciela_i_%C5%9Bw._Jana_Ewangelisty_w_Lublinie"
+      },
+      {
+        "text": "W 1757 roku wnętrze pokrył iluzjonistycznymi freskami Józef Meyer, nadworny malarz Augusta III Sasa.",
+        "source": "https://pl.wikipedia.org/wiki/Archikatedra_%C5%9Bw._Jana_Chrzciciela_i_%C5%9Bw._Jana_Ewangelisty_w_Lublinie"
+      },
+      {
+        "text": "Po kasacie jezuitów kościół podupadł. W 1797 roku służył jako magazyn zboża, a w 1805 roku został katedrą nowej diecezji.",
+        "source": "https://pl.wikipedia.org/wiki/Archikatedra_%C5%9Bw._Jana_Chrzciciela_i_%C5%9Bw._Jana_Ewangelisty_w_Lublinie"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "lublin-bazylika-dominikanow",
+    "name": "Bazylika Dominikanów w Lublinie",
+    "category": "sakralne",
+    "town": "Lublin",
+    "county": "Lublin (miasto)",
+    "lat": 51.24789,
+    "lng": 22.57008,
+    "coordsApprox": false,
+    "short": "Jedna z najstarszych świątyń Lublina, z renesansową fasadą i kaplicami magnackich rodów, zwana bazyliką Relikwii Krzyża Świętego.",
+    "facts": [
+      {
+        "text": "Klasztor dominikanów jest jedną z najdłużej istniejących instytucji Lublina. W 2003 roku obchodził 750-lecie.",
+        "source": "https://pl.wikipedia.org/wiki/Bazylika_%C5%9Bw._Stanis%C5%82awa_Biskupa_M%C4%99czennika_w_Lublinie"
+      },
+      {
+        "text": "21 czerwca 1967 roku papież Paweł VI nadał kościołowi tytuł bazyliki mniejszej.",
+        "source": "https://pl.wikipedia.org/wiki/Bazylika_%C5%9Bw._Stanis%C5%82awa_Biskupa_M%C4%99czennika_w_Lublinie"
+      },
+      {
+        "text": "Przy kościele są m.in. kaplica Tyszkiewiczów z eliptyczną kopułą i kaplica Firlejów.",
+        "source": "https://pl.wikipedia.org/wiki/Bazylika_%C5%9Bw._Stanis%C5%82awa_Biskupa_M%C4%99czennika_w_Lublinie"
+      },
+      {
+        "text": "Kruchta jest przesunięta względem osi kościoła z powodu zabudowy działek przed świątynią w XVIII wieku.",
+        "source": "https://pl.wikipedia.org/wiki/Bazylika_%C5%9Bw._Stanis%C5%82awa_Biskupa_M%C4%99czennika_w_Lublinie"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "chelm-bazylika",
+    "name": "Bazylika Narodzenia NMP w Chełmie",
+    "category": "sakralne",
+    "town": "Chełm",
+    "county": "Chełm (miasto)",
+    "lat": 51.13147,
+    "lng": 23.48047,
+    "coordsApprox": false,
+    "short": "Późnobarokowa świątynia z połowy XVIII wieku, dawna katedra unicka, dziś sanktuarium Matki Bożej Chełmskiej.",
+    "facts": [
+      {
+        "text": "W tym miejscu stała cerkiew ufundowana około 1256 roku przez króla Rusi Daniela Romanowicza.",
+        "source": "https://pl.wikipedia.org/wiki/Bazylika_Kolegiacka_Narodzenia_Naj%C5%9Bwi%C4%99tszej_Maryi_Panny_w_Che%C5%82mie"
+      },
+      {
+        "text": "Obecną świątynię zbudowano w latach 1735–1756 według projektu Pawła Fontany.",
+        "source": "https://pl.wikipedia.org/wiki/Bazylika_Kolegiacka_Narodzenia_Naj%C5%9Bwi%C4%99tszej_Maryi_Panny_w_Che%C5%82mie"
+      },
+      {
+        "text": "Po unii brzeskiej z 1596 roku świątynia została katedrą unicką.",
+        "source": "https://pl.wikipedia.org/wiki/Bazylika_Kolegiacka_Narodzenia_Naj%C5%9Bwi%C4%99tszej_Maryi_Panny_w_Che%C5%82mie"
+      },
+      {
+        "text": "Po kasacie unii w 1875 roku zamieniono ją na sobór prawosławny i przebudowano w stylu bizantyjskim.",
+        "source": "https://pl.wikipedia.org/wiki/Bazylika_Kolegiacka_Narodzenia_Naj%C5%9Bwi%C4%99tszej_Maryi_Panny_w_Che%C5%82mie"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "koden-bazylika",
+    "name": "Bazylika św. Anny w Kodniu",
+    "category": "sakralne",
+    "town": "Kodeń",
+    "county": "powiat bialski",
+    "lat": 51.9136,
+    "lng": 23.6075,
+    "coordsApprox": false,
+    "short": "Późnorenesansowe sanktuarium Matki Bożej Kodeńskiej, zwanej „Królową i Matką Podlasia”.",
+    "facts": [
+      {
+        "text": "Kościół zbudowano w latach 1629–1635 w miejscu drewnianego kościoła z 1599 roku.",
+        "source": "https://pl.wikipedia.org/wiki/Bazylika_%C5%9Bw._Anny_w_Kodniu"
+      },
+      {
+        "text": "W 1657 roku Szwedzi złupili świątynię, zdejmując ołowiany dach i kradnąc dzwony.",
+        "source": "https://pl.wikipedia.org/wiki/Bazylika_%C5%9Bw._Anny_w_Kodniu"
+      },
+      {
+        "text": "Od 1875 do 1917 roku kościół był cerkwią prawosławną.",
+        "source": "https://pl.wikipedia.org/wiki/Bazylika_%C5%9Bw._Anny_w_Kodniu"
+      },
+      {
+        "text": "Obraz Matki Bożej Kodeńskiej w latach 1875–1928 przebywał w Opiniogórze.",
+        "source": "https://pl.wikipedia.org/wiki/Bazylika_%C5%9Bw._Anny_w_Kodniu"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "hrubieszow-cerkiew",
+    "name": "Cerkiew Zaśnięcia NMP w Hrubieszowie",
+    "category": "sakralne",
+    "town": "Hrubieszów",
+    "county": "powiat hrubieszowski",
+    "lat": 50.805,
+    "lng": 23.8896,
+    "coordsApprox": false,
+    "short": "Monumentalna prawosławna cerkiew w stylu bizantyjsko-rosyjskim, jedyna na ziemi chełmskiej z trzynastoma kopułami.",
+    "facts": [
+      {
+        "text": "Obecny budynek wzniesiono w latach 1867–1875.",
+        "source": "https://pl.wikipedia.org/wiki/Cerkiew_Za%C5%9Bni%C4%99cia_Naj%C5%9Bwi%C4%99tszej_Maryi_Panny_w_Hrubieszowie"
+      },
+      {
+        "text": "To jedyna cerkiew na ziemi chełmskiej z trzynastoma kopułami.",
+        "source": "https://pl.wikipedia.org/wiki/Cerkiew_Za%C5%9Bni%C4%99cia_Naj%C5%9Bwi%C4%99tszej_Maryi_Panny_w_Hrubieszowie"
+      },
+      {
+        "text": "Pierwsza cerkiew pod tym wezwaniem powstała w Hrubieszowie w latach 20. XVII wieku.",
+        "source": "https://pl.wikipedia.org/wiki/Cerkiew_Za%C5%9Bni%C4%99cia_Naj%C5%9Bwi%C4%99tszej_Maryi_Panny_w_Hrubieszowie"
+      },
+      {
+        "text": "Zamknięta po akcji „Wisła”, cerkiew wznowiła działalność w 1951 roku i od tego czasu jest stale czynna.",
+        "source": "https://pl.wikipedia.org/wiki/Cerkiew_Za%C5%9Bni%C4%99cia_Naj%C5%9Bwi%C4%99tszej_Maryi_Panny_w_Hrubieszowie"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "tomaszow-lubelski-kosciol-drewniany",
+    "name": "Drewniany kościół w Tomaszowie Lubelskim",
+    "category": "sakralne",
+    "town": "Tomaszów Lubelski",
+    "county": "powiat tomaszowski",
+    "lat": 50.45195,
+    "lng": 23.42225,
+    "coordsApprox": false,
+    "short": "Okazały XVII-wieczny drewniany kościół Zwiastowania NMP, trójnawowy, z dwiema wieżami, fundacji Zamoyskich.",
+    "facts": [
+      {
+        "text": "Parafię erygowano w 1627 roku dzięki staraniom Tomasza Zamoyskiego, a świątynię zbudowano zapewne do 1629 roku.",
+        "source": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_Zwiastowania_Naj%C5%9Bwi%C4%99tszej_Maryi_Panny_w_Tomaszowie_Lubelskim"
+      },
+      {
+        "text": "Kościół konsekrowano w 1668 roku.",
+        "source": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_Zwiastowania_Naj%C5%9Bwi%C4%99tszej_Maryi_Panny_w_Tomaszowie_Lubelskim"
+      },
+      {
+        "text": "To budowla drewniana o konstrukcji zrębowej, postawiona na ceglanej podmurówce.",
+        "source": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_Zwiastowania_Naj%C5%9Bwi%C4%99tszej_Maryi_Panny_w_Tomaszowie_Lubelskim"
+      },
+      {
+        "text": "W 1817 roku wieże były jeszcze częściowo kryte gontem.",
+        "source": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_Zwiastowania_Naj%C5%9Bwi%C4%99tszej_Maryi_Panny_w_Tomaszowie_Lubelskim"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "kazimierz-dolny-fara",
+    "name": "Fara w Kazimierzu Dolnym",
+    "category": "sakralne",
+    "town": "Kazimierz Dolny",
+    "county": "powiat puławski",
+    "lat": 51.3228,
+    "lng": 21.9488,
+    "coordsApprox": false,
+    "short": "Kościół farny na wzgórzu nad rynkiem, z renesansowym sklepieniem Jakuba Balina i organami z 1620 roku.",
+    "facts": [
+      {
+        "text": "Kościół ufundował Kazimierz Wielki około 1325 roku.",
+        "source": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Jana_Chrzciciela_i_%C5%9Bw._Bart%C5%82omieja_w_Kazimierzu_Dolnym"
+      },
+      {
+        "text": "W 1561 roku kościół spłonął w pożarze miasta.",
+        "source": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Jana_Chrzciciela_i_%C5%9Bw._Bart%C5%82omieja_w_Kazimierzu_Dolnym"
+      },
+      {
+        "text": "W latach 1610–1613 murator Jakub Balin przebudował go w stylu renesansowym.",
+        "source": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Jana_Chrzciciela_i_%C5%9Bw._Bart%C5%82omieja_w_Kazimierzu_Dolnym"
+      },
+      {
+        "text": "Organy z manierystycznym prospektem zbudowano w 1620 roku.",
+        "source": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Jana_Chrzciciela_i_%C5%9Bw._Bart%C5%82omieja_w_Kazimierzu_Dolnym"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "zamosc-katedra",
+    "name": "Katedra w Zamościu",
+    "category": "sakralne",
+    "town": "Zamość",
+    "county": "Zamość (miasto)",
+    "lat": 50.7164,
+    "lng": 23.2503,
+    "coordsApprox": false,
+    "short": "Renesansowa świątynia ufundowana przez Jana Zamoyskiego i zaprojektowana przez Bernarda Morando, na Szlaku Renesansu Lubelskiego.",
+    "facts": [
+      {
+        "text": "Kościół ufundował założyciel miasta Jan Zamoyski. Zaprojektował go Bernardo Morando, wzorując się na kościołach włoskich.",
+        "source": "https://pl.wikipedia.org/wiki/Katedra_Zmartwychwstania_Pa%C5%84skiego_i_%C5%9Bw._Tomasza_Aposto%C5%82a_w_Zamo%C5%9Bciu"
+      },
+      {
+        "text": "Świątynię konsekrowano w 1637 roku. Katedrą została dopiero w 1992 roku.",
+        "source": "https://pl.wikipedia.org/wiki/Katedra_Zmartwychwstania_Pa%C5%84skiego_i_%C5%9Bw._Tomasza_Aposto%C5%82a_w_Zamo%C5%9Bciu"
+      },
+      {
+        "text": "W latach 1824–1826, podczas modernizacji twierdzy, budynek obniżono i usunięto z niego herby Zamoyskich.",
+        "source": "https://pl.wikipedia.org/wiki/Katedra_Zmartwychwstania_Pa%C5%84skiego_i_%C5%9Bw._Tomasza_Aposto%C5%82a_w_Zamo%C5%9Bciu"
+      },
+      {
+        "text": "W 1999 roku katedrę odwiedził papież Jan Paweł II.",
+        "source": "https://pl.wikipedia.org/wiki/Katedra_Zmartwychwstania_Pa%C5%84skiego_i_%C5%9Bw._Tomasza_Aposto%C5%82a_w_Zamo%C5%9Bciu"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "krasnik-kosciol-wniebowziecia",
+    "name": "Kościół Wniebowzięcia NMP w Kraśniku",
+    "category": "sakralne",
+    "town": "Kraśnik",
+    "county": "powiat kraśnicki",
+    "lat": 50.92195,
+    "lng": 22.21919,
+    "coordsApprox": false,
+    "short": "Późnogotycki kościół dawnego klasztoru kanoników laterańskich z XV wieku, przebudowany w okresie renesansu.",
+    "facts": [
+      {
+        "text": "Kościół zbudowano około 1469 roku w stylu późnogotyckim.",
+        "source": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_Wniebowzi%C4%99cia_Naj%C5%9Bwi%C4%99tszej_Maryi_Panny_w_Kra%C5%9Bniku"
+      },
+      {
+        "text": "W latach 1527–1541 przebudowano go w stylu późnogotycko-renesansowym.",
+        "source": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_Wniebowzi%C4%99cia_Naj%C5%9Bwi%C4%99tszej_Maryi_Panny_w_Kra%C5%9Bniku"
+      },
+      {
+        "text": "Wieżę zegarową dobudowano w latach 1907–1917.",
+        "source": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_Wniebowzi%C4%99cia_Naj%C5%9Bwi%C4%99tszej_Maryi_Panny_w_Kra%C5%9Bniku"
+      },
+      {
+        "text": "Pod kościołem jest piwnica, która pierwotnie była kryptą.",
+        "source": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_Wniebowzi%C4%99cia_Naj%C5%9Bwi%C4%99tszej_Maryi_Panny_w_Kra%C5%9Bniku"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "zwierzyniec-kosciol-na-wodzie",
+    "name": "Kościół na Wodzie w Zwierzyńcu",
+    "category": "sakralne",
+    "town": "Zwierzyniec",
+    "county": "powiat zamojski",
+    "lat": 50.60891,
+    "lng": 22.96778,
+    "coordsApprox": false,
+    "short": "Barokowy kościółek św. Jana Nepomucena na wyspie, dawna kaplica Zamoyskich, do której prowadzi most.",
+    "facts": [
+      {
+        "text": "Kościół zbudowano w latach 1741–1747 na wyspie, z fundacji Tomasza Zamoyskiego i jego żony Teresy.",
+        "source": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Jana_Nepomucena_w_Zwierzy%C5%84cu"
+      },
+      {
+        "text": "Pełnił funkcję kaplicy Zamoyskich, bo stał na terenie zabudowań pałacowych.",
+        "source": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Jana_Nepomucena_w_Zwierzy%C5%84cu"
+      },
+      {
+        "text": "Żelbetowy most prowadzący do świątyni zbudowano w latach 1963–1964.",
+        "source": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Jana_Nepomucena_w_Zwierzy%C5%84cu"
+      },
+      {
+        "text": "Wnętrze zdobi polichromia Łukasza Smuglewicza.",
+        "source": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Jana_Nepomucena_w_Zwierzy%C5%84cu"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "jableczna-monaster",
+    "name": "Monaster św. Onufrego w Jabłecznej",
+    "category": "sakralne",
+    "town": "Jabłeczna",
+    "county": "powiat bialski",
+    "lat": 51.8053,
+    "lng": 23.6331,
+    "coordsApprox": false,
+    "short": "Prawosławny klasztor istniejący od co najmniej XV wieku, od wieków ważny ośrodek prawosławia na Chełmszczyźnie.",
+    "facts": [
+      {
+        "text": "Klasztor powstał najpóźniej pod koniec XV wieku.",
+        "source": "https://pl.wikipedia.org/wiki/Monaster_%C5%9Bw._Onufrego_w_Jab%C5%82ecznej"
+      },
+      {
+        "text": "Według legendy o jego założeniu zdecydowało cudowne pojawienie się ikony św. Onufrego nad Bugiem.",
+        "source": "https://pl.wikipedia.org/wiki/Monaster_%C5%9Bw._Onufrego_w_Jab%C5%82ecznej"
+      },
+      {
+        "text": "Mnisi odmówili przyjęcia unii brzeskiej i zachowali wyznanie prawosławne.",
+        "source": "https://pl.wikipedia.org/wiki/Monaster_%C5%9Bw._Onufrego_w_Jab%C5%82ecznej"
+      },
+      {
+        "text": "W 1942 roku monaster spalił niemiecki oddział straży granicznej, ale klasztor nie przerwał działalności.",
+        "source": "https://pl.wikipedia.org/wiki/Monaster_%C5%9Bw._Onufrego_w_Jab%C5%82ecznej"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "krasnobrod-sanktuarium",
+    "name": "Sanktuarium w Krasnobrodzie",
+    "category": "sakralne",
+    "town": "Krasnobród",
+    "county": "powiat zamojski",
+    "lat": 50.5392,
+    "lng": 23.2286,
+    "coordsApprox": false,
+    "short": "Barokowy kościół podominikański z cudownym obrazkiem Matki Bożej Krasnobrodzkiej, ufundowany przez królową Marysieńkę.",
+    "facts": [
+      {
+        "text": "Kościół zbudowano w latach 1690–1699, a ufundowała go królowa Maria Kazimiera Sobieska.",
+        "source": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_Nawiedzenia_Naj%C5%9Bwi%C4%99tszej_Maryi_Panny_w_Krasnobrodzie"
+      },
+      {
+        "text": "Konsekrował go 12 sierpnia 1699 roku ormiański biskup lwowski Stanisław Kotliński.",
+        "source": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_Nawiedzenia_Naj%C5%9Bwi%C4%99tszej_Maryi_Panny_w_Krasnobrodzie"
+      },
+      {
+        "text": "Ołtarz soborowy pochodzi prawdopodobnie z prywatnej kaplicy Jana III Sobieskiego.",
+        "source": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_Nawiedzenia_Naj%C5%9Bwi%C4%99tszej_Maryi_Panny_w_Krasnobrodzie"
+      },
+      {
+        "text": "Dominikanów usunęły stąd w 1864 roku władze carskie.",
+        "source": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_Nawiedzenia_Naj%C5%9Bwi%C4%99tszej_Maryi_Panny_w_Krasnobrodzie"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "lesna-podlaska-bazylika",
+    "name": "Sanktuarium w Leśnej Podlaskiej",
+    "category": "sakralne",
+    "town": "Leśna Podlaska",
+    "county": "powiat bialski",
+    "lat": 52.1293,
+    "lng": 23.0276,
+    "coordsApprox": false,
+    "short": "Barokowa bazylika paulinów, zwana „Podlaską Częstochową”, z kamiennym wizerunkiem Matki Bożej Leśniańskiej.",
+    "facts": [
+      {
+        "text": "Kamienny wizerunek Matki Bożej z Dzieciątkiem uznano za cudowny w 1700 roku.",
+        "source": "https://pl.wikipedia.org/wiki/Bazylika_%C5%9Bw._Piotra_i_%C5%9Bw._Paw%C5%82a_w_Le%C5%9Bnej_Podlaskiej"
+      },
+      {
+        "text": "Obecny kościół zbudowano w latach 1731–1752 według projektu Wincentego Rachettiego.",
+        "source": "https://pl.wikipedia.org/wiki/Bazylika_%C5%9Bw._Piotra_i_%C5%9Bw._Paw%C5%82a_w_Le%C5%9Bnej_Podlaskiej"
+      },
+      {
+        "text": "W 1875 roku kościół zamieniono na cerkiew, a dach zwieńczono pięcioma kopułami. Rozebrano je w latach 1923–1925.",
+        "source": "https://pl.wikipedia.org/wiki/Bazylika_%C5%9Bw._Piotra_i_%C5%9Bw._Paw%C5%82a_w_Le%C5%9Bnej_Podlaskiej"
+      },
+      {
+        "text": "Wywieziony pod koniec XIX wieku do Łomży cudowny wizerunek wrócił do kościoła w 1927 roku.",
+        "source": "https://pl.wikipedia.org/wiki/Bazylika_%C5%9Bw._Piotra_i_%C5%9Bw._Paw%C5%82a_w_Le%C5%9Bnej_Podlaskiej"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "radecznica-bazylika",
+    "name": "Sanktuarium św. Antoniego w Radecznicy",
+    "category": "sakralne",
+    "town": "Radecznica",
+    "county": "powiat zamojski",
+    "lat": 50.7514,
+    "lng": 22.8258,
+    "coordsApprox": false,
+    "short": "Barokowy kościół i klasztor bernardynów na wzgórzu, zwany „Lubelską Częstochową”, cel pielgrzymek od XVII wieku.",
+    "facts": [
+      {
+        "text": "8 maja 1664 roku na wzgórzu zwanym Łysą Górą św. Antoni z Padwy miał się objawić tkaczowi Szymonowi.",
+        "source": "https://pl.wikipedia.org/wiki/Bazylika_%C5%9Bw._Antoniego_z_Padwy_w_Radecznicy"
+      },
+      {
+        "text": "Murowany kościół budowano od 1686 roku pod kierunkiem Jana Linka, budowniczego fortyfikacji Zamościa.",
+        "source": "https://pl.wikipedia.org/wiki/Bazylika_%C5%9Bw._Antoniego_z_Padwy_w_Radecznicy"
+      },
+      {
+        "text": "Kościół konsekrowano w 1695 roku, a budowę klasztoru zakończono w 1707 roku.",
+        "source": "https://pl.wikipedia.org/wiki/Bazylika_%C5%9Bw._Antoniego_z_Padwy_w_Radecznicy"
+      },
+      {
+        "text": "W krużgankach wisiały obrazy Gabriela Sławińskiego z lat 1780–1781, przedstawiające miejscowe cuda.",
+        "source": "https://pl.wikipedia.org/wiki/Bazylika_%C5%9Bw._Antoniego_z_Padwy_w_Radecznicy"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "szczebrzeszyn-synagoga",
+    "name": "Synagoga w Szczebrzeszynie",
+    "category": "sakralne",
+    "town": "Szczebrzeszyn",
+    "county": "powiat zamojski",
+    "lat": 50.694,
+    "lng": 22.978,
+    "coordsApprox": false,
+    "short": "Późnorenesansowa synagoga z początku XVII wieku, sąsiadująca z kościołem i cerkwią, dziś ośrodek kultury.",
+    "facts": [
+      {
+        "text": "Synagoga stoi obok kościoła św. Katarzyny i cerkwi, co dobrze pokazuje wielokulturową historię miasta.",
+        "source": "https://pl.wikipedia.org/wiki/Synagoga_w_Szczebrzeszynie"
+      },
+      {
+        "text": "W 1648 roku spalili ją Kozacy podczas oblężenia Zamościa.",
+        "source": "https://pl.wikipedia.org/wiki/Synagoga_w_Szczebrzeszynie"
+      },
+      {
+        "text": "W 1940 roku spalili ją Niemcy, a w 1946 roku runęły jej sklepienia.",
+        "source": "https://pl.wikipedia.org/wiki/Synagoga_w_Szczebrzeszynie"
+      },
+      {
+        "text": "Po odbudowie w latach 1957–1963 mieści się w niej Miejsko-Gminny Ośrodek Kultury.",
+        "source": "https://pl.wikipedia.org/wiki/Synagoga_w_Szczebrzeszynie"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "zamosc-synagoga",
+    "name": "Synagoga w Zamościu",
+    "category": "sakralne",
+    "town": "Zamość",
+    "county": "Zamość (miasto)",
+    "lat": 50.71799,
+    "lng": 23.25417,
+    "coordsApprox": false,
+    "short": "Najlepiej zachowana późnorenesansowa synagoga w Polsce, przy dawnej ulicy Żydowskiej.",
+    "facts": [
+      {
+        "text": "Synagogę zbudowano w latach 1610–1620 z inicjatywy Żydów sefardyjskich.",
+        "source": "https://pl.wikipedia.org/wiki/Synagoga_w_Zamo%C5%9Bciu"
+      },
+      {
+        "text": "W czasie II wojny światowej Niemcy urządzili w niej magazyn i warsztaty stolarskie.",
+        "source": "https://pl.wikipedia.org/wiki/Synagoga_w_Zamo%C5%9Bciu"
+      },
+      {
+        "text": "Od 1958 roku mieściła się tu Biblioteka Miejska.",
+        "source": "https://pl.wikipedia.org/wiki/Synagoga_w_Zamo%C5%9Bciu"
+      },
+      {
+        "text": "W 2005 roku budynek odzyskała społeczność żydowska i rozpoczął się jego remont.",
+        "source": "https://pl.wikipedia.org/wiki/Synagoga_w_Zamo%C5%9Bciu"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "lublin-brama-grodzka",
+    "name": "Brama Grodzka – Teatr NN",
+    "category": "muzea",
+    "town": "Lublin",
+    "county": "Lublin (miasto)",
+    "lat": 51.2494,
+    "lng": 22.5697,
+    "coordsApprox": false,
+    "short": "XIV-wieczna brama między dawnym miastem chrześcijańskim i żydowskim, dziś ośrodek pamięci o wielokulturowym Lublinie.",
+    "facts": [
+      {
+        "text": "Brama Grodzka powstała w 1342 roku jako jedna z pierwszych murowanych części obwarowań Lublina.",
+        "source": "https://pl.wikipedia.org/wiki/O%C5%9Brodek_%E2%80%9EBrama_Grodzka_%E2%80%93_Teatr_NN%E2%80%9D"
+      },
+      {
+        "text": "W przeszłości była przejściem między miastem chrześcijańskim a żydowskim.",
+        "source": "https://pl.wikipedia.org/wiki/O%C5%9Brodek_%E2%80%9EBrama_Grodzka_%E2%80%93_Teatr_NN%E2%80%9D"
+      },
+      {
+        "text": "Ośrodek „Brama Grodzka – Teatr NN” działa od 1998 roku. Prowadzi m.in. program Historia Mówiona.",
+        "source": "https://pl.wikipedia.org/wiki/O%C5%9Brodek_%E2%80%9EBrama_Grodzka_%E2%80%93_Teatr_NN%E2%80%9D"
+      },
+      {
+        "text": "Ośrodek prowadzi też Podziemia Lubelskie i Dom Słów.",
+        "source": "https://pl.wikipedia.org/wiki/O%C5%9Brodek_%E2%80%9EBrama_Grodzka_%E2%80%93_Teatr_NN%E2%80%9D"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "naleczow-muzeum-prusa",
+    "name": "Muzeum Bolesława Prusa w Nałęczowie",
+    "category": "muzea",
+    "town": "Nałęczów",
+    "county": "powiat puławski",
+    "lat": 51.2857,
+    "lng": 22.2132,
+    "coordsApprox": false,
+    "short": "Muzeum biograficzno-literackie autora „Lalki”, który przez prawie 30 lat przyjeżdżał do uzdrowiska w Nałęczowie.",
+    "facts": [
+      {
+        "text": "Bolesław Prus mieszkał w pałacu Małachowskich podczas pobytów w uzdrowisku w latach 1882–1910.",
+        "source": "https://pl.wikipedia.org/wiki/Muzeum_Boles%C5%82awa_Prusa_w_Na%C5%82%C4%99czowie"
+      },
+      {
+        "text": "Od grudnia 2017 roku muzeum działa w dawnej Ochronce im. Adama Żeromskiego.",
+        "source": "https://pl.wikipedia.org/wiki/Muzeum_Boles%C5%82awa_Prusa_w_Na%C5%82%C4%99czowie"
+      },
+      {
+        "text": "Fundatorem ochronki był Stefan Żeromski.",
+        "source": "https://pl.wikipedia.org/wiki/Muzeum_Boles%C5%82awa_Prusa_w_Na%C5%82%C4%99czowie"
+      },
+      {
+        "text": "Muzeum jest oddziałem Muzeum Narodowego w Lublinie.",
+        "source": "https://pl.wikipedia.org/wiki/Muzeum_Boles%C5%82awa_Prusa_w_Na%C5%82%C4%99czowie"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "kazimierz-dolny-muzeum-nadwislanskie",
+    "name": "Muzeum Nadwiślańskie w Kazimierzu Dolnym",
+    "category": "muzea",
+    "town": "Kazimierz Dolny",
+    "county": "powiat puławski",
+    "lat": 51.3219,
+    "lng": 21.9464,
+    "coordsApprox": false,
+    "short": "Muzeum z kilkoma oddziałami w Kazimierzu: gmach główny przy rynku, Kamienica Celejowska, Dom Kuncewiczów i oddział przyrodniczy.",
+    "facts": [
+      {
+        "text": "Muzeum powstało w 1963 roku.",
+        "source": "https://pl.wikipedia.org/wiki/Muzeum_Nadwi%C5%9Bla%C5%84skie_w_Kazimierzu_Dolnym"
+      },
+      {
+        "text": "W zabytkowych piwnicach gmachu głównego przy Rynku 19 działa Oddział Muzeum Sztuki Złotniczej.",
+        "source": "https://pl.wikipedia.org/wiki/Muzeum_Nadwi%C5%9Bla%C5%84skie_w_Kazimierzu_Dolnym"
+      },
+      {
+        "text": "Oddziałami są też Dom Kuncewiczów, Kamienica Celejowska, Oddział Przyrodniczy i Muzeum Dawnych Słowian w gminie Wilków.",
+        "source": "https://pl.wikipedia.org/wiki/Muzeum_Nadwi%C5%9Bla%C5%84skie_w_Kazimierzu_Dolnym"
+      },
+      {
+        "text": "Od 1 stycznia 2025 roku zamek w Janowcu, wcześniej oddział muzeum, jest samodzielnym muzeum.",
+        "source": "https://pl.wikipedia.org/wiki/Muzeum_Nadwi%C5%9Bla%C5%84skie_w_Kazimierzu_Dolnym"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "lublin-muzeum-wsi-lubelskiej",
+    "name": "Muzeum Wsi Lubelskiej (skansen)",
+    "category": "muzea",
+    "town": "Lublin",
+    "county": "Lublin (miasto)",
+    "lat": 51.2603,
+    "lng": 22.5072,
+    "coordsApprox": false,
+    "short": "Duży skansen w dzielnicy Sławin z drewnianymi chałupami, wiatrakami, cerkwią, dworem i całym miasteczkiem z regionu.",
+    "facts": [
+      {
+        "text": "Skansen zajmuje około 27 ha.",
+        "source": "https://pl.wikipedia.org/wiki/Muzeum_Wsi_Lubelskiej_w_Lublinie"
+      },
+      {
+        "text": "Pierwszym przeniesionym obiektem był wiatrak z Zygmuntowa. Prace przy nim zaczęto w maju 1976 roku.",
+        "source": "https://pl.wikipedia.org/wiki/Muzeum_Wsi_Lubelskiej_w_Lublinie"
+      },
+      {
+        "text": "Pierwszy sektor, Wyżynę Lubelską, otwarto 27 września 1979 roku.",
+        "source": "https://pl.wikipedia.org/wiki/Muzeum_Wsi_Lubelskiej_w_Lublinie"
+      },
+      {
+        "text": "Ekspozycja ma siedem sektorów, m.in. Roztocze, Podlasie, Nadbuże, sektor dworski i miasteczko.",
+        "source": "https://pl.wikipedia.org/wiki/Muzeum_Wsi_Lubelskiej_w_Lublinie"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "zamosc-muzeum-zamojskie",
+    "name": "Muzeum Zamojskie",
+    "category": "muzea",
+    "town": "Zamość",
+    "county": "Zamość (miasto)",
+    "lat": 50.72056,
+    "lng": 23.25861,
+    "coordsApprox": false,
+    "short": "Muzeum w kamienicach ormiańskich przy Rynku Wielkim, z największą w kraju kolekcją kultury Gotów.",
+    "facts": [
+      {
+        "text": "Muzeum założono 17 września 1926 roku. Pomysłodawcą był lekarz Zygmunt Klukowski.",
+        "source": "https://pl.wikipedia.org/wiki/Muzeum_Zamojskie_w_Zamo%C5%9Bciu"
+      },
+      {
+        "text": "Mieści się w kamienicach ormiańskich w północnej pierzei Rynku Wielkiego.",
+        "source": "https://pl.wikipedia.org/wiki/Muzeum_Zamojskie_w_Zamo%C5%9Bciu"
+      },
+      {
+        "text": "Ma największą w Polsce kolekcję zabytków kultury Gotów.",
+        "source": "https://pl.wikipedia.org/wiki/Muzeum_Zamojskie_w_Zamo%C5%9Bciu"
+      },
+      {
+        "text": "Oddziałem muzeum jest Muzeum Fortyfikacji i Broni „Arsenał”.",
+        "source": "https://pl.wikipedia.org/wiki/Muzeum_Zamojskie_w_Zamo%C5%9Bciu"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "chelm-muzeum-ziemi-chelmskiej",
+    "name": "Muzeum Ziemi Chełmskiej",
+    "category": "muzea",
+    "town": "Chełm",
+    "county": "Chełm (miasto)",
+    "lat": 51.13222,
+    "lng": 23.47778,
+    "coordsApprox": false,
+    "short": "Regionalne muzeum w dawnym Kolegium Pijarów i kilku zabytkowych budynkach przy ul. Lubelskiej w Chełmie.",
+    "facts": [
+      {
+        "text": "Pierwsze muzeum w Chełmie, Cerkiewno-Archeologiczne, założyły władze carskie w 1882 roku.",
+        "source": "https://pl.wikipedia.org/wiki/Muzeum_Ziemi_Che%C5%82mskiej_w_Che%C5%82mie"
+      },
+      {
+        "text": "Muzeum Ziemi Chełmskiej utworzył po I wojnie światowej dyrektor gimnazjum Wiktor Ambroziewicz. Jest on dziś patronem muzeum.",
+        "source": "https://pl.wikipedia.org/wiki/Muzeum_Ziemi_Che%C5%82mskiej_w_Che%C5%82mie"
+      },
+      {
+        "text": "Główną siedzibą jest dawne Kolegium Pijarów przy ul. Lubelskiej 55.",
+        "source": "https://pl.wikipedia.org/wiki/Muzeum_Ziemi_Che%C5%82mskiej_w_Che%C5%82mie"
+      },
+      {
+        "text": "W 1972 roku przy muzeum powstała „Galeria 72”, zaczątek galerii sztuki współczesnej.",
+        "source": "https://pl.wikipedia.org/wiki/Muzeum_Ziemi_Che%C5%82mskiej_w_Che%C5%82mie"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "wlodawa-zespol-synagogalny",
+    "name": "Zespół Synagogalny we Włodawie",
+    "category": "muzea",
+    "town": "Włodawa",
+    "county": "powiat włodawski",
+    "lat": 51.5449,
+    "lng": 23.5528,
+    "coordsApprox": false,
+    "short": "Muzeum w dawnym kompleksie synagogalnym: Wielka Synagoga, Mała Synagoga i dom pokahalny, gospodarz Festiwalu Trzech Kultur.",
+    "facts": [
+      {
+        "text": "Muzeum powołano 10 sierpnia 1981 roku, a otwarto je oficjalnie w 1983 roku.",
+        "source": "https://pl.wikipedia.org/wiki/Muzeum_%E2%80%93_Zesp%C3%B3%C5%82_Synagogalny_we_W%C5%82odawie"
+      },
+      {
+        "text": "W skład zespołu wchodzą Wielka Synagoga, Mała Synagoga i dom pokahalny.",
+        "source": "https://pl.wikipedia.org/wiki/Muzeum_%E2%80%93_Zesp%C3%B3%C5%82_Synagogalny_we_W%C5%82odawie"
+      },
+      {
+        "text": "W czasach PRL budynki służyły m.in. jako magazyny wojskowe i spółdzielcze.",
+        "source": "https://pl.wikipedia.org/wiki/Muzeum_%E2%80%93_Zesp%C3%B3%C5%82_Synagogalny_we_W%C5%82odawie"
+      },
+      {
+        "text": "Muzeum zapoczątkowało Festiwal Trzech Kultur, który przypomina wieloetniczną historię Włodawy.",
+        "source": "https://pl.wikipedia.org/wiki/Muzeum_%E2%80%93_Zesp%C3%B3%C5%82_Synagogalny_we_W%C5%82odawie"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "pulawy-swiatynia-sybilli",
+    "name": "Świątynia Sybilli w Puławach",
+    "category": "muzea",
+    "town": "Puławy",
+    "county": "powiat puławski",
+    "lat": 51.41056,
+    "lng": 21.96278,
+    "coordsApprox": false,
+    "short": "Rotunda na skarpie wiślanej w parku Czartoryskich, pierwsze polskie muzeum założone przez księżną Izabelę Czartoryską.",
+    "facts": [
+      {
+        "text": "Świątynię zbudowano w latach 1798–1801 według projektu Piotra Aignera, na wzór świątyni Westy w Tivoli.",
+        "source": "https://pl.wikipedia.org/wiki/%C5%9Awi%C4%85tynia_Sybilli_w_Pu%C5%82awach"
+      },
+      {
+        "text": "To pierwsze polskie muzeum. Izabela Czartoryska gromadziła tu pamiątki po wielkich Polakach.",
+        "source": "https://pl.wikipedia.org/wiki/%C5%9Awi%C4%85tynia_Sybilli_w_Pu%C5%82awach"
+      },
+      {
+        "text": "Nad wejściem widnieje napis „Przeszłość – Przyszłości”.",
+        "source": "https://pl.wikipedia.org/wiki/%C5%9Awi%C4%85tynia_Sybilli_w_Pu%C5%82awach"
+      },
+      {
+        "text": "Kamienne lwy przy schodach podarował car Aleksander I po pobycie w Puławach w 1805 roku.",
+        "source": "https://pl.wikipedia.org/wiki/%C5%9Awi%C4%85tynia_Sybilli_w_Pu%C5%82awach"
+      },
+      {
+        "text": "W 1830 roku, jeszcze przed powstaniem listopadowym, zbiory wywieziono do Paryża.",
+        "source": "https://pl.wikipedia.org/wiki/%C5%9Awi%C4%85tynia_Sybilli_w_Pu%C5%82awach"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "jezioro-biale-okuninka",
+    "name": "Jezioro Białe w Okunince",
+    "category": "przyroda",
+    "town": "Okuninka",
+    "county": "powiat włodawski",
+    "lat": 51.4964,
+    "lng": 23.53314,
+    "coordsApprox": true,
+    "short": "Bezodpływowe jezioro z czystymi, piaszczystymi plażami, 7 km na południe od Włodawy.",
+    "facts": [
+      {
+        "text": "Jezioro leży 7 km na południe od Włodawy, przy wsi Okuninka.",
+        "source": "https://pl.wikipedia.org/wiki/Jezioro_Bia%C5%82e_(wojew%C3%B3dztwo_lubelskie)"
+      },
+      {
+        "text": "Nie ma ani dopływu, ani odpływu.",
+        "source": "https://pl.wikipedia.org/wiki/Jezioro_Bia%C5%82e_(wojew%C3%B3dztwo_lubelskie)"
+      },
+      {
+        "text": "Ma twarde, piaszczyste dno, dlatego roślinności wodnej jest w nim bardzo mało.",
+        "source": "https://pl.wikipedia.org/wiki/Jezioro_Bia%C5%82e_(wojew%C3%B3dztwo_lubelskie)"
+      },
+      {
+        "text": "Brzegi to głównie czyste, piaszczyste plaże.",
+        "source": "https://pl.wikipedia.org/wiki/Jezioro_Bia%C5%82e_(wojew%C3%B3dztwo_lubelskie)"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "kazimierski-park-krajobrazowy",
+    "name": "Kazimierski Park Krajobrazowy (wąwozy lessowe)",
+    "category": "przyroda",
+    "town": "Kazimierz Dolny",
+    "county": "powiat puławski",
+    "lat": 51.32639,
+    "lng": 21.99139,
+    "coordsApprox": true,
+    "short": "Pierwszy park krajobrazowy Lubelszczyzny, słynący z lessowych wąwozów i stromych skarp nad Wisłą.",
+    "facts": [
+      {
+        "text": "Park utworzono 27 kwietnia 1979 roku. Był pierwszym parkiem krajobrazowym w województwie lubelskim.",
+        "source": "https://pl.wikipedia.org/wiki/Kazimierski_Park_Krajobrazowy"
+      },
+      {
+        "text": "Pokrywy lessowe mają tu od kilkunastu do nawet 30 metrów grubości.",
+        "source": "https://pl.wikipedia.org/wiki/Kazimierski_Park_Krajobrazowy"
+      },
+      {
+        "text": "W okolicach Bochotnicy gęstość wąwozów lessowych jest największa w Europie: ponad 10 km wąwozów na 1 km².",
+        "source": "https://pl.wikipedia.org/wiki/Kazimierski_Park_Krajobrazowy"
+      },
+      {
+        "text": "Geologią tych terenów interesował się na początku XIX wieku Stanisław Staszic.",
+        "source": "https://pl.wikipedia.org/wiki/Kazimierski_Park_Krajobrazowy"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "krasnobrodzki-park-krajobrazowy",
+    "name": "Krasnobrodzki Park Krajobrazowy",
+    "category": "przyroda",
+    "town": "Krasnobród",
+    "county": "powiat zamojski",
+    "lat": 50.5333,
+    "lng": 23.1833,
+    "coordsApprox": true,
+    "short": "Najwyższa część Roztocza Środkowego, z lasami jodłowymi, doliną Wieprza i źródłami przy kaplicy „Na wodzie”.",
+    "facts": [
+      {
+        "text": "Park utworzono w 1988 roku. Ma 9390 ha.",
+        "source": "https://pl.wikipedia.org/wiki/Krasnobrodzki_Park_Krajobrazowy"
+      },
+      {
+        "text": "Leży na najwyższych wzniesieniach Roztocza Środkowego, przekraczających 350 m n.p.m.",
+        "source": "https://pl.wikipedia.org/wiki/Krasnobrodzki_Park_Krajobrazowy"
+      },
+      {
+        "text": "Największą rzeką parku jest Wieprz, w którego wodach żyją raki.",
+        "source": "https://pl.wikipedia.org/wiki/Krasnobrodzki_Park_Krajobrazowy"
+      },
+      {
+        "text": "Najwydajniejsze źródła, m.in. przy kaplicy „Na wodzie”, są pomnikami przyrody.",
+        "source": "https://pl.wikipedia.org/wiki/Krasnobrodzki_Park_Krajobrazowy"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "lasy-janowskie",
+    "name": "Park Krajobrazowy Lasy Janowskie",
+    "category": "przyroda",
+    "town": "Janów Lubelski",
+    "county": "powiat janowski",
+    "lat": 50.65722,
+    "lng": 22.35361,
+    "coordsApprox": true,
+    "short": "Rozległe lasy, torfowiska i stawy na Równinie Biłgorajskiej, ostoja zwierząt i miejsce partyzanckiej bitwy z 1944 roku.",
+    "facts": [
+      {
+        "text": "Park utworzono 3 października 1984 roku.",
+        "source": "https://pl.wikipedia.org/wiki/Park_Krajobrazowy_Lasy_Janowskie"
+      },
+      {
+        "text": "Lasy zajmują 80% powierzchni parku, a resztę stawy, bagna i torfowiska.",
+        "source": "https://pl.wikipedia.org/wiki/Park_Krajobrazowy_Lasy_Janowskie"
+      },
+      {
+        "text": "Na terenie parku w czerwcu 1944 roku rozegrała się bitwa partyzancka.",
+        "source": "https://pl.wikipedia.org/wiki/Park_Krajobrazowy_Lasy_Janowskie"
+      },
+      {
+        "text": "Jest tu 6 rezerwatów, m.in. torfowiskowy Imielty Ług.",
+        "source": "https://pl.wikipedia.org/wiki/Park_Krajobrazowy_Lasy_Janowskie"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "poleski-park-narodowy",
+    "name": "Poleski Park Narodowy",
+    "category": "przyroda",
+    "town": "Urszulin",
+    "county": "powiat włodawski",
+    "lat": 51.41639,
+    "lng": 23.17333,
+    "coordsApprox": true,
+    "short": "Park narodowy na Polesiu Lubelskim z bagnami, torfowiskami i jeziorami. Jego symbolem jest żuraw.",
+    "facts": [
+      {
+        "text": "Park utworzono 1 maja 1990 roku.",
+        "source": "https://pl.wikipedia.org/wiki/Poleski_Park_Narodowy"
+      },
+      {
+        "text": "Symbolem parku jest żuraw.",
+        "source": "https://pl.wikipedia.org/wiki/Poleski_Park_Narodowy"
+      },
+      {
+        "text": "Można tu zobaczyć namiastkę tundry, wysuniętą najdalej na południowy zachód w Europie.",
+        "source": "https://pl.wikipedia.org/wiki/Poleski_Park_Narodowy"
+      },
+      {
+        "text": "Pomysł parku na Polesiu wysunął już w 1933 roku botanik Władysław Szafer.",
+        "source": "https://pl.wikipedia.org/wiki/Poleski_Park_Narodowy"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "rezerwat-szum",
+    "name": "Rezerwat Szum",
+    "category": "przyroda",
+    "town": "Górecko Kościelne (gm. Tereszpol)",
+    "county": "powiat biłgorajski",
+    "lat": 50.5117,
+    "lng": 22.9892,
+    "coordsApprox": true,
+    "short": "Leśny rezerwat na Roztoczu, w którym rzeka Szum tworzy kaskady małych wodospadów zwanych „szumami”.",
+    "facts": [
+      {
+        "text": "Rezerwat utworzono w 1958 roku.",
+        "source": "https://pl.wikipedia.org/wiki/Rezerwat_przyrody_Szum"
+      },
+      {
+        "text": "Chroni przełom rzeki Szum przez krawędź Roztocza Środkowego.",
+        "source": "https://pl.wikipedia.org/wiki/Rezerwat_przyrody_Szum"
+      },
+      {
+        "text": "Rzeka tworzy tu liczne małe wodospady, nazywane „szumami”.",
+        "source": "https://pl.wikipedia.org/wiki/Rezerwat_przyrody_Szum"
+      },
+      {
+        "text": "Przez rezerwat biegnie czerwony szlak „krawędziowy” i dwie ścieżki dydaktyczne.",
+        "source": "https://pl.wikipedia.org/wiki/Rezerwat_przyrody_Szum"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "roztoczanski-park-narodowy",
+    "name": "Roztoczański Park Narodowy",
+    "category": "przyroda",
+    "town": "Zwierzyniec",
+    "county": "powiat zamojski",
+    "lat": 50.61667,
+    "lng": 22.96667,
+    "coordsApprox": true,
+    "short": "Park narodowy chroniący najcenniejsze lasy Roztocza. Jego symbolem jest konik polski, a dyrekcja mieści się w Zwierzyńcu.",
+    "facts": [
+      {
+        "text": "Park utworzono 10 maja 1974 roku. Ma 8483 ha, z czego lasy zajmują ponad 95%.",
+        "source": "https://pl.wikipedia.org/wiki/Roztocza%C5%84ski_Park_Narodowy"
+      },
+      {
+        "text": "Symbolem parku jest konik polski.",
+        "source": "https://pl.wikipedia.org/wiki/Roztocza%C5%84ski_Park_Narodowy"
+      },
+      {
+        "text": "Już w XVI wieku Zamoyscy założyli tu zwierzyniec ogrodzony parkanem długim na około 30 km.",
+        "source": "https://pl.wikipedia.org/wiki/Roztocza%C5%84ski_Park_Narodowy"
+      },
+      {
+        "text": "Pierwszym rezerwatem na tym terenie była Bukowa Góra, utworzona w 1936 roku.",
+        "source": "https://pl.wikipedia.org/wiki/Roztocza%C5%84ski_Park_Narodowy"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "zwierzyniec-stawy-echo",
+    "name": "Stawy Echo",
+    "category": "przyroda",
+    "town": "Zwierzyniec",
+    "county": "powiat zamojski",
+    "lat": 50.595,
+    "lng": 22.9783,
+    "coordsApprox": false,
+    "short": "Malownicze stawy w Roztoczańskim Parku Narodowym z platformą widokową i pomostami, tuż przy Zwierzyńcu.",
+    "facts": [
+      {
+        "text": "Stawy założono w latach 1929–1934 na dawnych mokradłach.",
+        "source": "https://pl.wikipedia.org/wiki/Stawy_Echo"
+      },
+      {
+        "text": "Do 2002 roku było tu 9 zbiorników. Po naturalizacji zostały 4.",
+        "source": "https://pl.wikipedia.org/wiki/Stawy_Echo"
+      },
+      {
+        "text": "Stawy są płytkie, mają od 0,5 do 1,5 m głębokości.",
+        "source": "https://pl.wikipedia.org/wiki/Stawy_Echo"
+      },
+      {
+        "text": "Prowadzi się tu czynną ochronę płazów.",
+        "source": "https://pl.wikipedia.org/wiki/Stawy_Echo"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "szczebrzeszynski-park-krajobrazowy",
+    "name": "Szczebrzeszyński Park Krajobrazowy",
+    "category": "przyroda",
+    "town": "Szczebrzeszyn",
+    "county": "powiat zamojski",
+    "lat": 50.67751,
+    "lng": 22.90237,
+    "coordsApprox": true,
+    "short": "Park na Roztoczu Zachodnim z gęstą siecią lessowych wąwozów, buczyną i torfowiskami wokół Szczebrzeszyna.",
+    "facts": [
+      {
+        "text": "Na terenie parku jest gęsta sieć wąwozów lessowych, m.in. w uroczysku „Piekiełko”.",
+        "source": "https://pl.wikipedia.org/wiki/Szczebrzeszy%C5%84ski_Park_Krajobrazowy"
+      },
+      {
+        "text": "Najwyższym punktem parku jest Dąbrowa (344 m n.p.m.).",
+        "source": "https://pl.wikipedia.org/wiki/Szczebrzeszy%C5%84ski_Park_Krajobrazowy"
+      },
+      {
+        "text": "Jedynym miastem w parku jest Szczebrzeszyn.",
+        "source": "https://pl.wikipedia.org/wiki/Szczebrzeszy%C5%84ski_Park_Krajobrazowy"
+      },
+      {
+        "text": "Z Bagna Tałandy wypływa rzeka Gorajec.",
+        "source": "https://pl.wikipedia.org/wiki/Szczebrzeszy%C5%84ski_Park_Krajobrazowy"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "rezerwat-nad-tanwia",
+    "name": "Szumy nad Tanwią",
+    "category": "przyroda",
+    "town": "Rebizanty (gm. Susiec)",
+    "county": "powiat tomaszowski",
+    "lat": 50.3936,
+    "lng": 23.1989,
+    "coordsApprox": true,
+    "short": "Rezerwat z kaskadami wodospadów na Tanwi, w miejscu, gdzie widać granicę geologiczną dzielącą Europę na dwie części.",
+    "facts": [
+      {
+        "text": "Główną atrakcją rezerwatu są 24 progi skalne, które tworzą wodospady.",
+        "source": "https://pl.wikipedia.org/wiki/Rezerwat_przyrody_Nad_Tanwi%C4%85"
+      },
+      {
+        "text": "Progi powstały w wyniku ruchów tektonicznych podczas fałdowania Karpat.",
+        "source": "https://pl.wikipedia.org/wiki/Rezerwat_przyrody_Nad_Tanwi%C4%85"
+      },
+      {
+        "text": "To jedyne miejsce w Polsce, gdzie wyraźnie widać granicę geologiczną między Europą Zachodnią (fałdową) a Wschodnią (płytową).",
+        "source": "https://pl.wikipedia.org/wiki/Rezerwat_przyrody_Nad_Tanwi%C4%85"
+      },
+      {
+        "text": "Na wzniesieniu Kościółek archeolodzy znaleźli ślady grodu z VII–IX wieku.",
+        "source": "https://pl.wikipedia.org/wiki/Rezerwat_przyrody_Nad_Tanwi%C4%85"
+      },
+      {
+        "text": "W rezerwacie jest ścieżka przyrodniczo-dydaktyczna „Nad Tanwią” o długości około 3 km.",
+        "source": "https://pl.wikipedia.org/wiki/Rezerwat_przyrody_Nad_Tanwi%C4%85"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "horodlo-kopiec-unii",
+    "name": "Kopiec Unii Horodelskiej w Horodle",
+    "category": "pamiec",
+    "town": "Horodło",
+    "county": "powiat hrubieszowski",
+    "lat": 50.88333,
+    "lng": 24.03333,
+    "coordsApprox": true,
+    "short": "Kopiec nad Bugiem upamiętniający unię polsko-litewską zawartą w Horodle w 1413 roku i patriotyczną manifestację z 1861 roku.",
+    "facts": [
+      {
+        "text": "W 1413 roku zawarto w Horodle unię polsko-litewską, ważną dla dalszych losów obu państw.",
+        "source": "https://pl.wikipedia.org/wiki/Horod%C5%82o"
+      },
+      {
+        "text": "10 października 1861 roku, w 448. rocznicę unii, zorganizowano tu wielką manifestację. Na jej pamiątkę usypano kopiec.",
+        "source": "https://pl.wikipedia.org/wiki/Horod%C5%82o"
+      },
+      {
+        "text": "Władze carskie kazały zniszczyć kopiec po uroczystościach.",
+        "source": "https://pl.wikipedia.org/wiki/Horod%C5%82o"
+      },
+      {
+        "text": "W 1924 roku kopiec odnowiono i podwyższono do 11 metrów. Stanął na nim krzyż w kształcie ściętego pnia z nową odroślą, symbol odrodzonej Polski.",
+        "source": "https://pl.wikipedia.org/wiki/Horod%C5%82o"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "sobibor-miejsce-pamieci",
+    "name": "Muzeum i Miejsce Pamięci w Sobiborze",
+    "category": "pamiec",
+    "town": "Sobibór",
+    "county": "powiat włodawski",
+    "lat": 51.44699,
+    "lng": 23.59414,
+    "coordsApprox": false,
+    "short": "Miejsce pamięci na terenie niemieckiego obozu zagłady, w którym 14 października 1943 roku wybuchło powstanie więźniów.",
+    "facts": [
+      {
+        "text": "Obóz działał od maja 1942 do grudnia 1943 roku przy stacji kolejowej Sobibór na linii Chełm – Włodawa.",
+        "source": "https://pl.wikipedia.org/wiki/Ob%C3%B3z_zag%C5%82ady_w_Sobiborze"
+      },
+      {
+        "text": "14 października 1943 roku w obozie wybuchło powstanie, podczas którego uciekło około 300 więźniów.",
+        "source": "https://pl.wikipedia.org/wiki/Ob%C3%B3z_zag%C5%82ady_w_Sobiborze"
+      },
+      {
+        "text": "Wojnę przeżyło około 40–70 uciekinierów.",
+        "source": "https://pl.wikipedia.org/wiki/Ob%C3%B3z_zag%C5%82ady_w_Sobiborze"
+      },
+      {
+        "text": "Badania opublikowane w 2014 roku wskazują, że w Sobiborze zamordowano około 170–180 tysięcy osób.",
+        "source": "https://pl.wikipedia.org/wiki/Ob%C3%B3z_zag%C5%82ady_w_Sobiborze"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "belzec-miejsce-pamieci",
+    "name": "Muzeum – Miejsce Pamięci w Bełżcu",
+    "category": "pamiec",
+    "town": "Bełżec",
+    "county": "powiat tomaszowski",
+    "lat": 50.37167,
+    "lng": 23.4575,
+    "coordsApprox": false,
+    "short": "Miejsce pamięci na terenie niemieckiego obozu zagłady z lat 1942–1943, w którym zamordowano około 450 tysięcy Żydów.",
+    "facts": [
+      {
+        "text": "Obóz działał od marca 1942 do czerwca 1943 roku w ramach akcji „Reinhardt”.",
+        "source": "https://pl.wikipedia.org/wiki/Ob%C3%B3z_zag%C5%82ady_w_Be%C5%82%C5%BCcu"
+      },
+      {
+        "text": "Był pierwszym ośrodkiem zagłady uruchomionym w Generalnym Gubernatorstwie.",
+        "source": "https://pl.wikipedia.org/wiki/Ob%C3%B3z_zag%C5%82ady_w_Be%C5%82%C5%BCcu"
+      },
+      {
+        "text": "Zamordowano tu prawdopodobnie około 450 tysięcy osób.",
+        "source": "https://pl.wikipedia.org/wiki/Ob%C3%B3z_zag%C5%82ady_w_Be%C5%82%C5%BCcu"
+      },
+      {
+        "text": "Liczbę Żydów, którym udało się uciec z Bełżca i przeżyć wojnę, szacuje się na 2–4 osoby.",
+        "source": "https://pl.wikipedia.org/wiki/Ob%C3%B3z_zag%C5%82ady_w_Be%C5%82%C5%BCcu"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "lublin-majdanek",
+    "name": "Państwowe Muzeum na Majdanku",
+    "category": "pamiec",
+    "town": "Lublin",
+    "county": "Lublin (miasto)",
+    "lat": 51.22533,
+    "lng": 22.60621,
+    "coordsApprox": false,
+    "short": "Muzeum i miejsce pamięci na terenie niemieckiego obozu koncentracyjnego i zagłady KL Lublin (1941–1944).",
+    "facts": [
+      {
+        "text": "Muzeum powstało już w 1944 roku, a pierwszą wystawę stałą otwarto w 1945 roku.",
+        "source": "https://pl.wikipedia.org/wiki/Pa%C5%84stwowe_Muzeum_na_Majdanku"
+      },
+      {
+        "text": "Zajmuje około 90 ha, czyli część terenu dawnego obozu.",
+        "source": "https://pl.wikipedia.org/wiki/Pa%C5%84stwowe_Muzeum_na_Majdanku"
+      },
+      {
+        "text": "Zachowały się m.in. III pole więźniarskie, łaźnia z komorami gazowymi i krematorium.",
+        "source": "https://pl.wikipedia.org/wiki/Pa%C5%84stwowe_Muzeum_na_Majdanku"
+      },
+      {
+        "text": "Na terenie stoi Pomnik Walki i Męczeństwa autorstwa Wiktora Tołkina.",
+        "source": "https://pl.wikipedia.org/wiki/Pa%C5%84stwowe_Muzeum_na_Majdanku"
+      },
+      {
+        "text": "Oddziałami muzeum są miejsca pamięci w Bełżcu (od 2004 roku) i w Sobiborze (od 2012 roku).",
+        "source": "https://pl.wikipedia.org/wiki/Pa%C5%84stwowe_Muzeum_na_Majdanku"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "zamosc-rotunda",
+    "name": "Rotunda Zamojska",
+    "category": "pamiec",
+    "town": "Zamość",
+    "county": "Zamość (miasto)",
+    "lat": 50.71111,
+    "lng": 23.24722,
+    "coordsApprox": false,
+    "short": "Dawna działobitnia twierdzy, w czasie II wojny światowej niemieckie więzienie i miejsce egzekucji. Dziś miejsce pamięci Zamojszczyzny.",
+    "facts": [
+      {
+        "text": "Rotundę zbudowano w latach 1825–1831 jako działobitnię Twierdzy Zamość.",
+        "source": "https://pl.wikipedia.org/wiki/Rotunda_Zamojska"
+      },
+      {
+        "text": "Ma kształt pierścienia o średnicy 54 m, z murami o grubości około 7 m.",
+        "source": "https://pl.wikipedia.org/wiki/Rotunda_Zamojska"
+      },
+      {
+        "text": "Wokół dziedzińca jest 19 cel. Dwudziesta została zniszczona w bombardowaniu na początku wojny.",
+        "source": "https://pl.wikipedia.org/wiki/Rotunda_Zamojska"
+      },
+      {
+        "text": "Od 19 czerwca 1940 roku Niemcy urządzili tu obóz przejściowy. W 1942 roku przeprowadzali tu masowe egzekucje.",
+        "source": "https://pl.wikipedia.org/wiki/Rotunda_Zamojska"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "wola-gulowska",
+    "name": "Wola Gułowska – Muzeum Kleeberczyków",
+    "category": "pamiec",
+    "town": "Wola Gułowska",
+    "county": "powiat łukowski",
+    "lat": 51.7003,
+    "lng": 22.2114,
+    "coordsApprox": true,
+    "short": "Wieś z klasztorem karmelitów i Muzeum Czynu Bojowego Kleeberczyków, miejsce walk z bitwy pod Kockiem w 1939 roku.",
+    "facts": [
+      {
+        "text": "We wsi działa Muzeum Czynu Bojowego Kleeberczyków.",
+        "source": "https://pl.wikipedia.org/wiki/Wola_Gu%C5%82owska"
+      },
+      {
+        "text": "Od 3 do 5 października 1939 roku żołnierze SGO „Polesie” toczyli tu walki, które były ostatnim etapem bitwy pod Kockiem.",
+        "source": "https://pl.wikipedia.org/wiki/Wola_Gu%C5%82owska"
+      },
+      {
+        "text": "24 września 1939 roku polscy artylerzyści stoczyli tu bój z niemieckimi spadochroniarzami.",
+        "source": "https://pl.wikipedia.org/wiki/Wola_Gu%C5%82owska"
+      },
+      {
+        "text": "Klasztor karmelitów i kościół ufundował w 1633 roku Ludwik Krasiński.",
+        "source": "https://pl.wikipedia.org/wiki/Wola_Gu%C5%82owska"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "czartowe-pole",
+    "name": "Czartowe Pole i ruiny papierni",
+    "category": "ukryte",
+    "town": "Hamernia (gm. Józefów)",
+    "county": "powiat biłgorajski",
+    "lat": 50.4414,
+    "lng": 23.0997,
+    "coordsApprox": true,
+    "short": "Rezerwat w przełomie rzeki Sopot z ukrytymi w lesie ruinami XVII-wiecznej papierni Zamoyskich.",
+    "facts": [
+      {
+        "text": "Nazwa pochodzi od legendy o polanie, na której „jeno czarci hasali”.",
+        "source": "https://pl.wikipedia.org/wiki/Rezerwat_przyrody_Czartowe_Pole"
+      },
+      {
+        "text": "W rezerwacie są ruiny dużej papierni Ordynacji Zamoyskich z XVII wieku.",
+        "source": "https://pl.wikipedia.org/wiki/Rezerwat_przyrody_Czartowe_Pole"
+      },
+      {
+        "text": "Papiernia produkowała 80% papieru w guberni lubelskiej.",
+        "source": "https://pl.wikipedia.org/wiki/Rezerwat_przyrody_Czartowe_Pole"
+      },
+      {
+        "text": "Upadła po powodziach w 1848 i 1870 roku oraz pożarze w 1883 roku.",
+        "source": "https://pl.wikipedia.org/wiki/Rezerwat_przyrody_Czartowe_Pole"
+      },
+      {
+        "text": "Na ścianach ruin rośnie rzadka zachyłka Roberta.",
+        "source": "https://pl.wikipedia.org/wiki/Rezerwat_przyrody_Czartowe_Pole"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "czermno-grod-czerwien",
+    "name": "Grodzisko Czerwień w Czermnie",
+    "category": "ukryte",
+    "town": "Czermno (gm. Tyszowce)",
+    "county": "powiat tomaszowski",
+    "lat": 50.65942,
+    "lng": 23.70922,
+    "coordsApprox": true,
+    "short": "Wały dawnego grodu, który najpewniej był Czerwieniem, stolicą Grodów Czerwieńskich, o które walczyli Piastowie z Rusią.",
+    "facts": [
+      {
+        "text": "Kronika „Powieść minionych lat” pod rokiem 981 podaje, że książę Włodzimierz zajął „grody Lachów: Przemyśl, Czerwień i inne”.",
+        "source": "https://pl.wikipedia.org/wiki/Czerwie%C5%84_(gr%C3%B3d)"
+      },
+      {
+        "text": "Nazwa Czerwień może pochodzić od „czerwia”, owada, z którego robiono cenny w średniowieczu purpurowy barwnik.",
+        "source": "https://pl.wikipedia.org/wiki/Czerwie%C5%84_(gr%C3%B3d)"
+      },
+      {
+        "text": "W 1240 roku gród zniszczyli Tatarzy. Zniknął po kolejnym najeździe tatarskim po 1289 roku.",
+        "source": "https://pl.wikipedia.org/wiki/Czerwie%C5%84_(gr%C3%B3d)"
+      },
+      {
+        "text": "Podczas wykopalisk w sierpniu i wrześniu 2024 roku znaleziono dębowe belki z fundamentów wałów i szkielety trzech osób, których ułożenie wskazuje na gwałtowną śmierć.",
+        "source": "https://tvn24.pl/lublin/czermno-znalezli-szkielety-trzech-osob-historyczna-zagadka-grodow-czerwienskich-st8117303"
+      },
+      {
+        "text": "Datowanie drewna ma pokazać, czy gród istniał już w 981 roku. To pomogłoby ustalić wschodnią granicę państwa Mieszka I.",
+        "source": "https://tvn24.pl/lublin/czermno-znalezli-szkielety-trzech-osob-historyczna-zagadka-grodow-czerwienskich-st8117303"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "chodlik-grodzisko",
+    "name": "Grodzisko w Chodliku",
+    "category": "ukryte",
+    "town": "Chodlik",
+    "county": "powiat opolski",
+    "lat": 51.21667,
+    "lng": 21.93333,
+    "coordsApprox": true,
+    "short": "Ogromne, prawie zapomniane grodzisko wczesnośredniowieczne nad Chodelką, z wałami grubymi do 30 metrów.",
+    "facts": [
+      {
+        "text": "Grodzisko ma około 7 ha powierzchni.",
+        "source": "https://pl.wikipedia.org/wiki/Chodlik"
+      },
+      {
+        "text": "Podczas badań w 1952 roku odkryto resztki wału grubego u podstawy od 10 do 30 metrów.",
+        "source": "https://pl.wikipedia.org/wiki/Chodlik"
+      },
+      {
+        "text": "Podczas badań w latach 2011–2012 odkryto rzadkie cmentarzysko kurhanowe, w którym zmarłego pochowano razem ze spopielonymi szczątkami zwierzęcia.",
+        "source": "https://pl.wikipedia.org/wiki/Chodlik"
+      },
+      {
+        "text": "Znaleziona tu ceramika „typu chodlikowskiego” wyróżnia się bogatą dekoracją, często pokrywającą całe naczynie.",
+        "source": "https://pl.wikipedia.org/wiki/Chodlik"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "lublin-kosciol-nawrocenia-sw-pawla",
+    "name": "Kościół Bernardynów i odkryta wieża (Lublin)",
+    "category": "ukryte",
+    "town": "Lublin",
+    "county": "Lublin (miasto)",
+    "lat": 51.2461,
+    "lng": 22.5653,
+    "coordsApprox": false,
+    "short": "Gotycko-renesansowy kościół Nawrócenia św. Pawła, pod którym w 2023 roku odkryto mury nieznanej średniowiecznej wieży.",
+    "facts": [
+      {
+        "text": "Kościół wzniesiono w latach 1470–1497, a po pożarach odbudowywano go w XVI i XVII wieku.",
+        "source": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_Nawr%C3%B3cenia_%C5%9Bw._Paw%C5%82a_w_Lublinie"
+      },
+      {
+        "text": "W marcu 2023 roku podczas prac w zakrystii archeolodzy natrafili na mury z kamienia wapiennego. Okazało się, że to nieznana średniowieczna wieża (odkrycie ogłoszono w lipcu 2023 roku).",
+        "source": "https://www.national-geographic.pl/artykul/zadziwiajace-odkrycie-w-lublinie-odnaleziono-mury-nieznanej-sredniowiecznej-wiezy-230721124511"
+      },
+      {
+        "text": "Fundamenty mają wymiary 7,5 × 8,5 m, a ściany od 1,5 do 1,7 m grubości. Wieża stała poza murami obronnymi miasta.",
+        "source": "https://www.national-geographic.pl/artykul/zadziwiajace-odkrycie-w-lublinie-odnaleziono-mury-nieznanej-sredniowiecznej-wiezy-230721124511"
+      },
+      {
+        "text": "Według badaczy wieża miała co najmniej 5 kondygnacji, więc była świetnym punktem obserwacyjnym. Może to być jedna z najstarszych murowanych budowli Lublina.",
+        "source": "https://www.national-geographic.pl/artykul/zadziwiajace-odkrycie-w-lublinie-odnaleziono-mury-nieznanej-sredniowiecznej-wiezy-230721124511"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "bochotnica-zamek",
+    "name": "Ruiny zamku w Bochotnicy (Zamek Esterki)",
+    "category": "ukryte",
+    "town": "Bochotnica",
+    "county": "powiat puławski",
+    "lat": 51.33917,
+    "lng": 21.98778,
+    "coordsApprox": false,
+    "short": "Gotyckie ruiny ukryte w lesie na stromym zboczu doliny Bystrej, około 70 m nad doliną.",
+    "facts": [
+      {
+        "text": "Zamek zbudowano po 1340 roku, prawdopodobnie po najeździe Tatarów w 1341 roku.",
+        "source": "https://pl.wikipedia.org/wiki/Zamek_w_Bochotnicy"
+      },
+      {
+        "text": "W XV wieku właścicielka Katarzyna ze Zbąskich Oleśnicka napadała z zamku na kupców.",
+        "source": "https://pl.wikipedia.org/wiki/Zamek_w_Bochotnicy"
+      },
+      {
+        "text": "Legenda łączy zamek z Esterką, ukochaną Kazimierza Wielkiego, ale zamek nigdy nie był królewski, więc źródła tego nie potwierdzają.",
+        "source": "https://pl.wikipedia.org/wiki/Zamek_w_Bochotnicy"
+      },
+      {
+        "text": "W latach 1964–1965 badacze z Politechniki Wrocławskiej znaleźli tu fragmenty kamiennych portali i maswerku.",
+        "source": "https://pl.wikipedia.org/wiki/Zamek_w_Bochotnicy"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "krupe-zamek",
+    "name": "Ruiny zamku w Krupem",
+    "category": "ukryte",
+    "town": "Krupe",
+    "county": "powiat krasnostawski",
+    "lat": 51.0289,
+    "lng": 23.2206,
+    "coordsApprox": false,
+    "short": "Mało znane, malownicze ruiny renesansowej fortecy przy drodze z Krasnegostawu do Chełma.",
+    "facts": [
+      {
+        "text": "Pierwszy, niewielki zamek wystawił w 1492 roku Jerzy Krupski.",
+        "source": "https://pl.wikipedia.org/wiki/Zamek_w_Krupem"
+      },
+      {
+        "text": "Samuel Zborowski otoczył zamek murem, czterema basztami z herbem Jastrzębiec i wieżą bramną.",
+        "source": "https://pl.wikipedia.org/wiki/Zamek_w_Krupem"
+      },
+      {
+        "text": "Ostatnio zamek spłonął w 1794 roku. Nikt go już potem nie odbudował.",
+        "source": "https://pl.wikipedia.org/wiki/Zamek_w_Krupem"
+      },
+      {
+        "text": "Ruiny zakonserwowano i częściowo wzmocniono dopiero w 1962 roku.",
+        "source": "https://pl.wikipedia.org/wiki/Zamek_w_Krupem"
+      }
+    ],
+    "verified": true
+  },
+  {
+    "id": "krylow-zamek",
+    "name": "Ruiny zamku w Kryłowie",
+    "category": "ukryte",
+    "town": "Kryłów",
+    "county": "powiat hrubieszowski",
+    "lat": 50.67922,
+    "lng": 24.06233,
+    "coordsApprox": false,
+    "short": "Resztki zamku na wyspie na Bugu, z potężną ceglaną basteją o murach grubych na 2–3 metry.",
+    "facts": [
+      {
+        "text": "Zamek zbudowano na wyspie na Bugu, na planie trójkąta.",
+        "source": "https://pl.wikipedia.org/wiki/Zamek_w_Kry%C5%82owie"
+      },
+      {
+        "text": "Zachowała się ogromna ceglana basteja o murach grubych na 2–3 metry.",
+        "source": "https://pl.wikipedia.org/wiki/Zamek_w_Kry%C5%82owie"
+      },
+      {
+        "text": "Wschodni bastion odrestaurowano w 2016 roku.",
+        "source": "https://pl.wikipedia.org/wiki/Zamek_w_Kry%C5%82owie"
+      },
+      {
+        "text": "W 2016 roku archeolodzy odkryli fundamenty pobliskiego pałacu z 1820 roku, zniszczonego w czasie II wojny światowej.",
+        "source": "https://pl.wikipedia.org/wiki/Zamek_w_Kry%C5%82owie"
+      }
+    ],
+    "verified": true
+  }
+]

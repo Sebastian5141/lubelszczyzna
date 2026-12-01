@@ -25,3 +25,47 @@
 - Nic. Kod jest na GitHubie: https://github.com/Sebastian5141/lubelszczyzna
 
 **Dalej:** etap 2, dane (schemat zod, skrypt `validate-data`, pierwsze 30 miejsc).
+
+## Etap 2: Dane ✅
+
+**Zrobione**
+
+- Schemat danych w `src/data/schema.ts` (zod): id w formie sluga, 8 kategorii, współrzędne w granicach
+  województwa (lat 50.25–52.30, lng 21.6–24.15), 3–5 ciekawostek, każda z linkiem `https://` do
+  źródła, opcjonalne zdjęcie i galeria z autorem i licencją.
+- `npm run validate-data` (`scripts/validate-data.ts`): schemat, unikalne id, granice regionu, źródła,
+  podsumowanie liczby miejsc w kategoriach.
+- Testy schematu i pliku `places.json` (m.in. ≥ 60 miejsc, ≥ 6 cmentarzy, ≥ 6 miejsc „ukrytych”).
+- **76 miejsc, 310 ciekawostek**: zabytki 11, zamki i pałace 11, cmentarze 7, sakralne 16, muzea 8,
+  przyroda 10, miejsca pamięci 6, ukryte i odkryte 7. Pokryty cały region: Lublin, Zamość i Roztocze,
+  Chełm, Polesie (Włodawa, Sobibór, Okuninka), Podlasie Południowe (Biała Podlaska, Kodeń, Janów
+  Podlaski, Leśna Podlaska, Radzyń, Międzyrzec), Nadbuże (Hrubieszów, Horodło, Kryłów, Czermno),
+  Małopolski Przełom Wisły (Kazimierz, Janowiec, Puławy, Bochotnica, Chodlik), Kraśnik, Janów
+  Lubelski, Biłgoraj (Szum, Czartowe Pole), Tomaszów Lubelski i Bełżec.
+
+**Jak zbierane były dane**
+
+- Każdy opis i każda ciekawostka zostały napisane na podstawie tekstu źródła, który został faktycznie
+  pobrany i przeczytany (głównie polska Wikipedia, pobierana przez API). Link w ciekawostce prowadzi
+  dokładnie do tego artykułu.
+- Kategoria „ukryte”: Lublin (mury nieznanej wieży odkryte w 2023 r., national-geographic.pl,
+  21.07.2023), Czermno (wykopaliska 2024, tvn24.pl, 6.10.2024), Kryłów (bastion odrestaurowany i
+  fundamenty pałacu odkryte w 2016 r.), Chodlik (cmentarzysko odkryte w 2011–2012), Krupe, Bochotnica
+  i ruiny papierni w Czartowym Polu (miejsca mało znane).
+- Współrzędne pochodzą z Wikidanych (lub Wikipedii). Każda pinezka została porównana ze środkiem swojej
+  miejscowości. **Dwa błędy w Wikidanych poprawiono na podstawie OpenStreetMap**: Zamek Lubelski
+  (Wikidane przesuwały go o 5,6 km) i zespół zamkowy Radziwiłłów w Białej Podlaskiej (o ok. 4 km).
+- `coordsApprox: true` (16 miejsc) mają parki, rezerwaty, grodziska i twierdze – pinezka wskazuje
+  środek obszaru albo miejscowość, a nie konkretne wejście czy parking.
+
+**Czego nie udało się potwierdzić / co zostało pominięte**
+
+- Współrzędne wskazują obiekt, a nie parking czy wejście (tego nie da się sprawdzić bez wizyty).
+- Pominięte z braku wystarczających źródeł: rezerwat Bagno Bubnów (dziś część Poleskiego PN), rezerwat
+  Kozie Góry, pałac w Kłemensowie, Linia Mołotowa (brak potwierdzonego miejsca w województwie).
+- Odrzucone: nowo odkryte grodzisko w Kaplonosach koło Włodawy (RMF24, 27.02.2026) – według źródła
+  dojście przez bagna jest skrajnie trudne, więc nie prowadzimy tam turystów.
+- Godziny otwarcia i ceny biletów nie są podane, bo często się zmieniają; pole `tips` jest użyte tylko
+  tam, gdzie informacja pochodzi ze źródła (np. pałac w Kocku jest domem pomocy społecznej).
+- Pole `verified` jest `true` we wszystkich miejscach, bo każda ciekawostka ma przeczytane źródło.
+  Większość źródeł to Wikipedia – nauczycielka może poprosić o drugie źródło dla wybranych faktów.
