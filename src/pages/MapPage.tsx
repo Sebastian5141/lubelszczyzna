@@ -1,4 +1,13 @@
-import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import {
+  type FocusEvent,
+  lazy,
+  Suspense,
+  useCallback,
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+} from 'react'
 import { Link, useLocation, useNavigate, useParams } from 'react-router'
 import { Icon } from '../components/Icon'
 import { getCategory } from '../data/categories'
@@ -35,6 +44,10 @@ function Explore({ mode, place }: { mode: MapMode; place: PlaceSummary | undefin
   const wide = useMediaQuery('(min-width: 1100px)')
   const [resultsOpen, setResultsOpen] = useState(false)
   const listRef = useRef<HTMLUListElement>(null)
+  // Below 1100 px the panel floats over the map; tapping the map hides it until the next choice.
+  const sheetKey = place?.id ?? ''
+  const [hiddenFor, setHiddenFor] = useState<string | null>(null)
+  const sheetHidden = !wide && hiddenFor === sheetKey
 
   // Keep the chosen place visible in the list (wide screens show the whole list).
   useEffect(() => {
@@ -64,11 +77,27 @@ function Explore({ mode, place }: { mode: MapMode; place: PlaceSummary | undefin
     [navigate, mode, search],
   )
 
+  const canPickStart = mode === 'trasa' && place !== undefined
   const onMapClick = useCallback(
-    (position: google.maps.LatLngLiteral) =>
-      setOrigin({ kind: 'map', label: 'Punkt wskazany na mapie', position }),
-    [setOrigin],
+    (position: google.maps.LatLngLiteral) => {
+      setResultsOpen(false)
+      // First tap uncovers the map; with the panel hidden, a tap on the route screen picks the start.
+      if (!wide && !sheetHidden) {
+        setHiddenFor(sheetKey)
+        return
+      }
+      if (canPickStart) {
+        setOrigin({ kind: 'map', label: 'Punkt wskazany na mapie', position })
+        setHiddenFor(null)
+      }
+    },
+    [wide, sheetHidden, sheetKey, canPickStart, setOrigin],
   )
+
+  // Hide the drop-down when focus leaves the search (a tap on a result keeps it until the click).
+  const closeOnFocusOut = (e: FocusEvent<HTMLElement>) => {
+    if (!e.currentTarget.contains(e.relatedTarget)) setResultsOpen(false)
+  }
 
   const title =
     mode === 'trasa'
@@ -85,10 +114,11 @@ function Explore({ mode, place }: { mode: MapMode; place: PlaceSummary | undefin
       data-mode={mode}
       data-selected={place ? '' : undefined}
       data-open={resultsOpen || undefined}
+      data-sheet={sheetHidden ? 'hidden' : undefined}
     >
       <title>{`${title} – Odkryj Lubelskie`}</title>
 
-      <aside className={styles.list} aria-labelledby="lista-tytul">
+      <aside className={styles.list} aria-labelledby="lista-tytul" onBlur={closeOnFocusOut}>
         <h1 id="lista-tytul" className={styles.listTitle}>
           {mode === 'trasa' ? 'Dokąd jedziesz?' : 'Miejsca'}
         </h1>
@@ -101,6 +131,7 @@ function Explore({ mode, place }: { mode: MapMode; place: PlaceSummary | undefin
             value={filters.query}
             autoComplete="off"
             onFocus={() => setResultsOpen(true)}
+            onClick={() => setResultsOpen(true)}
             onChange={(e) => {
               setResultsOpen(true)
               setFilters({ ...filters, query: e.target.value })
@@ -122,7 +153,13 @@ function Explore({ mode, place }: { mode: MapMode; place: PlaceSummary | undefin
             </button>
           </p>
         )}
-        <ul ref={listRef} className={styles.rows} aria-label="Wyniki">
+        <ul
+          ref={listRef}
+          className={styles.rows}
+          aria-label="Wyniki"
+          // Keep focus in the search while a result is pressed, so the list stays until the click.
+          onMouseDown={(e) => e.preventDefault()}
+        >
           {results.map((p) => (
             <li key={p.id}>
               <Link
@@ -151,11 +188,18 @@ function Explore({ mode, place }: { mode: MapMode; place: PlaceSummary | undefin
             routes={routes}
             routeIndex={routeIndex}
             origin={mode === 'trasa' ? planner.origin : null}
-            onMapClick={mode === 'trasa' && place ? onMapClick : undefined}
+            onMapClick={onMapClick}
             onRoutesLibrary={onRoutesLibrary}
           />
         </MapSlot>
       </section>
+
+      {sheetHidden && (
+        <button type="button" className={styles.reveal} onClick={() => setHiddenFor(null)}>
+          <Icon name="chevron" size={18} />
+          <span className={styles.revealText}>{place ? place.name : 'Pokaż panel'}</span>
+        </button>
+      )}
 
       <aside className={styles.panel} aria-label="Wybrane miejsce" aria-live="polite">
         <span className={styles.grabber} aria-hidden="true" />

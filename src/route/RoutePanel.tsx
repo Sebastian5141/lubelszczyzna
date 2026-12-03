@@ -1,5 +1,6 @@
 import { useId } from 'react'
 import { Icon } from '../components/Icon'
+import { useMediaQuery } from '../lib/useMediaQuery'
 import type { PlaceSummary } from '../data/schema'
 import styles from './RoutePanel.module.css'
 import type { RoutePlanner } from './useRoutePlanner'
@@ -27,6 +28,8 @@ export default function RoutePanel({ place, planner, mapsAvailable }: Props) {
   const cityValue = origin?.kind === 'city' ? origin.query : ''
   const googleUrl = buildGoogleMapsUrl(origin, { lat: place.lat, lng: place.lng }, mode)
   const done = state.status === 'done'
+  // Below 1100 px the first tap on the map hides this panel, the next one picks the start.
+  const wide = useMediaQuery('(min-width: 1100px)')
 
   return (
     <section className={styles.panel} aria-labelledby={`${id}-title`}>
@@ -78,7 +81,11 @@ export default function RoutePanel({ place, planner, mapsAvailable }: Props) {
           </p>
         ) : (
           mapsAvailable && (
-            <p className={styles.hint}>Możesz też kliknąć w mapę, żeby ustawić start.</p>
+            <p className={styles.hint}>
+              {wide
+                ? 'Możesz też kliknąć w mapę, żeby ustawić start.'
+                : 'Możesz też dotknąć mapy, żeby ją odsłonić, i wskazać na niej start.'}
+            </p>
           )
         )}
       </fieldset>

@@ -1,4 +1,4 @@
-import { render, screen, within } from '@testing-library/react'
+import { act, render, screen, within } from '@testing-library/react'
 import { MemoryRouter } from 'react-router'
 import { describe, expect, it } from 'vitest'
 import App from './App'
@@ -54,6 +54,16 @@ describe('App routing', () => {
     renderAt('/trasa/zamosc-rynek-wielki')
     expect(await screen.findByLabelText('Miasto startowe')).toBeInTheDocument()
     expect(screen.getByRole('link', { name: 'Otwórz w Google Maps' })).toBeInTheDocument()
+  })
+
+  it('hides the search results when the search loses focus', async () => {
+    renderAt('/mapa')
+    const input = await screen.findByPlaceholderText('Szukaj na mapie')
+    const explore = input.closest('[data-mode]')
+    act(() => input.focus())
+    expect(explore).toHaveAttribute('data-open')
+    act(() => input.blur())
+    expect(explore).not.toHaveAttribute('data-open')
   })
 
   it('asks for a destination on the route screen without a place', async () => {

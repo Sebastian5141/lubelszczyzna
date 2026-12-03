@@ -140,6 +140,45 @@
   box-shadow: var(--shadow-sheet);
 }
 
+.explore[data-sheet='hidden'] .panel {
+  display: none;
+}
+
+/* Brings the hidden panel back. */
+.reveal {
+  position: absolute;
+  left: 50%;
+  bottom: 16px;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  max-width: calc(100% - 32px);
+  min-height: 48px;
+  padding: 0 20px 0 16px;
+  transform: translateX(-50%);
+  border: 0;
+  border-radius: 24px;
+  background: var(--forest);
+  color: var(--on-forest);
+  font-size: 15px;
+  font-weight: 600;
+  box-shadow: var(--shadow-float);
+  cursor: pointer;
+}
+
+.revealText {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.reveal svg {
+  flex: none;
+  transform: rotate(-90deg);
+}
+
 .grabber {
   flex: none;
   align-self: center;
