@@ -129,18 +129,42 @@ function Markers({ places, selected, onSelect, routes }: Props) {
     <>
       {places.map((place) =>
         place.id === selectedId && hasRoute ? null : (
-          <AdvancedMarker
+          <PlaceMarker
             key={place.id}
-            position={{ lat: place.lat, lng: place.lng }}
-            title={place.name}
-            zIndex={place.id === selectedId ? 2000 : undefined}
-            ref={(marker) => setMarkerRef(marker, place.id)}
-            onClick={() => onSelect(place.id)}
-          >
-            <PlaceDot active={place.id === selectedId} />
-          </AdvancedMarker>
+            place={place}
+            active={place.id === selectedId}
+            onRef={setMarkerRef}
+            onSelect={onSelect}
+          />
         ),
       )}
     </>
+  )
+}
+
+interface PlaceMarkerProps {
+  place: PlaceSummary
+  active: boolean
+  onRef: (marker: MarkerElement | null, id: string) => void
+  onSelect: (id: string) => void
+}
+
+/**
+ * One marker. The ref callback must stay the same between renders: a new function each time makes
+ * React detach and re-attach the ref, which updates the marker list and renders again, forever.
+ */
+function PlaceMarker({ place, active, onRef, onSelect }: PlaceMarkerProps) {
+  const { id } = place
+  const ref = useCallback((marker: MarkerElement | null) => onRef(marker, id), [onRef, id])
+  return (
+    <AdvancedMarker
+      position={{ lat: place.lat, lng: place.lng }}
+      title={place.name}
+      zIndex={active ? 2000 : undefined}
+      ref={ref}
+      onClick={() => onSelect(id)}
+    >
+      <PlaceDot active={active} />
+    </AdvancedMarker>
   )
 }
